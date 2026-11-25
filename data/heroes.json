@@ -2593,7 +2593,7 @@
               ["Damage", "30/s"],
               ["Healing Amount", "250/s"],
               ["Range", "A cylindrical spell field with a 4m radius and 15m in length"],
-              ["Duration", "11s"],
+              ["Duration", "13s"],
               ["Energy Cost", "4500"]
             ],
             "description_trans": {
@@ -6027,7 +6027,7 @@
         "description": "Emma Frost releases winter energy forward, dealing damage and Slowto enemies. She can also enhance her diamond form, condensing frost in front of her to form Zero Diamondthat blocks enemy attacks and movement.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2medpbnf8yfaj-1zvubw4gcz9v9/avatar_f2e807d3.png",
         "partner_name": {
-          "en": "LUNA SNOW",
+          "en": "Luna Snow",
           "ko": "루나 스노우",
           "ja": "ルナ・スノー"
         },
@@ -6057,7 +6057,7 @@
         "description": "When Emma Frost teams up with Luna Snow, after activating Diamond Form, all ability damage applies Slow, and Soul Wavealso applies Slow.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2medpbnf8yfaj-1zvubw4gcz9v9/avatar_f2e807d3.png",
         "partner_name": {
-          "en": "LUNA SNOW",
+          "en": "Luna Snow",
           "ko": "루나 스노우",
           "ja": "ルナ・スノー"
         },
@@ -6430,7 +6430,7 @@
               ["Projectile Speed", "100 m/s"],
               ["Maximum Distance", "15m"],
               ["Spell Field Range", "5m spherical radius"],
-              ["Damage", "70"],
+              ["Damage", "65"],
               ["Special Effect", "Launch enemies up on hit, which can take effect only once."]
             ],
             "description_trans": {
@@ -8974,7 +8974,7 @@
         "description": "Unleash a powerful uppercut to Launch Up enemies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "The Thing",
+          "en": "THE THING",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9002,7 +9002,7 @@
         "description": "When teaming up The Thing, unleashing the uppercut can be chained directly into a sweeping leg sweep for a follow-up attack.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "The Thing",
+          "en": "THE THING",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9029,7 +9029,7 @@
         "description": "Hitting an enemy with Yat Jee Chung Kuen provides a burst of healing to nearby allies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "White Fox",
+          "en": "WHITE FOX",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -9056,7 +9056,7 @@
         "description": "When teaming up White Fox, the lock-on distance for Yat Jee Chung Kuen is significantly increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "White Fox",
+          "en": "WHITE FOX",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -14419,7 +14419,7 @@
         },
         "name": "DARK SEAL",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/20s4uxvi8x721/skills/duelist-04_d3dc4841.png",
-        "description": "Land a hit on a target or the scene, or press {Ability1} again to generate a Force Field. The initial explosion Stuns enemies within range, while continuing to apply a Slow effect for the remaining duration. Continuously inflicts Chaos Marks on enemies within range",
+        "description": "Land a hit on a target or the scene, or press again to generate a Force Field. The initial explosion Stuns enemies within range, while continuing to apply a Slow effect for the remaining duration. Continuously inflicts Chaos Marks on enemies within range",
         "stats": [
           ["Casting", "Straight-line projectile that generates a spell field upon impact"],
           ["Projectile Speed", "60 m/s"],
@@ -14433,8 +14433,8 @@
           ["Slow Rate", "30%"]
         ],
         "description_trans": {
-          "ko": "대상이나 지형에 적중하거나 {Ability1} 키를 다시 눌러 결계를 형성합니다. 초기 폭발은 범위 내 적들을 기절시키며, 남은 지속 시간 동안 감속 효과를 지속적으로 적용합니다. 범위 내 적들에게 지속적으로 혼돈 표식을 부여합니다.",
-          "ja": "標的や地形に命中させるか、{Ability1}キーをもう一度押して結界を生成する。初期爆発で範囲内の敵をスタンさせ、残りの持続時間中はスロウ効果を与え続ける。範囲内の敵にカオスマークを継続的に付与する。"
+          "ko": "Land a hit on a target or the scene, or press again to generate a Force Field. The initial explosion Stuns enemies within range, while continuing to apply a Slow effect for the remaining duration. Continuously inflicts Chaos Marks on enemies within range",
+          "ja": "Land a hit on a target or the scene, or press again to generate a Force Field. The initial explosion Stuns enemies within range, while continuing to apply a Slow effect for the remaining duration. Continuously inflicts Chaos Marks on enemies within range"
         }
       },
       {
@@ -14573,7 +14573,7 @@
         },
         "stats": [
           ["Cooldown", "12s"],
-          ["Explosion Damage", "52"],
+          ["Explosion Damage", "46"],
           ["Vulnerability", "15%"],
           ["Vulnerability Duration", "2s"],
           ["Explosion Range", "6m spherical radius"]
