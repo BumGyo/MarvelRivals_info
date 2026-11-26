@@ -2197,7 +2197,7 @@
           ["Casting", "Activation"],
           ["Range", "A spherical spell field with a 4m radius enveloping the caster, and a spell area with a width of 4m along the path"],
           ["Spell Field Duration", "10s"],
-          ["Spell Area Duration", "5s"],
+          ["Spell Area Duration", "3s"],
           ["Health Recovery Rate", "Cast to gain 150 Bonus Health and grant allies 100 Bonus Health. Every second afterward, gain 100 Bonus Health and grant allies 60 Bonus Health"],
           ["Movement Boost", "Grant a 30% Movement Boost to both yourself and your allies"],
           ["Energy Cost", "3100"],
@@ -5974,7 +5974,7 @@
         "description": "Deals damage to the summoned Soul Crystal, which can be converted into Bonus Healthfor yourself.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "MANTIS",
+          "en": "Mantis",
           "ko": "맨티스",
           "ja": "マンティス"
         },
@@ -6000,7 +6000,7 @@
         "description": "When Emma Frost teams up with Mantis, shattering the Soul Crystalgrants a one-time Bonus Healthand reduces the cooldown of Mind Control.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "MANTIS",
+          "en": "Mantis",
           "ko": "맨티스",
           "ja": "マンティス"
         },
