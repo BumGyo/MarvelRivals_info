@@ -1691,7 +1691,7 @@
         "tier": "base",
         "name": "ALLIED AGENTS",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0k4tfqxvuk48o-023s6ao1s3qto/base_7bb5a2b4.png",
-        "description": "Landing hits with Red Room Rifle builds Focus. At three stacks, enter a Focused state where the next bullet gains the Hunter's Sight effect, granting Damage Boost and pierce effects. Black Widow gains Bonus Health equal to 50% of the damage dealt by a Focused bullet, up to 75.",
+        "description": "Landing hits with Red Room Rifle builds Focus. At three stacks, enter Focused state; the next bullet gains the Hunter's Sight effect, granting Damage Boost and pierce effects, while also granting Bonus Health based on damage dealt.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0k4tfqxvuk48o-023s6ao1s3qto/avatar_a2f04fed.png",
         "partner_name": {
           "en": "HAWKEYE",
@@ -1710,8 +1710,8 @@
           ["Damage-to-bonus Health Conversion", "50%, up to 75"]
         ],
         "description_trans": {
-          "ko": "Red Room Rifle 적중 시 집중(Focus) 스택이 쌓입니다. 3스택 도달 시 집중 상태에 진입해 다음 탄환에 공격력 증가와 관통 효과가 부여되며, 집중 탄환으로 가한 피해의 50%(최대 75)만큼 추가 체력을 얻습니다.",
-          "ja": "Red Room Rifleの命中で集中(Focus)が蓄積。3スタックで集中状態に入り、次弾にダメージ増加と貫通効果が付与され、集中弾の与ダメージの50%（最大75）の追加HPを獲得する。"
+          "ko": "레드 룸 소총(Red Room Rifle)으로 적을 맞추면 집중(Focus)이 축적됩니다. 3중첩 시 집중 상태에 돌입하여 다음 탄환이 사냥꾼의 시선(Hunter's Sight) 효과를 얻어 공격력 증가 및 관통 효과를 지닙니다.",
+          "ja": "レッドルーム・ライフルで攻撃を命中させると集中(Focus)が蓄積する。3スタックで集中状態に入り、次の弾丸がハンターズサイト効果を獲得してダメージ上昇と貫通性能を得る。"
         }
       },
       {
@@ -1736,8 +1736,8 @@
           ["Special Effect", "Landing a critical hit prevents the Focused state from expiring, allowing continuous enhanced fire until missing a crit."]
         ],
         "description_trans": {
-          "ko": "호크아이와 팀업 시 치명타를 적중시키면 집중 상태가 해제되지 않아 치명타를 놓칠 때까지 강화 사격을 연속으로 이어갈 수 있습니다.",
-          "ja": "ホークアイとのチームアップ時、クリティカルを命中させると集中状態が終了せず、クリティカルを外すまで連続で強化射撃を行える。"
+          "ko": "호크아이와 함께 플레이 시, 치명타(헤드샷)를 맞추면 집중 상태가 소모되지 않아 치명타를 놓칠 때까지 지속적인 강화 사격이 가능합니다.",
+          "ja": "ホークアイとチームアップ時、クリティカルヒット(ヘッドショット)を命中させると集中状態が切れず、外すまで強化射撃を持続できる。"
         }
       },
       {
@@ -1926,7 +1926,7 @@
         },
         "name": "DAYWALKER DASH",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/34s5ggd4at7n9/skills/duelist-05_825bc7d5.png",
-        "description": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying a Healing Reduction effect. If wielding your sword, deliver a cleaving strike that inflicts Slow",
+        "description": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying Slow. If wielding your sword, deliver a cleaving strike that inflicts Healing Reduction",
         "stats": [
           ["Casting", "Dash. Cause damage and special effects to the enemies hit"],
           ["Dash Distance", "15m"],
@@ -1941,8 +1941,8 @@
           ["Second Hit Damage Range", "6.5m"]
         ],
         "description_trans": {
-          "ko": "전방으로 돌진합니다. 총 착용 시 충돌 시 사격해 치유 감소를 걸고, 검 착용 시 베어 넘겨 감속을 겁니다.",
-          "ja": "前方へ突進する。銃所持時は命中時に射撃して被回復減少を付与し、刀所持時は斬り払って鈍足を付与する。"
+          "ko": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying Slow. If wielding your sword, deliver a cleaving strike that inflicts Healing Reduction",
+          "ja": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying Slow. If wielding your sword, deliver a cleaving strike that inflicts Healing Reduction"
         }
       },
       {
@@ -3482,7 +3482,7 @@
           "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3fwwmrinftem5/skills/vanguard-20_7db873fa.png",
           "description": "Relax, you've got Deadpool on your side! Swords out, baddies out. My stab hits crit, and a Bad Bunny hit makes the next swing a stabby special",
           "stats": [
-            ["Damage", "35 per hit"],
+            ["Damage", "First strike: 35; second strike: 32 (4 hits, 8 each); third strike: 35"],
             ["Attack Interval", "First strike: 0.5s; second strike: 0.43s; third strike: 0.5s"],
             ["Maximum Distance", "4m"]
           ],
@@ -3958,7 +3958,7 @@
           "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3fwwmrinftem5/skills/duelist-20_7db873fa.png",
           "description": "Now with extra chop! Stabs can go straight for the noggin. Heads up! Do a Bunny Hop and POW! Stabby Stabby action guaranteed! Run while you can!",
           "stats": [
-            ["Damage", "45 per hit"],
+            ["Damage", "First strike: 45; second strike: 44 (4 hits, 11 each); third strike: 45"],
             ["Attack Interval", "First strike: 0.5s; second strike: 0.43s; third strike: 0.5s"],
             ["Maximum Distance", "4m"]
           ],
@@ -4440,7 +4440,7 @@
           "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3fwwmrinftem5/skills/strategist-20_7db873fa.png",
           "description": "Relax, you've got Deadpool on your side! Swords out, baddies out. My stab hits crit, and a Healing Hop hit makes the next swing a stabby special",
           "stats": [
-            ["Damage", "35 per hit"],
+            ["Damage", "First strike: 35; second strike: 32 (4 hits, 8 each); third strike: 35"],
             ["Attack Interval", "First strike: 0.5s; second strike: 0.43s; third strike: 0.5s"],
             ["Maximum Distance", "4m"],
             ["Healing Spell Field Range", "8m radius spherical spell field"],
@@ -8971,7 +8971,7 @@
         "tier": "base",
         "name": "IRON & STONE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3g61jk7soo18x-3qm0npe20wgl7/base_835e6516.png",
-        "description": "Unleash a powerful uppercut to Launch Up enemies.",
+        "description": "Unleash a powerful uppercut to Launch Up enemies; can be followed up with a sweeping kick after release.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
           "en": "THE THING",
@@ -8999,7 +8999,7 @@
         "tier": "enhanced",
         "name": "IRON & STONE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3g61jk7soo18x-3qm0npe20wgl7/base_835e6516.png",
-        "description": "When teaming up The Thing, unleashing the uppercut can be chained directly into a sweeping leg sweep for a follow-up attack.",
+        "description": "When teaming up The Thing, the uppercut can still be chained directly into a sweeping leg kick, and the damage dealt is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
           "en": "THE THING",
@@ -12653,6 +12653,7 @@
           ["Damage Boost", "20% for 10s"],
           ["Bonus Health", "200; an additional 200 upon landing after teleportation"],
           ["Healing Over Time Amount", "50/sec for 10 seconds"],
+          ["Area of Effect Healing", "70/S"],
           ["Enemy Teleport Range", "15m radius"],
           ["Second-stage Damage", "60"]
         ],
@@ -12811,9 +12812,9 @@
       },
       {
         "loadout_number": 2,
-        "loadout_name": "DEMON DISCIPLE",
+        "loadout_name": "HOPE & SOUL",
         "tier": "base",
-        "name": "DEMON DISCIPLE",
+        "name": "HOPE & SOUL",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2mpwiwa9ct6hn-28nlw6cpjo8pz/base_cb77700e.png",
         "description": "Magik empowers Nightcrawler with Limbo's demonic magic. Each spatial warp (all 3 stages of Smoke Shift, both stages of Tandem Teleport, or the single stage of Swift Intervention) generates a spell field that damages enemies and heals allies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2mpwiwa9ct6hn-28nlw6cpjo8pz/avatar_02e17111.png",
@@ -12839,9 +12840,9 @@
       },
       {
         "loadout_number": 2,
-        "loadout_name": "DEMON DISCIPLE",
+        "loadout_name": "HOPE & SOUL",
         "tier": "enhanced",
-        "name": "DEMON DISCIPLE",
+        "name": "HOPE & SOUL",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2mpwiwa9ct6hn-28nlw6cpjo8pz/enhanced_cb77700e.png",
         "description": "When teaming up with Magik, every warp also coalesces demonic armor, granting Bonus Health.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2mpwiwa9ct6hn-28nlw6cpjo8pz/avatar_02e17111.png",
