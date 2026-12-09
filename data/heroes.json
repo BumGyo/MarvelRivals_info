@@ -1203,17 +1203,16 @@
             },
             "name": "MENTO-FISH",
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/skills/duelist-25_6d787622.png",
-            "description": "Create a hypnosis field. Inflicts Slow, disables movement abilities, and Groundsall enemies caught within",
+            "description": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within",
             "stats": [
               ["Fortune Consumption", "300"],
               ["Casting", "Projectile that generates a spell field upon impact"],
               ["Projectile Speed", "30m/s"],
-              ["Spell Field Range", "A cylindrical spell field with a radius of 5m and a height of 40m."],
-              ["Slow Ratio", "35%"]
+              ["Spell Field Range", "A cylindrical spell field with a radius of 5m and a height of 40m."]
             ],
             "description_trans": {
-              "ko": "최면 역장을 생성하여 내부의 적들에게 감속, 이동기 사용 불가, 지상 착지(비행 불가) 효과를 부여합니다.",
-              "ja": "催眠フィールドを展開し、内部の敵にスロウ、移動アビリティ封殺、接地(飛行不可)を付与する。"
+              "ko": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within",
+              "ja": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within"
             }
           },
           {
@@ -1582,7 +1581,7 @@
         "description": "Attack with the Red Room Rifle",
         "stats": [
           ["Casting", "Single-cast direct hit"],
-          ["Damage", "40 damage per round"],
+          ["Damage", "45 damage per round"],
           ["Damage Falloff", "Falloff begins at 10m, decreasing to 65% at 40m"],
           ["Fire Rate", "0.25s per hit"],
           ["Ammo", "20"],
@@ -1855,11 +1854,11 @@
         "stats": [
           ["Casting", "Projectile that fires in a straight trajectory, which breaks into shrapnel after reaching a certain distance"],
           ["Initial Projectile Maximum Distance", "8m"],
-          ["Initial Projectile Speed", "180 m/s"],
+          ["Initial Projectile Speed", "150 m/s"],
           ["Initial Projectile Damage", "45"],
           ["Shrapnel Amount", "11"],
           ["Damage per Shrapnel Hit", "8"],
-          ["Shrapnel Projectile Speed", "150 m/s"],
+          ["Shrapnel Projectile Speed", "180 m/s"],
           ["Shrapnel Damage Falloff", "Falloff begins at 15m, decreasing to 50% at 30m"]
         ],
         "description_trans": {
@@ -1910,7 +1909,7 @@
           ["Spell Field Damage Over Time", "225/s"],
           ["Spell Field Range", "Length: Maximum dash distance; Width: 6m; Height: 4.5m"],
           ["Spell Field Duration", "2s"],
-          ["Healing Reduction Proportion", "20%"],
+          ["Healing Reduction Proportion", "40%"],
           ["Healing Reduction Duration", "4s"]
         ],
         "description_trans": {
@@ -1933,7 +1932,7 @@
           ["Damage", "30"],
           ["Special Effect", "Hit while wielding the gun, inflict Slow effect to the enemy; hit while wielding the sword,  deal Healing Reduction to the enemy"],
           ["Healing Reduction Proportion", "apply 8% Healing Reduction per strike (32% total if all hit)"],
-          ["Healing Reduction Duration", "4s"],
+          ["Healing Reduction Duration", "3s"],
           ["Slow Rate", "40%"],
           ["Slow Duration", "1.5s"],
           ["Gun Second Hit Damage", "50"],
@@ -4059,7 +4058,7 @@
         "stats": [
           ["Damage from per Ability Missed", "60"],
           ["Ability Duration", "8s"],
-          ["Cooldown", "45s"]
+          ["Cooldown", "60s"]
         ],
         "upgrade": {
           "name": "SKILL ISSUE - UPGRADED",
@@ -4070,7 +4069,7 @@
             ["Vulnerability Ration from Ability Missed", "10% for each stack. Up to 4 stacks."],
             ["Ability Duration", "8s"],
             ["Damage Over Time", "25/s"],
-            ["Cooldown", "45s"]
+            ["Cooldown", "60s"]
           ],
           "description_trans": {
             "ko": "넌 내 포켓몬 당첨이야! 도발 개시! 녀석의 피가 줄줄 녹아내리고, 스킬을 헛치면 추가 고통에 취약까지! 이의 제기? 기각이다!",
@@ -4095,7 +4094,7 @@
           ["Ability Duration", "The challenge lasts 12s. The buff lasts 6s after you complete it."],
           ["Healing Over Time", "Upon activation: 25/s; challenge completed: 50/s"],
           ["Movement Boost", "Upon activation: 15%; challenge completed: 30%"],
-          ["Cooldown", "45s"]
+          ["Cooldown", "60s"]
         ],
         "upgrade": {
           "name": "POP QUIZ! - UPGRADED",
@@ -4106,7 +4105,7 @@
             ["Healing Over Time", "Upon activation: 35/s; challenge completed: 70/s"],
             ["Movement Boost", "Upon activation: 15%; challenge completed: 30%"],
             ["Damage Boost", "Upon activation: 15%; challenge completed: 30%"],
-            ["Cooldown", "45s"]
+            ["Cooldown", "60s"]
           ],
           "description_trans": {
             "ko": "멍하니 서 있지 마 돌머리야! 과제는 계속된다고. 속도 증가, 지속 치유, 공격력 증가 버프를 무료로 퍼준다! 내 지시대로 적들을 패면 슈퍼 스피드, 슈퍼 힐, 쿨다운 전체 초기화가 터진다!",
@@ -4637,7 +4636,7 @@
           "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3fwwmrinftem5/skills/strategist-21_8827f770.png",
           "description": "Teammates, stay safe! Dummies, look here! It's showtime: I taunt, blind you, and hit warp speed with my swords and guns. Plus, my crew gets a damage reduction buff, so they're basically invincible. Dummies that stick around too long will even have their UI taped over!",
           "stats": [
-            ["Cooldown", "12s"],
+            ["Cooldown", "10s"],
             ["Ability Duration", "5s"],
             ["Special Effect", "Disrupt enemies' vision in range and gain XP. Enemies can damage Deadpool to end the disruption."],
             ["Damage Needed to Remove the Disruption", "100"],
@@ -5974,7 +5973,7 @@
         "description": "Deals damage to the summoned Soul Crystal, which can be converted into Bonus Healthfor yourself.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "MANTIS",
+          "en": "Mantis",
           "ko": "맨티스",
           "ja": "マンティス"
         },
@@ -6000,7 +5999,7 @@
         "description": "When Emma Frost teams up with Mantis, shattering the Soul Crystalgrants a one-time Bonus Healthand reduces the cooldown of Mind Control.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "MANTIS",
+          "en": "Mantis",
           "ko": "맨티스",
           "ja": "マンティス"
         },
@@ -6406,7 +6405,7 @@
               ["Special Effect", "The projectile automatically tracks allies and will bounce between allies on impact. Bridge Boost bounces on a single target are set to a maximum of 2"],
               ["Projectile Speed", "120m/s"],
               ["Max Number of Ricochets", "6"],
-              ["Healing", "55 per round"],
+              ["Healing", "65 per round"],
               ["Healing Boost Ratio", "0.15"],
               ["Duration", "4s"]
             ],
@@ -6587,7 +6586,7 @@
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3srgsedhnqwpy/skills/duelist-05_57f56da0.png",
         "description": "Surge forward as an Invincible symbiote mass, leaving a Black Berserker behind and driving all active Berserkers into a Frenzied State. Upon landing, manifest a Necroverse that continuously damages trapped enemies, converting them into Bonus Health",
         "stats": [
-          ["Cooldown", "13s"],
+          ["Cooldown", "12s"],
           ["Ability Duration", "1.5s"],
           ["Movement Boost", "10m/s"],
           ["Attack Speed Boost to Frenzied Berserkers", "40%"],
@@ -9029,7 +9028,7 @@
         "description": "Hitting an enemy with Yat Jee Chung Kuen provides a burst of healing to nearby allies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "WHITE FOX",
+          "en": "White Fox",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -9056,7 +9055,7 @@
         "description": "When teaming up White Fox, the lock-on distance for Yat Jee Chung Kuen is significantly increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "WHITE FOX",
+          "en": "White Fox",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -10437,7 +10436,7 @@
         "description": "Attach Idol Aura to an ally. Allies with Idol Aura also restore Health when Luna Snow is healing others",
         "stats": [
           ["Casting", "Targeted"],
-          ["Healing Boost", "35%"],
+          ["Healing Boost", "40%"],
           ["Special Effect", "Provide healing to allies marked with Idol Aura; Reduce Ice Arts cooldown by 2s whenever a hero with Idol Aura takes part in a KO"]
         ],
         "description_trans": {
@@ -10455,7 +10454,7 @@
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/2medpbnf8yfaj/skills/strategist-08_98a49e4c.png",
         "description": "Boost Healing. Gain extra healing when healing others",
         "stats": [
-          ["Healing Boost", "10%"]
+          ["Healing Boost", "20%"]
         ],
         "description_trans": {
           "ko": "치유량을 증폭합니다. 다른 아군을 치유할 때 추가 치유 효과를 얻습니다.",
@@ -11594,8 +11593,7 @@
           ["Spread Spell Field Range", "8m radius"],
           ["Spread Healing", "7.5+Targe's 1.75% Maximum Health/s"],
           ["Enhanced Heal Bonus Healing", "10+Target's 3.5% Maximum Health/s"],
-          ["Spread Spell Field One-time Healing", "10, 15 when enhanced"],
-          ["Special Effect", "When Star-Lord is selected as her Team-Up partner, enhance the healing output of Healing Flower from 10 + 2.5% of target's max Health/s to 15 + 3% of target's max Health/s"]
+          ["Spread Spell Field One-time Healing", "10, 15 when enhanced"]
         ],
         "description_trans": {
           "ko": "치유의 꽃(Healing Flower) 효과를 받고 있는 아군에게 스킬을 재시전하면 치유 오라가 강화되고 확산됩니다.",
@@ -11621,8 +11619,7 @@
           "ja": "右クリック"
         },
         "stats": [
-          ["Special Effect", "Casting Healing Flower on any ally enhances and spreads the healing effect"],
-          ["Special Effect", "When Star-Lord is selected as her Team-Up partner, enhance the healing output of Healing Flower from 10 + 2.5% of target's max Health/s to 15 + 3% of target's max Health/s"]
+          ["Special Effect", "Casting Healing Flower on any ally enhances and spreads the healing effect"]
         ],
         "description_trans": {
           "ko": "스타로드와 함께 플레이 시, 어떤 아군에게든 치유의 꽃을 사용하면 즉시 강화된 주문 지대와 치유 효과가 즉각 발동합니다.",
@@ -12046,7 +12043,7 @@
           ["Maximum Bounce Distance", "7m"],
           ["Maximum Number of Bounces", "3"],
           ["Damage Falloff per Bounce", "-30%"],
-          ["Bonus Health", "25, up to a max of 76 Bonus Health"],
+          ["Bonus Health", "25, up to a max of 75 Bonus Health"],
           ["Critical Hit", "Yes"],
           ["Cooldown", "6s"],
           ["Charges", "2"]
@@ -13129,7 +13126,7 @@
           ["Cooldown", "25s"],
           ["Spider-nest Health", "250"],
           ["Armor Pack Generate Interval", "3s"],
-          ["Bonus Health from Armor Pack", "50"]
+          ["Bonus Health from Armor Pack", "45"]
         ],
         "description_trans": {
           "ko": "스파이더 드론과 추가 체력을 부여하는 아머 팩을 주기적으로 투하하는 기갑 거미 둥지(Armored Spider-Nest)를 배치합니다.",
@@ -13491,7 +13488,7 @@
           ["Recall Window", "3s"],
           ["Bonus Health", "10 bonus health per round"],
           ["Cooldown", "8s"],
-          ["Special Mechanic", "When the projectile is recalled, it will move 20s toward the crosshair before returning to Psylocke"],
+          ["Special Mechanic", "When the projectile is recalled, it will move 20m toward the crosshair before returning to Psylocke"],
           ["Firing Phase", ""],
           ["Damage", "10 damage per round"],
           ["Projectile Speed", "120 m/s"],
@@ -13724,7 +13721,7 @@
         "description": "Fire energy projectiles that deal damage",
         "stats": [
           ["Casting", "Rapid-fire, delayed projectile"],
-          ["Damage", "16 damage per round"],
+          ["Damage", "17 damage per round"],
           ["Projectile Speed", "180 m/s"],
           ["Damage Falloff", "Falloff begins at 15m, decreasing to 55% at 30m"],
           ["Fire Rate", "12.05 rounds per second"],
@@ -13753,7 +13750,7 @@
           ["Projectile Speed", "80 m/s"],
           ["Range", "5m spherical radius"],
           ["Fire Rate", "2 rounds per second"],
-          ["Ammo", "8"],
+          ["Ammo", "10"],
           ["Duration", "5s"],
           ["Special Effect", "One-time healing for allies when projectile hits them，Bouncing Spheres will bounce off surfaces upon contact, with a maximum of 10 bounces. When they approach injured allies, their speed will reduce"],
           ["Projectile Speed Reduction", "7 m/s"]
@@ -15160,7 +15157,7 @@
           ["Cooldown", "20s"],
           ["Spell Field Range", "4m spherical radius"],
           ["Spell Field Damage", "65"],
-          ["Slow Duration", "3s"],
+          ["Slow Duration", "2s"],
           ["Slow Rate", "35%"]
         ],
         "description_trans": {
@@ -15358,7 +15355,7 @@
           "ja": "C"
         },
         "stats": [
-          ["Cooldown", "15s"],
+          ["Cooldown", "12s"],
           ["Traps Generated", "5"],
           ["Trap Generation Delay", "1"],
           ["Trap Duration", "4"],
@@ -16644,7 +16641,7 @@
     "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0eez9a3uaamlz/card-image_b7e4a10f.png",
     "full_img": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0eez9a3uaamlz/avatar_94dedf43.png",
     "base_stats": {
-      "Health": "300+300 Regenerative Shield",
+      "Health": "325+300 Regenerative Shield",
       "Movement Speed": "6.5 m/s",
       "Movement Mode": "Ground"
     },
@@ -16749,7 +16746,7 @@
           ["Casting", "Persistent Spell Field"],
           ["Range", "5m spherical radius"],
           ["Maximum Duration", "4s"],
-          ["Damage", "Deal 40 damage when enemies cross the boundaries"],
+          ["Damage", "Deal 50 damage when enemies cross the boundaries"],
           ["Cooldown", "12s"],
           ["Special Effect", "For each enemy within the spell area, 1 point of Thorforce is restored. Enemies that cross the boundary will be Slowed by 30%, Enemies that cross the boundary will receive an additional debuff that restricts aerial abilities for 2s."]
         ],
@@ -16870,7 +16867,7 @@
         "tier": "base",
         "name": "DIVINE ARMORY",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0eez9a3uaamlz-2g4bea0bj96lx/base_a74d74ad.png",
-        "description": "Hurl a Thunder Spear that restores Thorforce for each enemy struck. Afterward, Thor canleap to the spear's explosion point, dealing a second wave of damage to all enemies within range.",
+        "description": "Hurl a Thunder Spear that restores Thorforce for each enemy struck. Afterward, Thor can leap to the spear's explosion point, dealing a second wave of damage to all enemies within range.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0eez9a3uaamlz-2g4bea0bj96lx/avatar_4a40f7c2.png",
         "partner_name": {
           "en": "ANGELA",
@@ -16883,7 +16880,7 @@
           "ja": "C"
         },
         "stats": [
-          ["Cooldown", "20s"],
+          ["Cooldown", "15s"],
           ["Thunder Spear Spell Field Damage", "30"],
           ["Thunder Spear Spell Field Range", "5m spherical radius"],
           ["Ground Slam Damage", "45"],
@@ -17796,9 +17793,9 @@
             "stats": [
               ["Cooldown", "15s"],
               ["Attack Generated Healing Spell Field Range", "10m radius spherical spell field"],
-              ["Healing Amount", "40 per hit"],
+              ["Healing Amount", "25 per hit"],
               ["Healing Spell Field That Surrounds the Caster", "10m radius spherical spell field"],
-              ["Healing Amount", "25/s"],
+              ["Healing Amount", "40/s"],
               ["Ability Duration", "Base duration: 8s; each Spirit Tail extends the duration by 2s, up to a maximum of 12s"]
             ],
             "description_trans": {
@@ -17857,7 +17854,7 @@
             "description": "In Kumiho Form, select an ally to grant Continuous Healing, Unstoppable, and Life-Steal for a short time",
             "stats": [
               ["Maximum Select Distance", "50m"],
-              ["Healing Over Time Amount", "40/s"],
+              ["Healing Over Time Amount", "60/s"],
               ["Unstoppable State Duration", "3s"],
               ["Life-steal Ratio", "0.25"],
               ["Cooldown", "2s"]
