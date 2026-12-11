@@ -4,7 +4,7 @@
   <img src="assets/ignite_icon.png" width="100" alt="Marvel Rivals Ignite Logo" />
 </p>
 
-> 마블 라이벌즈(Marvel Rivals) 전체 영웅(57명, 역할별 데드풀 포함)의 정밀 스킬 수치, 폼별 베이스 스탯(HP, SPD), 최신 팀업(Team-Up) 로드아웃(Base / Enhanced) 정보를 한국어(KR), 일본어(JP), 영어(EN)로 제공하는 경량 웹 도감입니다.
+> 마블 라이벌즈(Marvel Rivals) 전체 영웅(58명, 역할별 데드풀 포함)의 정밀 스킬 수치, 폼별 베이스 스탯(HP, SPD), 최신 팀업(Team-Up) 로드아웃(Base / Enhanced) 정보를 한국어(KR), 일본어(JP), 영어(EN)로 제공하는 경량 웹 도감입니다.
 
 ---
 
@@ -41,7 +41,7 @@ MarvelRivals_info/
 │   ├── liquipedia.png             # 개발자 모달 Liquipedia 아이콘
 │   └── icons/                     # 역할군 아이콘 (role_vanguard, role_duelist, role_strategist)
 ├── data/
-│   ├── heroes.json                # 57명 전체 영웅의 스킬, 멀티 폼, 팀업 통합 데이터
+│   ├── heroes.json                # 58명 전체 영웅의 스킬, 멀티 폼, 팀업 통합 데이터
 │   ├── i18n.json                  # 다국어 UI 텍스트 사전 (KO, JA, EN)
 │   ├── translations.json          # 경량 런타임 스탯 번역 번들 (자동 생성)
 │   └── translations/              # 번역 원본 사전 (skills.json, teamups.json, stats.json)

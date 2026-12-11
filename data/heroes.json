@@ -1153,7 +1153,9 @@
             "stats": [
               ["Fortune Consumption", "200"],
               ["Summon Health", "50"],
-              ["Maximum Summon Quantity", "1"]
+              ["Maximum Summon Quantity", "1"],
+              ["Lock-on Damage Over Time", "15/s"],
+              ["Special Effect", "Locked-on enemies are Revealed, remaining Revealed for 3s after losing sight"]
             ],
             "description_trans": {
               "ko": "팔틴 화염 구체를 소환하여 주변의 모든 적을 탐지(Reveal)하고 표식을 남깁니다.",
@@ -1170,7 +1172,7 @@
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/skills/duelist-23_3011cd35.png",
             "description": "Purify yourself, instantly removing any active control effects",
             "stats": [
-              ["Fortune Consumption", "300"],
+              ["Fortune Consumption", "200"],
               ["Special Effect", "Remove any active control effects"]
             ],
             "description_trans": {
@@ -1205,10 +1207,11 @@
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/skills/duelist-25_6d787622.png",
             "description": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within",
             "stats": [
-              ["Fortune Consumption", "300"],
+              ["Fortune Consumption", "200"],
               ["Casting", "Projectile that generates a spell field upon impact"],
               ["Projectile Speed", "30m/s"],
-              ["Spell Field Range", "A cylindrical spell field with a radius of 5m and a height of 40m."]
+              ["Spell Field Range", "A cylindrical spell field with a radius of 5m and a height of 40m."],
+              ["Spell Field Damage Over Time", "20/s"]
             ],
             "description_trans": {
               "ko": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within",
@@ -1859,7 +1862,7 @@
           ["Shrapnel Amount", "11"],
           ["Damage per Shrapnel Hit", "8"],
           ["Shrapnel Projectile Speed", "180 m/s"],
-          ["Shrapnel Damage Falloff", "Falloff begins at 15m, decreasing to 50% at 30m"]
+          ["Shrapnel Damage Falloff", "Falloff begins at 15m, decreasing to 60% at 20m"]
         ],
         "description_trans": {
           "ko": "산탄총을 발사하여 전방의 적들에게 산탄 피해를 입힙니다.",
@@ -1959,7 +1962,7 @@
           ["Self Reduce Healing Proportion", "25%"],
           ["Movement Speed Boost", "1.5 m/s"],
           ["Max Attack Speed Boost Buff Stack", "10"],
-          ["Left Click Hit Buff Stack", "1"],
+          ["Left Click Hit Buff Stack", "2"],
           ["Shift Hit Buff Stack", "5"],
           ["Attack Speed Boost Proportion from Each Buff Stack", "10%"],
           ["Duration of Each Buff Stack", "1s"],
@@ -2129,7 +2132,7 @@
           ["Melee Range", "4m"],
           ["Shield Flying Speed", "60m/s"],
           ["Max Flying Distance", "25m"],
-          ["Damage", "Melee Attack Damage: 45, Flying Shield Damage: 45"],
+          ["Damage", "Melee Attack Damage: 45, Flying Shield Damage: 50"],
           ["Attack Interval", "Melee 1st Hit: 0.4s, Melee 2nd Hit: 0.5s, Flying Shield 1st Hit: 0.5s, Flying Shield 2nd Hit: 0.57s"],
           ["Ammo", "Up to 4 throws"],
           ["Critical Hit", "No"],
@@ -2148,7 +2151,7 @@
         },
         "name": "SUPER-SOLDIER SLAM",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/2la9l05kjlraq/skills/vanguard-06_e3692aa4.png",
-        "description": "Slam down from the sky onto the targeted area, Launching Up enemies",
+        "description": "Slam down from the sky onto the targeted area",
         "stats": [
           ["Casting", "Targeted"],
           ["Maximum Distance", "20m (horizontal)"],
@@ -2156,8 +2159,8 @@
           ["Cooldown", "12s"]
         ],
         "description_trans": {
-          "ko": "상공에서 목표 지점으로 내리찍어 범위 내 적들을 공중으로 띄웁니다.",
-          "ja": "上空から目標地点へ強打し、範囲内の敵を打ち上げる。"
+          "ko": "Slam down from the sky onto the targeted area",
+          "ja": "Slam down from the sky onto the targeted area"
         }
       },
       {
@@ -2171,9 +2174,9 @@
         "description": "Raise the shield to deflect incoming projectiles, sending them ricocheting in random directions",
         "stats": [
           ["Casting", "Channeled"],
-          ["Maximum Shield Value", "350"],
+          ["Maximum Shield Value", "300"],
           ["Recovery Shield Value", "50/s"],
-          ["Delayed Recovery After Release", "4s"],
+          ["Delayed Recovery After Release", "2s"],
           ["Cooldown After Destroyed", "5s"],
           ["Cooldown", "1s"],
           ["Ricochet Damage Falloff", "50%"]
@@ -2345,7 +2348,8 @@
         "stats": [
           ["Cooldown", "15s"],
           ["Ability Duration", "10s"],
-          ["Thunderous Shield Damage", "45"]
+          ["Thunderous Shield Damage", "50"],
+          ["Special Effect", "Automatically target enemies near the crosshair"]
         ],
         "description_trans": {
           "ko": "센티넬 스트라이크(Sentinel Strike)를 번개 방패 투사체로 변형시킵니다. 적에게 2회 타격 성공 후, 캡틴 아메리카가 관통하는 번개 방패를 4회 연속으로 투척합니다.",
@@ -2589,7 +2593,7 @@
             "description": "Perform four rapid dashes, healing allies and damaging enemies along the path",
             "stats": [
               ["Casting", "Persistent Spell Field"],
-              ["Damage", "30/s"],
+              ["Damage", "45/s"],
               ["Healing Amount", "250/s"],
               ["Range", "A cylindrical spell field with a 4m radius and 15m in length"],
               ["Duration", "13s"],
@@ -2673,13 +2677,14 @@
             "stats": [
               ["Casting", "Single-cast projectile that generates a spell area upon impact"],
               ["Special Effect", "The projectile features an attraction effect, pulling in the closest target to the crosshair and creating a spell field upon impact. This spell field provides healing effects"],
-              ["Damage", "18 damage per round"],
+              ["Damage", "20 damage per round"],
               ["Healing per Hit", "15 per hit"],
               ["Area of Effect Healing", "20 per hit"],
               ["Range", "8m spherical radius"],
               ["Fire Rate", "2.27 hits per second"],
               ["Ammo", "12"],
-              ["Critical Hit", "No"]
+              ["Critical Hit", "No"],
+              ["Projectile Speed", "80m/s"]
             ],
             "description_trans": {
               "ko": "튕겨 다니는 Lightforce Dagger를 날려 적에게 피해를 입히고 주변 아군을 치유합니다.",
@@ -2719,7 +2724,7 @@
             "description": "Perform four rapid dashes, healing allies and damaging enemies along the path",
             "stats": [
               ["Casting", "Persistent Spell Field"],
-              ["Damage", "30/s"],
+              ["Damage", "45/s"],
               ["Healing Amount", "250/s"],
               ["Range", "A cylindrical spell field with a 4m radius and 15m in length"],
               ["Duration", "13s"],
@@ -2974,7 +2979,7 @@
         },
         "stats": [
           ["Cooldown", "15s"],
-          ["Burn Damage", "7/hit, 2 times per second"],
+          ["Burn Damage", "5/hit, 2 times per second"],
           ["Burn Damage Duration", "3s"],
           ["Spark Detonation Damage", "50% of remaining Ignite damage"]
         ],
@@ -3015,7 +3020,7 @@
         "tier": "base",
         "name": "KINETIC KIN",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-0fiivwpc3axbz/base_eb06b3fb.png",
-        "description": "Release stored kinetic energy to enter an enhanced state for a duration. While active, Cyclops gains significantly increased movement speed and jump height.",
+        "description": "Release stored kinetic energy to enter an enhanced state for a duration. While active, Cyclops gains increased movement speed, jump height, and attack speed for both Optic Blast and Concussive Beam.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-0fiivwpc3axbz/avatar_03a7f8ee.png",
         "partner_name": {
           "en": "GAMBIT",
@@ -3031,7 +3036,9 @@
           ["Cooldown", "15s"],
           ["Duration", "8s"],
           ["Movement Boost", "40%"],
-          ["Enhanced Jump Speed", "5m/s"]
+          ["Enhanced Jump Speed", "5m/s"],
+          ["Optic Blast Attack Speed Boost", "12%"],
+          ["Concussive Beam Attack Speed Boost", "8%"]
         ],
         "description_trans": {
           "ko": "저장된 키네틱 에너지를 해방하여 일정 시간 강화 상태에 진입합니다. 강화 상태 동안 사이클롭스의 이동 속도와 점프 높이가 대폭 증가합니다.",
@@ -3044,7 +3051,7 @@
         "tier": "enhanced",
         "name": "KINETIC KIN",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-0fiivwpc3axbz/base_eb06b3fb.png",
-        "description": "When teaming up with Gambit, during the enhanced state, the attack speeds for both Optic Blast and Concussive Beam are increased.",
+        "description": "When teaming up with Gambit, during the enhanced state, the attack speeds for both Optic Blast and Concussive Beam are further increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-0fiivwpc3axbz/avatar_03a7f8ee.png",
         "partner_name": {
           "en": "GAMBIT",
@@ -3202,7 +3209,7 @@
         },
         "name": "INFERNAL FURY",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0ecye05qgza4p/skills/duelist-05_a7f36a7d.png",
-        "description": "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, while Devil's Throw Slows enemies on hit and temporarily enables Cross Interrogation",
+        "description": "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, and temporarily enables Cross Interrogation",
         "stats": [
           ["Special Effect", "During the activation, Daredevil can unleash Devil's Chain or Devil's Throw. Enable Righteous Cross within 5 seconds after using this ability"],
           ["Fury Required for Activation", "60"],
@@ -3216,15 +3223,13 @@
           ["Damage", "40. Cause 65 damage when the target caught in the high damage range"],
           ["Devil's Throw", ""],
           ["Projectile Speed", "150m/s"],
-          ["Projectile Damage", "30"],
+          ["Projectile Damage", "25"],
           ["Max Number of Ricochets", "4. Up to 2 ricochets if there are no targets"],
-          ["Special Effect", "Devil's Throw slows enemies on hit"],
-          ["Slow Rate", "20%"],
           ["Bonus Health Gained", "50"]
         ],
         "description_trans": {
-          "ko": "분노를 소모하여 사슬 공격이나 투척 공격을 펼칩니다. 사슬 공격은 피해를 추가 체력으로 변환하며, 투척 공격은 적을 감속시킵니다.",
-          "ja": "フューリーを消費して鎖攻撃または投擲攻撃を放つ。鎖攻撃は与ダメージを追加空力に変換し、投擲は敵にスロウを与える。"
+          "ko": "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, and temporarily enables Cross Interrogation",
+          "ja": "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, and temporarily enables Cross Interrogation"
         }
       },
       {
@@ -3362,7 +3367,7 @@
           ["Cooldown", "12s"],
           ["Spell Field Range", "8.5m radius, 5m tall, 120° cone spell field"],
           ["Damage", "55"],
-          ["Slow Rate", "40% for 1.5s"]
+          ["Slow Rate", "25% for 1.5s"]
         ],
         "description_trans": {
           "ko": "데빌 체인(Devil's Chain)을 십자 형태로 휘둘러 전방의 적들에게 피해를 입히고 둔화(Slow)를 부여합니다.",
@@ -3710,7 +3715,7 @@
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3fwwmrinftem5/skills/vanguard-04_1bbb3b86.png",
         "description": "Yup, I can double jump in midair! During The Big Test and its upgrade, I can also stomp heads and wall jump to reset its cooldown. Stomp enemies so hard they won't get near my team!",
         "stats": [
-          ["Cooldown", "6s"],
+          ["Cooldown", "6s (reduced to 3s when stomping another character's head)"],
           ["Maximum Jump Distance", "16m"]
         ],
         "description_trans": {
@@ -4183,16 +4188,15 @@
         },
         "name": "BUNNY HOP",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3fwwmrinftem5/skills/duelist-04_eadcfea0.png",
-        "description": "Hippity-hoppity, Deadpool's on your property! Watch me squeeze in a second jump midair! Hop on heads or kick off walls with Bunny Hop to refresh the cooldown, and if I land on someone? Free health for me, and a headache for them. Whee!",
+        "description": "Hippity-hoppity, Deadpool's on your property! Watch me squeeze in a second jump midair! Hop on heads or kick off walls with Bunny Hop to refresh the cooldown, and if I land on someone? A headache for them. Whee!",
         "stats": [
           ["Damage", "25"],
-          ["Bonus Health", "25, up to 50"],
           ["Cooldown", "6s"],
           ["Special Effect", "Refresh the cooldown if it hits an enemy."]
         ],
         "description_trans": {
-          "ko": "깡충깡충 데드풀님이 나가신다! 공중에서 2단 점프 시전! 머리통을 밟거나 벽을 차서 쿨타임을 초기화하고 적 위에 착지하면 난 체력 회복, 쟨 두통 당첨!",
-          "ja": "ピョンピョン跳ねてデッドプール様のお通りだ！空中で2段ジャンプ！頭を踏むか壁を蹴ってリセット、敵の上に着地すれば俺は回復、相手は脳震盪だ！"
+          "ko": "Hippity-hoppity, Deadpool's on your property! Watch me squeeze in a second jump midair! Hop on heads or kick off walls with Bunny Hop to refresh the cooldown, and if I land on someone? A headache for them. Whee!",
+          "ja": "Hippity-hoppity, Deadpool's on your property! Watch me squeeze in a second jump midair! Hop on heads or kick off walls with Bunny Hop to refresh the cooldown, and if I land on someone? A headache for them. Whee!"
         }
       },
       {
@@ -4206,9 +4210,10 @@
         "description": "Out of combat? I'm healing up, staying battle-ready to protect my team. And if I'm about to croak? Surprise! I get a free pass, and my health zooms back up. Nice try, villains",
         "stats": [
           ["Healing Over Time", "25/s"],
-          ["Healing Over Time from Activated Healing Factor", "50/s"],
+          ["Healing Over Time from Activated Healing Factor", "60/s"],
           ["Cooldown", "45s"],
-          ["Special Effect", "The healing factor kicks in after Deadpool has been out of combat for 5s. If Deadpool takes more than 200 damage within a two-second window, the healing factor activates and boosts the healing"]
+          ["Special Effect", "The healing factor kicks in after Deadpool has been out of combat for 5s. If Deadpool takes more than 200 damage within a two-second window, the healing factor activates and boosts the healing"],
+          ["Activated Healing Factor Duration", "5s"]
         ],
         "description_trans": {
           "ko": "비전투 상태면 초고속으로 치유돼! 그리고 내가 죽을 것 같다고? 짠! 부활 찬스로 순식간에 체력이 꽉 차오르지. 수고했다 악당 녀석들아!",
@@ -4685,7 +4690,7 @@
           ["Damage", "25"],
           ["Healing", "35"],
           ["Cooldown", "6s"],
-          ["Special Effect", "Refresh the cooldown if it hits an enemy or an ally. Transform the next katana base attack to a Stab."]
+          ["Special Effect", "Refresh the cooldown if it hits an enemy."]
         ],
         "description_trans": {
           "ko": "그래, 나 공중 2단 점프할 수 있어! The Big Test 도중엔 적 대가리를 밟고 벽점프해서 쿨타임을 초기화하지! 아주 납작하게 밟아줄 테다!",
@@ -4903,17 +4908,16 @@
         },
         "name": "IMPACT BEAM",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/1udf35cfda1w5/skills/vanguard-02_92384ce6.png",
-        "description": "Unleash a devastating beam of energy that inflicts a Bleed and Slow.",
+        "description": "Unleash a devastating beam of energy that inflicts a Bleed.",
         "stats": [
           ["Ability Duration", "3.3s"],
           ["Attack Range", "17m"],
           ["Spell Field Damage", "40/s"],
-          ["Spell Field Radius", "1.2m"],
-          ["Slow Effect", "15% for 2s"]
+          ["Spell Field Radius", "1.2m"]
         ],
         "description_trans": {
-          "ko": "파괴적인 에너지 광선을 발사합니다.",
-          "ja": "破壊的なエネルギービームを放つ。"
+          "ko": "Unleash a devastating beam of energy that inflicts a Bleed.",
+          "ja": "Unleash a devastating beam of energy that inflicts a Bleed."
         }
       },
       {
@@ -4991,7 +4995,7 @@
         "stats": [
           ["Cooldown", "8s"],
           ["Bite Damge", "First 4 hits: 15 each; 5th hit: 30"],
-          ["Bonus Damage", "First 4 hits: 8% Maximum Health each; 5th hit: 12% Maximum Health"]
+          ["Bonus Damage", "First 4 hits: 6% Maximum Health each; 5th hit: 12% Maximum Health"]
         ],
         "description_trans": {
           "ko": "연속으로 물어뜯어 입힌 피해를 추가 체력으로 전환합니다. 출혈 중인 적에게 추가 피해를 입힙니다.",
@@ -5273,7 +5277,7 @@
         "stats": [
           ["Casting", "Single-cast spell field that surrounds the caster"],
           ["Range", "8m spherical radius"],
-          ["Damage", "Each point of Dark Magic deals 1.3 damage"],
+          ["Damage", "Each point of Dark Magic deals 1.2 damage"],
           ["Cooldown", "6s"]
         ],
         "description_trans": {
@@ -5340,7 +5344,7 @@
           "ja": "E"
         },
         "stats": [
-          ["Damage", "Each point of Dark Magic deals 1.3 damage."],
+          ["Damage", "Each point of Dark Magic deals 1.2 damage."],
           ["Range", "10m spherical radius spell field"],
           ["Cooldown", "6s"]
         ],
@@ -5394,7 +5398,7 @@
           "ja": "E"
         },
         "stats": [
-          ["Damage", "Each point of Dark Magic deals 1.3 damage."],
+          ["Damage", "Each point of Dark Magic deals 1.2 damage."],
           ["Range", "8m spherical radius spell field"],
           ["Cooldown", "6s"],
           ["Shield of the Seraphim Health Boost", "100"],
@@ -5430,6 +5434,310 @@
         "description_trans": {
           "ko": "인비저블 우먼과 함께 플레이 시, 사이오닉 소용돌이로 적에게 입힌 피해에 비례하여 닥터 스트레인지가 추가 체력을 획득합니다.",
           "ja": "インビジブル・ウーマンとチームアップ時、サイオニック・ヴォルテックスが敵に与えたダメージに比例して、ドクター・ストレンジが追加体力を獲得する。"
+        }
+      }
+    ]
+  },
+  {
+    "id": "36d3yjxcefa4b",
+    "name": "DRACULA",
+    "names": {
+      "en": "DRACULA",
+      "ko": "DRACULA",
+      "ja": "DRACULA"
+    },
+    "role": "VANGUARD",
+    "roles": [
+      "VANGUARD"
+    ],
+    "role_name": {
+      "en": "Vanguard",
+      "ko": "뱅가드 (돌격)",
+      "ja": "ヴァンガード (タンク)"
+    },
+    "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/card-image_56e0a277.png",
+    "full_img": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/avatar_8dcf1214.png",
+    "base_stats": {
+      "Health": "600",
+      "Movement Speed": "6 m/s",
+      "Movement Mode": "Ground"
+    },
+    "skills": [
+      {
+        "key": "Left Click",
+        "key_trans": {
+          "ko": "마우스 좌클릭",
+          "ja": "左クリック"
+        },
+        "name": "ALCHEMICAL CLEAVE",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/skills/vanguard-01_b6694ff6.png",
+        "description": "Slash forward. Holding at least 1 Blood Crystal extends range, and each crystal increases damage.",
+        "stats": [
+          ["Casting", "Melee"],
+          ["Damage (0–3 Crystals)", "1st Strike: 20×2 (2-hit combo); 2nd Strike: 42; 3rd Strike: 42"],
+          ["Damage (4+ Crystals)", "1st Strike: 24×2 (2-hit combo); 2nd Strike: 52; 3rd Strike: 52"],
+          ["Damage Falloff", "Falloff begins at 6m, decreasing to 75% at 10m"],
+          ["Attack Interval", "1st Strike: 0.6s (2 slashes); 2nd Strike: 0.6s; 3rd Strike: 0.7s"],
+          ["Maximum Distance", "8m without Crystals; 10m with Crystals"]
+        ],
+        "description_trans": {
+          "ko": "Slash forward. Holding at least 1 Blood Crystal extends range, and each crystal increases damage.",
+          "ja": "Slash forward. Holding at least 1 Blood Crystal extends range, and each crystal increases damage."
+        }
+      },
+      {
+        "key": "Right Click",
+        "key_trans": {
+          "ko": "마우스 우클릭",
+          "ja": "右クリック"
+        },
+        "name": "CRIMSON SURGE",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/skills/vanguard-04_353424e1.png",
+        "description": "Fire a torrent of blood that pulls struck foes toward you and applies Corrosion, dealing damage over time.",
+        "stats": [
+          ["Cooldown", "2 charges, with each charge taking 8s to recharge."],
+          ["Cast Interval", "2s"],
+          ["Damage", "70"],
+          ["Projectile Speed", "80m/s"],
+          ["Pull Effect", "Within 8m: pulls to 3m in front of Dracula; beyond 8m: pulls 5m toward Dracula"],
+          ["Corrosion Damage", "20/s for 2s"]
+        ],
+        "description_trans": {
+          "ko": "Fire a torrent of blood that pulls struck foes toward you and applies Corrosion, dealing damage over time.",
+          "ja": "Fire a torrent of blood that pulls struck foes toward you and applies Corrosion, dealing damage over time."
+        }
+      },
+      {
+        "key": "Q",
+        "key_trans": {
+          "ko": "Q (궁극기)",
+          "ja": "Q (アルティメット)"
+        },
+        "name": "ETERNAL NIGHT",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/skills/vanguard-07_e9845c7b.png",
+        "description": "Turn nearby allies into Thralls while gaining a Speed Boost and enhanced Lifesteal. A portion of Thralls' damage and healing heals you. If you survive until the ability ends, any defeated Thralls revive beside you with partial Health.",
+        "stats": [
+          ["Energy Cost", "3400"],
+          ["Duration", "10s"],
+          ["Thrall Conversion Range", "15m radius"],
+          ["Self Speed Boost", "40%"],
+          ["Self Lifesteal Boost", "15%"],
+          ["Thrall Damage-to-healing Ratio", "15%"],
+          ["Thrall Healing-to-healing Ratio", "15%"],
+          ["Thrall Revival Health", "50% Max Health"]
+        ],
+        "description_trans": {
+          "ko": "Turn nearby allies into Thralls while gaining a Speed Boost and enhanced Lifesteal. A portion of Thralls' damage and healing heals you. If you survive until the ability ends, any defeated Thralls revive beside you with partial Health.",
+          "ja": "Turn nearby allies into Thralls while gaining a Speed Boost and enhanced Lifesteal. A portion of Thralls' damage and healing heals you. If you survive until the ability ends, any defeated Thralls revive beside you with partial Health."
+        }
+      },
+      {
+        "key": "Shift",
+        "key_trans": {
+          "ko": "Shift",
+          "ja": "Shift"
+        },
+        "name": "PHANTOM CLOUD",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/skills/vanguard-06_425bfd4c.png",
+        "description": "Turn into a bat swarm to reduce incoming damage and continuously damage nearby foes. If not ended early, it consumes Blood Crystals one by one upon expiring to extend flight; more crystals spent grant higher Movement Speed.",
+        "stats": [
+          ["Cooldown", "15s"],
+          ["Duration", "2s"],
+          ["Crystal Extension", "+1s per Blood Crystal consumed"],
+          ["Damage", "45/s"],
+          ["Damage Range", "5m radius"],
+          ["Speed Boost", "Base / 1 Crystal: +40%; 2 Crystals: +55%; 3+ Crystals: +70%"],
+          ["Damage Reduction", "40%"]
+        ],
+        "description_trans": {
+          "ko": "Turn into a bat swarm to reduce incoming damage and continuously damage nearby foes. If not ended early, it consumes Blood Crystals one by one upon expiring to extend flight; more crystals spent grant higher Movement Speed.",
+          "ja": "Turn into a bat swarm to reduce incoming damage and continuously damage nearby foes. If not ended early, it consumes Blood Crystals one by one upon expiring to extend flight; more crystals spent grant higher Movement Speed."
+        }
+      },
+      {
+        "key": "E",
+        "key_trans": {
+          "ko": "E",
+          "ja": "E"
+        },
+        "name": "SCARLET SACRAMENT",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/skills/vanguard-05_16d405f1.png",
+        "description": "Conjure a blade array that continuously damages foes inside; its perimeter Slows and applies Corrosion. If not ended early, it consumes Blood Crystals one by one upon expiring to extend its duration, firing a homing Crimson Vortex at the nearest foe per crystal.",
+        "stats": [
+          ["Cooldown", "15s"],
+          ["Duration", "3s"],
+          ["Crystal Extension", "+2s per Blood Crystal consumed"],
+          ["Blade Array Damage", "20/s"],
+          ["Blade Array Range", "8m radius, 4m height"],
+          ["Blood Barrier Health", "200"],
+          ["Barrier Crossing Effect", "25% Slow for 1s; applies Corrosion (20/s for 2s)"],
+          ["Crimson Vortex Damage", "1/2/3+ Crystals consumed: 40/45/50/s"],
+          ["Crimson Vortex Range", "1/2/3+ Crystals consumed: 5m/6m/7m radius"],
+          ["Crimson Vortex Duration", "1s"],
+          ["Crimson Vortex Movement Speed", "10m/s (12.4m tracking radius)"]
+        ],
+        "description_trans": {
+          "ko": "Conjure a blade array that continuously damages foes inside; its perimeter Slows and applies Corrosion. If not ended early, it consumes Blood Crystals one by one upon expiring to extend its duration, firing a homing Crimson Vortex at the nearest foe per crystal.",
+          "ja": "Conjure a blade array that continuously damages foes inside; its perimeter Slows and applies Corrosion. If not ended early, it consumes Blood Crystals one by one upon expiring to extend its duration, firing a homing Crimson Vortex at the nearest foe per crystal."
+        }
+      },
+      {
+        "key": "F",
+        "key_trans": {
+          "ko": "F",
+          "ja": "F"
+        },
+        "name": "BLOOD SHIELD",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/skills/vanguard-03_85f0637c.png",
+        "description": "Consume Blood Crystals to form a blood shield that blocks incoming damage.",
+        "stats": [
+          ["Cooldown", "2s"],
+          ["Cost", "2 Blood Crystals"],
+          ["Shield", "125"],
+          ["Shield Duration", "Up to 2s (decays at 150/s after 1s)"]
+        ],
+        "description_trans": {
+          "ko": "Consume Blood Crystals to form a blood shield that blocks incoming damage.",
+          "ja": "Consume Blood Crystals to form a blood shield that blocks incoming damage."
+        }
+      },
+      {
+        "key": "Passive",
+        "key_trans": {
+          "ko": "패시브",
+          "ja": "パッシブ"
+        },
+        "name": "VAMPIRIC THIRST",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/36d3yjxcefa4b/skills/vanguard-02_cefd5106.png",
+        "description": "Dealing damage grants Lifesteal, converting a portion of Lifesteal healing into Blood.",
+        "stats": [
+          ["Lifesteal Ratio", "25%"],
+          ["Healing-to-blood Ratio", "10.75x Blood gain multiplier from Corrosion damage Lifesteal"],
+          ["Blood-to-crystal Ratio", "125 Blood converts into 1 Blood Crystal"],
+          ["Max Blood Crystals", "5"]
+        ],
+        "description_trans": {
+          "ko": "Dealing damage grants Lifesteal, converting a portion of Lifesteal healing into Blood.",
+          "ja": "Dealing damage grants Lifesteal, converting a portion of Lifesteal healing into Blood."
+        }
+      }
+    ],
+    "teamups": [
+      {
+        "loadout_number": 1,
+        "loadout_name": "VAMPIRIC VERSES",
+        "tier": "base",
+        "name": "VAMPIRIC VERSES",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-1885sylnb9foa/base_ded25bf6.png",
+        "description": "Launch multiple piercing blood swords that deal damage and apply Corrosion to enemies in their path, stopping and spinning in place upon reaching maximum distance or hitting terrain.",
+        "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-1885sylnb9foa/avatar_c5087373.png",
+        "partner_name": {
+          "en": "DOCTOR STRANGE",
+          "ko": "닥터 스트레인지",
+          "ja": "ドクター・ストレンジ"
+        },
+        "key": "C",
+        "key_trans": {
+          "ko": "C",
+          "ja": "C"
+        },
+        "stats": [
+          ["Cooldown", "15s"],
+          ["Blood Swords", "5"],
+          ["Projectile Damage", "35 per sword (multi-hit falloff on same target: 100%/60%/40%/30%/20%)"],
+          ["Projectile Speed", "80m/s"],
+          ["Maximum Flight Distance", "20m"],
+          ["Spinning Damage", "22.5/s (multi-hit falloff on same target: 100%/60%/40%/30%/20%)"],
+          ["Spinning Range", "1.5m radius"],
+          ["Spinning Duration", "2s"],
+          ["Hit Effect", "Applies Corrosion (20/s for 2s)"]
+        ],
+        "description_trans": {
+          "ko": "Launch multiple piercing blood swords that deal damage and apply Corrosion to enemies in their path, stopping and spinning in place upon reaching maximum distance or hitting terrain.",
+          "ja": "Launch multiple piercing blood swords that deal damage and apply Corrosion to enemies in their path, stopping and spinning in place upon reaching maximum distance or hitting terrain."
+        }
+      },
+      {
+        "loadout_number": 1,
+        "loadout_name": "VAMPIRIC VERSES",
+        "tier": "enhanced",
+        "name": "VAMPIRIC VERSES",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-1885sylnb9foa/enhanced_f7cb7a33.png",
+        "description": "When teaming up with Doctor Strange, recast the ability to recall the blood swords, dealing damage and applying Corrosion to all foes in their path.",
+        "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-1885sylnb9foa/avatar_c5087373.png",
+        "partner_name": {
+          "en": "DOCTOR STRANGE",
+          "ko": "닥터 스트레인지",
+          "ja": "ドクター・ストレンジ"
+        },
+        "key": "C",
+        "key_trans": {
+          "ko": "C",
+          "ja": "C"
+        },
+        "stats": [
+          ["Recall Damage", "35 per sword (multi-hit falloff on same target: 100%/60%/40%/30%/20%)"],
+          ["Recall Speed", "80m/s"],
+          ["Recall Hit Effect", "Applies Corrosion (20/s for 2s)"]
+        ],
+        "description_trans": {
+          "ko": "When teaming up with Doctor Strange, recast the ability to recall the blood swords, dealing damage and applying Corrosion to all foes in their path.",
+          "ja": "When teaming up with Doctor Strange, recast the ability to recall the blood swords, dealing damage and applying Corrosion to all foes in their path."
+        }
+      },
+      {
+        "loadout_number": 2,
+        "loadout_name": "FEAST OF FANGS",
+        "tier": "base",
+        "name": "FEAST OF FANGS",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-09hxm7p0c7nmn/base_10f48d70.png",
+        "description": "Continuously generate Blood for a period when Health drops below half.",
+        "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-09hxm7p0c7nmn/avatar_8ac2e8da.png",
+        "partner_name": {
+          "en": "WOLVERINE",
+          "ko": "울버린",
+          "ja": "ウルヴァリン"
+        },
+        "key": "Passive",
+        "key_trans": {
+          "ko": "패시브",
+          "ja": "パッシブ"
+        },
+        "stats": [
+          ["Cooldown", "45s"],
+          ["Trigger Condition", "Health below 50%"],
+          ["Continuous Blood Gain", "125/s for 5s"]
+        ],
+        "description_trans": {
+          "ko": "Continuously generate Blood for a period when Health drops below half.",
+          "ja": "Continuously generate Blood for a period when Health drops below half."
+        }
+      },
+      {
+        "loadout_number": 2,
+        "loadout_name": "FEAST OF FANGS",
+        "tier": "enhanced",
+        "name": "FEAST OF FANGS",
+        "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-09hxm7p0c7nmn/enhanced_10f48d70.png",
+        "description": "When teaming up with Wolverine, Dracula's maximum Blood Crystal cap is increased, and he generates even more Blood when Health drops below half.",
+        "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/36d3yjxcefa4b-09hxm7p0c7nmn/avatar_8ac2e8da.png",
+        "partner_name": {
+          "en": "WOLVERINE",
+          "ko": "울버린",
+          "ja": "ウルヴァリン"
+        },
+        "key": "Passive",
+        "key_trans": {
+          "ko": "패시브",
+          "ja": "パッシブ"
+        },
+        "stats": [
+          ["Max Blood Crystals", "6"],
+          ["Enhanced Continuous Blood Gain", "125/s for 6s"]
+        ],
+        "description_trans": {
+          "ko": "When teaming up with Wolverine, Dracula's maximum Blood Crystal cap is increased, and he generates even more Blood when Health drops below half.",
+          "ja": "When teaming up with Wolverine, Dracula's maximum Blood Crystal cap is increased, and he generates even more Blood when Health drops below half."
         }
       }
     ]
@@ -5611,12 +5919,12 @@
         },
         "name": "SMOKY SNARE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/1a68bjjit9agr/skills/duelist-07_aaf8d3d2.png",
-        "description": "Launch a trap containing the monster Diablo. Once deployed, it becomes Invisible and Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free",
+        "description": "Launch a trap containing the monster Diablo. Once deployed, it becomes Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free",
         "stats": [
           ["Cooldown", "12s"],
           ["Trap Health", "100"],
           ["Maximum Immobilizing Duration", "1.2s"],
-          ["Special Effect 1", "The trap becomes Invisible and Invulnerable after one-second deployment"],
+          ["Special Effect 1", "The trap is visible immediately upon cast, and becomes Invulnerable after deployment until triggered"],
           ["Triggered Trap Damage", "Cause 5 damage every 0.2s, last 1.2s"],
           ["Summons' Health", "50"],
           ["Special Effect 2", "Defeat the summon to end the Immobolized state early"],
@@ -5626,8 +5934,8 @@
           ["Maximum Dash Speed", "60m/s"]
         ],
         "description_trans": {
-          "ko": "괴수 디아블로가 든 덫을 설치합니다. 투명 무적 상태로 잠복하다가 적이 밟으면 속박하고 피해를 입힙니다.",
-          "ja": "怪獣ディアブロのトラップを投擲設置する。透明・無敵で潜伏し、敵が作動させると拘束してダメージを与える。"
+          "ko": "Launch a trap containing the monster Diablo. Once deployed, it becomes Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free",
+          "ja": "Launch a trap containing the monster Diablo. Once deployed, it becomes Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free"
         }
       },
       {
@@ -6026,7 +6334,7 @@
         "description": "Emma Frost releases winter energy forward, dealing damage and Slowto enemies. She can also enhance her diamond form, condensing frost in front of her to form Zero Diamondthat blocks enemy attacks and movement.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2medpbnf8yfaj-1zvubw4gcz9v9/avatar_f2e807d3.png",
         "partner_name": {
-          "en": "LUNA SNOW",
+          "en": "Luna Snow",
           "ko": "루나 스노우",
           "ja": "ルナ・スノー"
         },
@@ -6056,7 +6364,7 @@
         "description": "When Emma Frost teams up with Luna Snow, after activating Diamond Form, all ability damage applies Slow, and Soul Wavealso applies Slow.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2medpbnf8yfaj-1zvubw4gcz9v9/avatar_f2e807d3.png",
         "partner_name": {
-          "en": "LUNA SNOW",
+          "en": "Luna Snow",
           "ko": "루나 스노우",
           "ja": "ルナ・スノー"
         },
@@ -6183,7 +6491,8 @@
           ["Damage Spell Field Range", "5m spherical radius"],
           ["Damage", "45/s"],
           ["Healing Spell Field Range", "8m spherical radius spell field"],
-          ["Healing Amount", "70/s"]
+          ["Healing Amount", "70/s"],
+          ["Special Effect", "Successfully blocking projectiles restores 1 Sleight of Hand card for Gambit"]
         ],
         "description_trans": {
           "ko": "폭죽 에너지가 깃든 봉을 회전시킵니다. 방출되는 폭죽 불꽃이 주변 아군을 치유합니다. 동시에 근거리 적에게 피해를 입히며 봉의 빠른 회전이 대부분의 적 투사체를 막아냅니다.",
@@ -6306,8 +6615,8 @@
               ["Movement Speed Boost Ratio", "30%"],
               ["Enhanced Damage Ratio", "20%"],
               ["Damage Trigger Interval", "0.5s"],
-              ["Healing Over Time", "55/s"],
-              ["Ultimate Abilities Charge Acceleration Ratio", "20%"],
+              ["Healing Over Time", "60/s"],
+              ["Ultimate Abilities Charge Acceleration Ratio", "10%"],
               ["Spell Field Duration", "8s"]
             ],
             "description_trans": {
@@ -6586,7 +6895,7 @@
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3srgsedhnqwpy/skills/duelist-05_57f56da0.png",
         "description": "Surge forward as an Invincible symbiote mass, leaving a Black Berserker behind and driving all active Berserkers into a Frenzied State. Upon landing, manifest a Necroverse that continuously damages trapped enemies, converting them into Bonus Health",
         "stats": [
-          ["Cooldown", "12s"],
+          ["Cooldown", "15s"],
           ["Ability Duration", "1.5s"],
           ["Movement Boost", "10m/s"],
           ["Attack Speed Boost to Frenzied Berserkers", "40%"],
@@ -6799,7 +7108,7 @@
     "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3ab3nnuhj0l01/card-image_a0358056.png",
     "full_img": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3ab3nnuhj0l01/avatar_c3d3dddb.png",
     "base_stats": {
-      "Health": "850",
+      "Health": "825",
       "Movement Speed": "6 m/s",
       "Movement Mode": "Ground"
     },
@@ -6861,7 +7170,7 @@
           ["Casting", "Single-cast projectile with a downward delay that creates a spell field upon impact"],
           ["Projectile Speed", "60m/s"],
           ["Range", "8m spherical radius"],
-          ["Damage", "The projectile deals 10 damage, while the spell field deals 70 damage. While imprisoning enemies, it deals 20 damage every 0.5s"],
+          ["Damage", "The projectile deals 10 damage, while the spell field deals 70 damage. While imprisoning enemies, it deals 25 damage every 0.5s"],
           ["Energy Cost", "2800"],
           ["Special Effect", "Imprison enemies for 3.5s"]
         ],
@@ -7029,7 +7338,7 @@
         },
         "stats": [
           ["Cooldown", "20s"],
-          ["Shield Value", "400"],
+          ["Shield Value", "350"],
           ["Maximum Duration", "4s"],
           ["Healing Amount", "40/s"]
         ],
@@ -7421,7 +7730,7 @@
         "stats": [
           ["Casting", "Single-cast direct hit"],
           ["Damage", "80"],
-          ["Damage Falloff", "Falloff begins at 18m, decreasing to 75% at 35m"],
+          ["Damage Falloff", "Falloff begins at 18m, decreasing to 75% at 30m"],
           ["Fire Rate", "2 rounds per second"],
           ["Ammo", "10"],
           ["Critical Hit", "Yes"]
@@ -7519,7 +7828,7 @@
           ["Range", "3m spherical radius"],
           ["Spell Field Damage", "40"],
           ["Stun Duration", "0.3s"],
-          ["Cooldown", "10s"]
+          ["Cooldown", "12s"]
         ],
         "description_trans": {
           "ko": "헬의 폭발 구체를 투척하여 착탄 범위 내의 모든 적을 기절(Stun)시킵니다.",
@@ -8523,12 +8832,12 @@
           ["Range", "3m radius"],
           ["Slow Rate", "35%"],
           ["Slow Duration", "3s"],
-          ["Maximum Shield Value", "200"],
+          ["Maximum Shield Value", "150"],
           ["Special Effect 1", "Before the shield is destroyed, Invisible Woman can choose to reproject the shield onto a selected teammate at any time"],
           ["Special Effect 2", "After the shield has been damaged, Invisible Woman can press the F key to reclaim the shield and restore its value"],
           ["Special Effect 3", "If no Guardian Shield is present, pressing the recall key now deploys a shield in front of Invisible Woman"],
-          ["Recovery Shield Value per Second", "34"],
-          ["Cooldown After Destroyed", "6s"]
+          ["Recovery Shield Value per Second", "30"],
+          ["Cooldown After Destroyed", "5s"]
         ],
         "description_trans": {
           "ko": "지정 아군 또는 전방에 방벽을 생성하여 피해를 막고 지속 치유를 제공하며 통과하는 적을 감속시킵니다.",
@@ -8661,8 +8970,9 @@
           "ja": "右クリック"
         },
         "stats": [
-          ["Piercing Damage Boost Rate", "20%"],
-          ["Maximum Shield Value", "300"]
+          ["Piercing Damage Boost Rate", "12%"],
+          ["Maximum Shield Value", "225"],
+          ["Cooldown After Destroyed", "5s"]
         ],
         "description_trans": {
           "ko": "대상 아군에게 불꽃 방패(Flame Shield)를 생성하여 들어오는 피해를 막아내고 주변 모든 이에게 지속 치유 오라를 제공합니다. 아군이 불꽃 방패를 통과해 쏜 투사체는 공격력이 증가(Damage Boost)하며, 방패를 통과하려는 적은 둔화(Slow)됩니다.",
@@ -8688,7 +8998,7 @@
           "ja": "右クリック"
         },
         "stats": [
-          ["Maximum Shield Value", "400"]
+          ["Maximum Shield Value", "300"]
         ],
         "description_trans": {
           "ko": "휴먼 토치와 함께 플레이 시, 불꽃 방패의 반경이 더 넓어지고 방패 수치가 대폭 증가합니다.",
@@ -8717,7 +9027,8 @@
           ["Cooldown", "20s"],
           ["Ability Duration", "4s"],
           ["Healing Amount", "25/s"],
-          ["Movement Boost", "1.2m/s"]
+          ["Movement Boost", "1.2m/s"],
+          ["Re-stealth Interval After Breaking Invisibility", "0.6s"]
         ],
         "description_trans": {
           "ko": "인비저블 우먼과 주변 아군들이 은신(Invisible) 상태에 돌입하며 지속 치유와 이동 속도 증가를 얻습니다. 피해를 입거나 지속 시간이 끝나면 효과가 해제됩니다. 일정 시간 동안 전투에서 벗어나 있으면 다시 은신 상태로 진입합니다.",
@@ -8973,7 +9284,7 @@
         "description": "Unleash a powerful uppercut to Launch Up enemies; can be followed up with a sweeping kick after release.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "THE THING",
+          "en": "The Thing",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9001,7 +9312,7 @@
         "description": "When teaming up The Thing, the uppercut can still be chained directly into a sweeping leg kick, and the damage dealt is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "THE THING",
+          "en": "The Thing",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -11425,7 +11736,7 @@
           ["Casting", "Single-cast projectile with delayed impact"],
           ["Damage", "55 damage per round"],
           ["Projectile Speed", "150m/s"],
-          ["Damage Falloff", "No falloff"],
+          ["Damage Falloff", "Falloff begins at 20m, decreasing to 85% at 40m"],
           ["Fire Rate", "2.5 rounds per second"],
           ["Ammo", "15"],
           ["Critical Hit", "Yes"],
@@ -11931,11 +12242,12 @@
           "ja": "C"
         },
         "stats": [
-          ["Brawling Punch Damage", "65, 100 when fully charged"],
+          ["Brawling Punch Damage", "65, 90 when fully charged"],
           ["Time to Full Charge", "0.75s"],
           ["Max Hold Time", "0.75s"],
           ["Bonus Health Conversion Rate from Damage", "0.75"],
-          ["Max Bonus Health", "75"]
+          ["Max Bonus Health", "50"],
+          ["Attack Range", "15m"]
         ],
         "description_trans": {
           "ko": "싸움꾼 자세(brawler stance)에서 스트레치 펀치(Stretch Punch)가 차징형 스킬로 변경되어 전방 난타 펀치를 날립니다. 적을 맞추면 입힌 피해에 비례해 추가 체력을 얻으며, 최대 차징 시 적들을 띄워 올립니다.",
@@ -11962,11 +12274,12 @@
         },
         "stats": [
           ["Distended Hammer Cooldown", "3s"],
-          ["Distended Hammer Damage", "70, 100 when fully charged"],
+          ["Distended Hammer Damage", "70, 90 when fully charged"],
           ["Time to Full Charge", "1s"],
           ["Max Hold Time", "1s"],
           ["Bonus Health Conversion Rate from Damage", "0.75"],
-          ["Max Bonus Health", "75"]
+          ["Max Bonus Health", "50"],
+          ["Attack Range", "15m"]
         ],
         "description_trans": {
           "ko": "더 씽과 함께 플레이 시, 싸움꾼 자세에서 확장 잡기(Distended Grip) 역시 차징형 스킬로 변경되어 확장 망치를 내리찍습니다. 적을 맞추면 피해 비례 추가 체력을 얻고 최대 차징 시 적을 띄웁니다.",
@@ -12827,7 +13140,7 @@
         },
         "stats": [
           ["Damage", "10"],
-          ["Healing Amount", "40"],
+          ["Healing Amount", "30"],
           ["Range", "8m radius"]
         ],
         "description_trans": {
@@ -12918,7 +13231,7 @@
         },
         "name": "CYBER-WEB SNARE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3d57v7spb7z92/skills/vanguard-07_787e5d5e.png",
-        "description": "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni and allies gain Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
+        "description": "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
         "stats": [
           ["Casting", "Single-cast projectile with delayed impact"],
           ["Projectile Speed", "60 m/s"],
@@ -12929,12 +13242,11 @@
           ["Slow Duration", "1s"],
           ["Web-tracer Duration", "5s"],
           ["Special Effect 1", "If an enemy with a Web-Tracer is hit by the snare again, they will be Immobilized for 0.7s"],
-          ["Special Effect 2", "While trapped in the Cyber-Web, Peni Parker receives 25 healing per second. Any excess healing is converted into Bonus Health, up to a maximum of 150 Health, and grants a 25% Movement Boost"],
-          ["Special Effect 3", "Allies in Peni's Cyber-Webs now receive the same Healing Over Time and a Movement Boost effects as her. Movement Boost for allies is 25%, Healing is 15/s. Ally excess healing converts into Bonus Health, up to 25"]
+          ["Special Effect 2", "While trapped in the Cyber-Web, Peni Parker receives 25 healing per second. Any excess healing is converted into Bonus Health, up to a maximum of 150 Health, and grants a 25% Movement Boost"]
         ],
         "description_trans": {
-          "ko": "적을 속박하거나 바닥에 사이버 거미줄을 생성하는 첨단 웨빙을 투척합니다. 거미줄 영역 내에서 페니와 아군은 지속 치유와 이동 속도 증가를 얻으며, 초과 치유량은 추가 체력으로 전환됩니다.",
-          "ja": "敵を移動不能にするかサイバーウェブを生成する最新のウェブを放つ。ウェブ内ではペニと味方が持続回復と移動速度上昇を得て、超過回復分は追加空力に変換される。"
+          "ko": "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
+          "ja": "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health"
         }
       },
       {
@@ -12972,19 +13284,19 @@
         },
         "name": "BIONIC SPIDER-NEST",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3d57v7spb7z92/skills/vanguard-03_61f853f3.png",
-        "description": "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni and allies gain Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits",
+        "description": "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits",
         "stats": [
           ["Casting", "Targeted"],
           ["Maximum Distance", "10m"],
-          ["Spider-nest Health", "350"],
+          ["Spider-nest Health", "300"],
           ["Range", "12m spherical radius"],
           ["Damage", "Each Spider-Drone inflicts 40 damage"],
           ["Cooldown", "15s"],
           ["Special Effect", "Two Spider-Drones are generated every 3s, slows hit enemies by 8% for 2s, each hit stacks the effect and resets the slow period, stacking up to 40%"]
         ],
         "description_trans": {
-          "ko": "목표 지점에 생체 거미집(Bionic Spider-Nest)을 설치하여 주기적으로 스파이더 드론을 생성하고 거미줄 영역을 형성합니다. 영역 내 아군은 지속 치유와 가속을 얻고 초과 치유는 추가 체력으로 전환됩니다. 드론은 적 적중 시 중첩되는 둔화 효과를 부여합니다.",
-          "ja": "目標地点にバイオニック・スパイダーネストを展開し、定期的にスパイダードローンを生成してウェブ領域を構築する。ウェブ内の味方は持続回復と加速を得て、超過分は追加空力となる。ドローン命中時に重複するスロウ効果を付与する。"
+          "ko": "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits",
+          "ja": "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits"
         }
       },
       {
@@ -13124,7 +13436,7 @@
         },
         "stats": [
           ["Cooldown", "25s"],
-          ["Spider-nest Health", "250"],
+          ["Spider-nest Health", "200"],
           ["Armor Pack Generate Interval", "3s"],
           ["Bonus Health from Armor Pack", "45"]
         ],
@@ -13309,7 +13621,7 @@
         "tier": "base",
         "name": "CIRCLE OF LIFE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2ggfqgft8uagz-3jcs8kuv4wzpi/base_4e792e48.png",
-        "description": "Psionic Detonation is replaced by Phoenix Netherfire, applying a Telekinetic Mark to the targeted location. Upon hitting, it triggers an initial small explosion that briefly Stuns enemies, followed by two larger explosions that apply a Healing Reduction effect. Every single blast inflicts Sparks onto the enemies.",
+        "description": "Psionic Detonation is replaced by Phoenix Netherfire, applying a Telekinetic Mark to the targeted location. Upon hitting, it triggers an initial small explosion that briefly Stuns enemies, followed by two larger explosions. Every single blast inflicts Sparks onto the enemies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2ggfqgft8uagz-3srgsedhnqwpy/avatar_c08d79ad.png",
         "partner_name": {
           "en": "HELA",
@@ -13322,12 +13634,10 @@
           "ja": "右クリック"
         },
         "stats": [
-          ["Cooldown", "10s"],
-          ["First Spell Field Damage", "15"],
+          ["Cooldown", "8s"],
+          ["First Spell Field Damage", "20"],
           ["2nd & 3rd Spell Field Damage", "20"],
-          ["Stun Duration", "0.3s"],
-          ["Healing Reduction Amount", "40%"],
-          ["Healing Reduction Duration", "3s"]
+          ["Stun Duration", "0.3s"]
         ],
         "description_trans": {
           "ko": "사이오닉 기폭(Psionic Detonation)이 피닉스 네더파이어로 교체되어 목표 지점에 염동력 표식을 남깁니다. 적중 시 적을 잠시 기절(Stun)시키는 1차 소폭발을 일으킨 후 치유 감소 효과를 부여하는 2차 대폭발 2회를 연쇄 발생시킵니다. 모든 폭발은 적에게 불꽃(Sparks)을 남깁니다.",
@@ -13458,7 +13768,7 @@
         "description": "Unleash bolts with psionic crossbows to damage enemies and reduce the cooldowns of all her abilities",
         "stats": [
           ["Casting", "Double projectile with spread"],
-          ["Damage", "12 damage per round"],
+          ["Damage", "11 damage per round"],
           ["Damage Falloff", "Falloff begins at 8m, decreasing to 70% at 30m"],
           ["Bullets Fired Each Cast", "4"],
           ["Crosshair Spread Radius (at 10m)", "0.2m"],
@@ -13539,7 +13849,7 @@
         "stats": [
           ["Average Speed", "43 m/s"],
           ["Maximum Distance", "12m"],
-          ["Damage", "50"],
+          ["Damage", "40"],
           ["Cooldown", "12s"],
           ["Charges", "2"],
           ["Special Mechanic", "Casting this ability will automatically recall the Wing Shurikens. The shurikens will first travel to Psylocke's starting position before returning to her"]
@@ -14107,7 +14417,6 @@
         "stats": [
           ["Dash Distance", "10m"],
           ["Dash Damage", "30"],
-          ["Special Effect", "Launch up enemies hit"],
           ["Spreading Spell Field Range", "Cylindrical Spell Field with a height of 3m, whose radius will expand to 8m after 0.8s"],
           ["Spreading Spell Field Damage", "40/s"],
           ["Retrieve Spell Field Damage", "30"],
@@ -14160,11 +14469,8 @@
           ["Absorption Healing Over Time", "60/s"],
           ["Absorbed Ability Duration", "10s"],
           ["Boost from Vanguard Ability Absorption", "150 Maximum Health"],
-          ["Debuff to the Vanguard Absorption Target", "Reduce 20 Maximum Health"],
           ["Boost from Duelist Ability Absorption", "20% Damage Boost"],
-          ["Debuff to the Duelist Absorption Target", "Reduce 3% damage dealt"],
           ["Boost from Strategist Ability Absorption", "Self healing 20/s"],
-          ["Debuff to the Strategist Absorption Target", "Reduce 4% healing dealt"],
           ["Absorption Process", "0.75s"],
           ["Special Effect", "After absorbing, replace Ability Absorption with one of their abilities or refresh Fatal Attraction."],
           ["Cooldown", "25s"]
@@ -15234,7 +15540,7 @@
           ["Casting", "Rapid-fire shots with spread."],
           ["Damage", "6.5 damage per round"],
           ["Damage Falloff", "Falloff begins at 10m, decreasing to 60% at 25m"],
-          ["Crosshair Spread Radius (at 10m)", "After 2 consecutive shots, the spread increases to 0.15m; after 5 consecutive shots, the spread expands to 0.24m"],
+          ["Crosshair Spread Radius (at 10m)", "After 2 consecutive shots, the spread increases to 0.15m; after 5 consecutive shots, the spread expands to 0.2m"],
           ["Fire Rate", "40 rounds per second"],
           ["Ammo", "50"],
           ["Critical Hit", "Yes"]
@@ -15327,7 +15633,8 @@
           ["Attack Interval", "0.1 per hit"],
           ["Damage", "8 damage per hit"],
           ["Damage Falloff", "Falloff begins at 4m, decreasing to 80% at 8m"],
-          ["Cooldown", "8s"]
+          ["Cooldown", "12s"],
+          ["Damage Reduction", "40%"]
         ],
         "description_trans": {
           "ko": "난사를 퍼부어 범위 내의 적들에게 지속적인 피해를 입힙니다.",
@@ -15867,7 +16174,7 @@
         },
         "name": "ABYSSAL VEIL",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/1bw3qyyoyzg69/skills/vanguard-04_159dacfd.png",
-        "description": "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage and are Blinded",
+        "description": "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage",
         "stats": [
           ["Cooldown", "10s"],
           ["Summon Duration", "6s"],
@@ -15876,12 +16183,11 @@
           ["Healing Reduction", "20%"],
           ["Leaded Transformation Lifesteal Ratio", "10%"],
           ["Energy Gain Increased per Accursed Pistols Hit", "0.75"],
-          ["Blind Duration", "1s"],
           ["Damage", "60.00"]
         ],
         "description_trans": {
-          "ko": "암흑 장막을 펼쳐 통과하는 아군의 탄환에 흡혈과 에너지 충전을 더하고, 적의 투사체 위력을 약화시키며 통과하는 적에게 피해와 실명을 부여합니다.",
-          "ja": "深淵の帳を展開し、通過する味方弾を強化・吸血付与し、敵弾を弱体化、通過した敵にダメージとブラインドを与える。"
+          "ko": "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage",
+          "ja": "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage"
         }
       },
       {
@@ -15971,7 +16277,7 @@
         "tier": "base",
         "name": "NEW MOON'S SHADOW",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0n19dqb03eafq-1bw3qyyoyzg69/base_5fc50e0d.png",
-        "description": "Enhances Abyssal Veil into a Lunar Barrier that blocks projectiles. Upon breaking, it detonates, damaging enemies and applying Damage and Healing Reduction. Enemies passing through take damage and are briefly Blinded.",
+        "description": "Enhances Abyssal Veil into a Lunar Barrier that blocks projectiles. Upon breaking, it detonates, damaging enemies. Enemies passing through take damage.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0n19dqb03eafq-1bw3qyyoyzg69/avatar_43ee91aa.png",
         "partner_name": {
           "en": "MOON KNIGHT",
@@ -15986,13 +16292,11 @@
         "stats": [
           ["Summons' Health", "200"],
           ["Explosion Damage", "30"],
-          ["Damage Reduction", "35%"],
-          ["Healing Reduction", "35%"],
           ["Explosion Range", "8m spherical radius"]
         ],
         "description_trans": {
-          "ko": "심연의 장막(Abyssal Veil)이 투사체를 막아내는 달의 결계(Lunar Barrier)로 강화됩니다. 결계가 파괴되면 폭발하여 적들에게 피해와 함께 공격력 및 치유 감소 효과를 부여합니다. 결계를 통과하는 적은 피해를 입고 잠시 실명(Blinded)됩니다.",
-          "ja": "深淵のヴェールが投擲物を遮断するルナ・バリアへと強化される。破壊時に爆裂し、敵にダメージと攻撃力・回復低下を付与する。結界を通過した敵はダメージを受け短時間視界を奪われる(盲目)。"
+          "ko": "Enhances Abyssal Veil into a Lunar Barrier that blocks projectiles. Upon breaking, it detonates, damaging enemies. Enemies passing through take damage.",
+          "ja": "Enhances Abyssal Veil into a Lunar Barrier that blocks projectiles. Upon breaking, it detonates, damaging enemies. Enemies passing through take damage."
         }
       },
       {
@@ -16020,8 +16324,8 @@
           ["Damage Falloff per Bounce", "50%"]
         ],
         "description_trans": {
-          "ko": "문나이트와 함께 플레이 시, 달의 결계의 방어막 수치가 증가하며 더 후드가 결계를 통과해 발사하는 공격에 도탄(bounce) 효과가 적용됩니다.",
-          "ja": "ムーンナイトとチームアップ時、ルナ・バリアのシールド値が強化され、ザ・フッドが結界越しに放つ攻撃に跳弾効果が付与される。"
+          "ko": "When teaming up with Moon Knight, the Lunar Barrier has greater shield value, and The Hood's attacks that pass through it gain a bounce effect",
+          "ja": "When teaming up with Moon Knight, the Lunar Barrier has greater shield value, and The Hood's attacks that pass through it gain a bounce effect"
         }
       }
     ]
@@ -16062,7 +16366,7 @@
         "description": "Fire at enemies with Adjudication, his Automatic Rifle",
         "stats": [
           ["Casting", "Rapid-fire projectile"],
-          ["Damage", "19 damage per round"],
+          ["Damage", "20 damage per round"],
           ["Damage Falloff", "Falloff begins at 20m, decreasing to 85% at 40m"],
           ["Crosshair Spread Radius (at 10m)", "Up to a 0.075m radius."],
           ["Fire Rate", "10 rounds per second"],
@@ -16133,7 +16437,6 @@
         "stats": [
           ["Casting", "Rapid-fire projectiles that hit instantly and have a tracking trajectory"],
           ["Duration", "10s"],
-          ["Slow Rate While Idling", "-10%"],
           ["Slow Rate While Shooting", "-30%"],
           ["Energy Cost", "3400"],
           ["Gatling Gun", ""],
@@ -16243,7 +16546,7 @@
           "ja": "パッシブ"
         },
         "stats": [
-          ["Adjudication Piercing Beam Damage", "20 damage per round"],
+          ["Adjudication Piercing Beam Damage", "21 damage per round"],
           ["Deliverance Piercing Beam Damage", "10 damage per round"]
         ],
         "description_trans": {
@@ -17577,7 +17880,7 @@
           "ja": "パッシブ"
         },
         "stats": [
-          ["Fox Form Awakening CD", "15s"],
+          ["Fox Form Awakening CD", "12s"],
           ["Duration", "12s"]
         ],
         "description_trans": {
@@ -17604,7 +17907,7 @@
           "ja": "パッシブ"
         },
         "stats": [
-          ["Fox Form Awakening CD", "12s"]
+          ["Fox Form Awakening CD", "9s"]
         ],
         "description_trans": {
           "ko": "사일록과 함께 플레이 시, 여우 형태 각성의 재사용 대기시간이 대폭 감소합니다.",
@@ -17639,8 +17942,8 @@
             "description": "Fire a Fox Marble forward that bounces off terrain or heroes, then homes in on nearby heroes. It damages enemies, heals allies, and restores Spirit Tail energy",
             "stats": [
               ["Projectile Speed", "120m/s"],
-              ["Bounce Projectile Speed", "80m/s"],
-              ["Maximum Distance", "35m"],
+              ["Bounce Projectile Speed", "100m/s"],
+              ["Maximum Distance", "40m"],
               ["Bounce Projectile Max Distance", "6m"],
               ["Healing Amount", "Direct hit: 55 per round; bounce hit: 40 per round"],
               ["Damage", "Direct hit: 40 per round; bounce hit: 25 per round"],
@@ -17663,7 +17966,7 @@
             "stats": [
               ["Attack Interval", "0.45s per use"],
               ["Damage", "40 per hit"],
-              ["Attack Range", "4m"]
+              ["Attack Range", "5m"]
             ],
             "description_trans": {
               "ko": "각성 상태에서 전방으로 날카로운 발톱 연타를 가합니다.",
@@ -17791,7 +18094,7 @@
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0jhzg2kej6tzh/skills/strategist-04_fe9c6dbe.png",
             "description": "Enter Awakened state, transforming Spirit Tails into physical tails. While active, continuously drain Spirit Tail energy and heal nearby allies. Striking enemies provides additional area healing",
             "stats": [
-              ["Cooldown", "15s"],
+              ["Cooldown", "12s"],
               ["Attack Generated Healing Spell Field Range", "10m radius spherical spell field"],
               ["Healing Amount", "25 per hit"],
               ["Healing Spell Field That Surrounds the Caster", "10m radius spherical spell field"],
@@ -18022,7 +18325,8 @@
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/29jechwuy3hum/skills/duelist-06_70bb49e9.png",
         "description": "Roterstern reloads automatically while the bionic arm is in action, granting Bonus Health to the Winter Soldier",
         "stats": [
-          ["Bonus Health (self)", "40 (Bionic Hook & Tainted Voltage), 50 (Trooper's Fist, Kraken Impact)"]
+          ["Bonus Health (self)", "40 (Bionic Hook & Tainted Voltage), 50 (Trooper's Fist, Kraken Impact)"],
+          ["Max Bonus Health", "100"]
         ],
         "description_trans": {
           "ko": "기계 팔 스킬을 시전하는 동안 로터슈테른이 자동으로 재장전되며 윈터 솔져에게 추가 체력을 부여합니다.",
