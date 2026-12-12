@@ -3490,5 +3490,33 @@
   "Manifest the full Nine-Tailed Fox form and continuously heal nearby allies.": {
     "ko": "완전한 구미호 형상을 현현시켜 주변 아군을 지속적으로 치유합니다.",
     "ja": "完全なる九尾の狐の姿を現顕させ、周囲の味方を継続回復する。"
+  },
+  "Slash forward. Holding at least 1 Blood Crystal extends range, and each crystal increases damage.": {
+    "ko": "전방을 벱니다. 혈정이 하나 이상 있으면 사거리가 늘어나며, 혈정이 많을수록 피해가 증가합니다.",
+    "ja": "前方を斬る。血の結晶が1個以上あると射程が延び、結晶が多いほどダメージが増加する。"
+  },
+  "Fire a torrent of blood that pulls struck foes toward you and applies Corrosion, dealing damage over time.": {
+    "ko": "피의 급류를 발사해 적중한 적을 끌어당기고 부식을 부여해 지속 피해를 줍니다.",
+    "ja": "血の奔流を放ち、命中した敵を引き寄せ、腐食による継続ダメージを与える。"
+  },
+  "Turn into a bat swarm to reduce incoming damage and continuously damage nearby foes. If not ended early, it consumes Blood Crystals one by one upon expiring to extend flight; more crystals spent grant higher Movement Speed.": {
+    "ko": "박쥐 떼로 변해 받는 피해를 줄이고 주변 적에게 지속 피해를 줍니다. 일찍 해제하지 않으면 지속 시간이 끝날 때마다 혈정을 하나씩 소모해 비행을 연장합니다. 소모한 혈정이 많을수록 이동 속도가 증가합니다.",
+    "ja": "コウモリの群れに変身して被ダメージを軽減し、周囲の敵に継続ダメージを与える。途中で解除しなければ、効果が切れるたびに血の結晶を1個消費して飛行を延長する。消費した結晶が多いほど移動速度が上昇する。"
+  },
+  "Conjure a blade array that continuously damages foes inside; its perimeter Slows and applies Corrosion. If not ended early, it consumes Blood Crystals one by one upon expiring to extend its duration, firing a homing Crimson Vortex at the nearest foe per crystal.": {
+    "ko": "칼날 결계를 펼쳐 내부의 적에게 지속 피해를 주고, 경계를 지나는 적에게 감속과 부식을 부여합니다. 일찍 해제하지 않으면 지속 시간이 끝날 때마다 혈정을 하나씩 소모해 결계를 연장하고 가장 가까운 적에게 추적 소용돌이를 발사합니다.",
+    "ja": "刃の結界を展開し、内部の敵に継続ダメージを与え、境界に触れた敵に減速と腐食を付与する。途中で解除しなければ、効果が切れるたびに血の結晶を1個消費して結界を延長し、最も近い敵を追尾する渦を放つ。"
+  },
+  "Consume Blood Crystals to form a blood shield that blocks incoming damage.": {
+    "ko": "혈정을 소모해 피해를 막는 피의 방패를 생성합니다.",
+    "ja": "血の結晶を消費して血の盾を形成し、ダメージを防ぐ。"
+  },
+  "Dealing damage grants Lifesteal, converting a portion of Lifesteal healing into Blood.": {
+    "ko": "피해를 주면 생명력을 흡수하고, 흡수한 생명력의 일부를 혈액으로 전환합니다.",
+    "ja": "ダメージを与えるとライフスティールが発生し、その回復量の一部を血液に変換する。"
+  },
+  "Turn nearby allies into Thralls while gaining a Speed Boost and enhanced Lifesteal. A portion of Thralls' damage and healing heals you. If you survive until the ability ends, any defeated Thralls revive beside you with partial Health.": {
+    "ko": "주변 아군을 권속으로 만들고 자신의 이동 속도와 생명력 흡수율을 높입니다. 권속이 주는 피해와 치유량의 일부만큼 자신의 체력을 회복합니다. 효과가 끝날 때까지 생존하면 쓰러진 권속이 체력을 일부 회복한 채 곁에서 부활합니다.",
+    "ja": "周囲の味方を眷属にし、自身の移動速度とライフスティールを強化する。眷属の与ダメージと回復量の一部で自身の体力を回復する。効果終了まで生き残ると、倒れた眷属が体力の一部を回復して自分のそばで復活する。"
   }
 }

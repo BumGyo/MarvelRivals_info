@@ -6890,5 +6890,25 @@
       "ko": "매직과 팀업 시 모든 공간 도약마다 악마 갑옷이 응축되어 추가 체력을 획득합니다.",
       "ja": "マジックとのチームアップ時、空間転移ごとに悪魔の鎧が形成され追加HPを獲得する。"
     }
+  },
+  "Base Effect: Launch multiple piercing blood swords that deal damage and apply Corrosion to enemies in their path, stopping and spinning in place upon reaching maximum distance or hitting terrain. Enhanced Effect: When teaming up with Doctor Strange, recast the ability to recall the blood swords, dealing damage and applying Corrosion to all foes in their path.": {
+    "base": {
+      "ko": "관통하는 피의 검을 여러 자루 발사해 적에게 피해와 부식을 부여합니다. 검은 최대 거리에 도달하거나 지형에 닿으면 그 자리에서 회전합니다.",
+      "ja": "敵を貫く血の剣を複数放ち、ダメージと腐食を与える。剣は最大射程に達するか地形に当たると、その場で回転する。"
+    },
+    "enhanced": {
+      "ko": "닥터 스트레인지와 팀업하면 기술을 다시 사용해 피의 검을 회수할 수 있습니다. 돌아오는 검은 경로상의 모든 적에게 피해와 부식을 부여합니다.",
+      "ja": "ドクター・ストレンジとの連携時、再発動すると血の剣を呼び戻し、経路上のすべての敵にダメージと腐食を与える。"
+    }
+  },
+  "Base Effect: Continuously generate Blood for a period when Health drops below half. Enhanced Effect: When teaming up with Wolverine, Dracula's maximum Blood Crystal cap is increased, and he generates even more Blood when Health drops below half.": {
+    "base": {
+      "ko": "체력이 절반 아래로 떨어지면 일정 시간 동안 혈액을 지속적으로 생성합니다.",
+      "ja": "体力が半分を下回ると、一定時間血液を生成し続ける。"
+    },
+    "enhanced": {
+      "ko": "울버린과 팀업하면 혈정의 최대 보유량이 늘어나고, 체력이 절반 아래로 떨어질 때 생성하는 혈액량도 증가합니다.",
+      "ja": "ウルヴァリンとの連携時、血の結晶の所持上限が増え、体力が半分を下回ったときの血液生成量も増加する。"
+    }
   }
 }

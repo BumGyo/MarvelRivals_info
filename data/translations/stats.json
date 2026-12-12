@@ -4523,6 +4523,142 @@
     "Lifesteal Rate (self and Allies Within Range)": {
       "ko": "생명력 흡수율 (자신 및 범위 내 아군)",
       "ja": "ライフスティール率（自身および範囲内の味方）"
+    },
+    "Damage (0–3 Crystals)": {
+      "ko": "피해량 (혈정 0~3개)",
+      "ja": "ダメージ（結晶0～3個）"
+    },
+    "Damage (4+ Crystals)": {
+      "ko": "피해량 (혈정 4개 이상)",
+      "ja": "ダメージ（結晶4個以上）"
+    },
+    "Cast Interval": {
+      "ko": "시전 간격",
+      "ja": "発動間隔"
+    },
+    "Pull Effect": {
+      "ko": "끌어당기기 효과",
+      "ja": "引き寄せ効果"
+    },
+    "Corrosion Damage": {
+      "ko": "부식 피해",
+      "ja": "腐食ダメージ"
+    },
+    "Crystal Extension": {
+      "ko": "혈정 소모 시 연장 시간",
+      "ja": "結晶消費による延長時間"
+    },
+    "Blade Array Damage": {
+      "ko": "칼날 결계 피해",
+      "ja": "刃の結界のダメージ"
+    },
+    "Blade Array Range": {
+      "ko": "칼날 결계 범위",
+      "ja": "刃の結界の範囲"
+    },
+    "Blood Barrier Health": {
+      "ko": "피의 장벽 체력",
+      "ja": "血の障壁の耐久値"
+    },
+    "Barrier Crossing Effect": {
+      "ko": "장벽 통과 효과",
+      "ja": "障壁通過時の効果"
+    },
+    "Crimson Vortex Damage": {
+      "ko": "핏빛 소용돌이 피해",
+      "ja": "紅の渦のダメージ"
+    },
+    "Crimson Vortex Range": {
+      "ko": "핏빛 소용돌이 범위",
+      "ja": "紅の渦の範囲"
+    },
+    "Crimson Vortex Duration": {
+      "ko": "핏빛 소용돌이 지속 시간",
+      "ja": "紅の渦の持続時間"
+    },
+    "Crimson Vortex Movement Speed": {
+      "ko": "핏빛 소용돌이 이동 속도",
+      "ja": "紅の渦の移動速度"
+    },
+    "Cost": {
+      "ko": "소모량",
+      "ja": "消費量"
+    },
+    "Shield Duration": {
+      "ko": "방패 지속 시간",
+      "ja": "盾の持続時間"
+    },
+    "Healing-To-Blood Ratio": {
+      "ko": "치유량의 혈액 전환 비율",
+      "ja": "回復量から血液への変換率"
+    },
+    "Blood-To-Crystal Ratio": {
+      "ko": "혈액의 혈정 전환 비율",
+      "ja": "血液から結晶への変換率"
+    },
+    "Max Blood Crystals": {
+      "ko": "최대 혈정 수",
+      "ja": "血の結晶の所持上限"
+    },
+    "Thrall Conversion Range": {
+      "ko": "권속 전환 범위",
+      "ja": "眷属化の範囲"
+    },
+    "Self Speed Boost": {
+      "ko": "자신의 이동 속도 증가율",
+      "ja": "自身の移動速度上昇率"
+    },
+    "Self Lifesteal Boost": {
+      "ko": "자신의 생명력 흡수 증가율",
+      "ja": "自身のライフスティール上昇率"
+    },
+    "Thrall Damage-To-Healing Ratio": {
+      "ko": "권속 피해의 치유 전환율",
+      "ja": "眷属の与ダメージからの回復率"
+    },
+    "Thrall Healing-To-Healing Ratio": {
+      "ko": "권속 치유의 치유 전환율",
+      "ja": "眷属の回復量からの回復率"
+    },
+    "Thrall Revival Health": {
+      "ko": "권속 부활 시 체력",
+      "ja": "眷属復活時の体力"
+    },
+    "Blood Swords": {
+      "ko": "피의 검 개수",
+      "ja": "血の剣の本数"
+    },
+    "Spinning Damage": {
+      "ko": "회전 피해",
+      "ja": "回転ダメージ"
+    },
+    "Spinning Range": {
+      "ko": "회전 범위",
+      "ja": "回転範囲"
+    },
+    "Spinning Duration": {
+      "ko": "회전 지속 시간",
+      "ja": "回転時間"
+    },
+    "Recall Damage": {
+      "ko": "회수 피해",
+      "ja": "呼び戻しダメージ"
+    },
+    "Recall Speed": {
+      "ko": "회수 속도",
+      "ja": "呼び戻し速度"
+    },
+    "Recall Hit Effect": {
+      "ko": "회수 적중 효과",
+      "ja": "呼び戻し命中時の効果"
+    },
+    "Continuous Blood Gain": {
+      "ko": "지속 혈액 생성량",
+      "ja": "継続血液生成量"
+    },
+    "Enhanced Continuous Blood Gain": {
+      "ko": "강화된 지속 혈액 생성량",
+      "ja": "強化時の継続血液生成量"
     }
   },
   "values": {

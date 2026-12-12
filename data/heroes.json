@@ -5443,8 +5443,8 @@
     "name": "DRACULA",
     "names": {
       "en": "DRACULA",
-      "ko": "DRACULA",
-      "ja": "DRACULA"
+      "ko": "드라큘라",
+      "ja": "ドラキュラ"
     },
     "role": "VANGUARD",
     "roles": [
@@ -5481,8 +5481,8 @@
           ["Maximum Distance", "8m without Crystals; 10m with Crystals"]
         ],
         "description_trans": {
-          "ko": "Slash forward. Holding at least 1 Blood Crystal extends range, and each crystal increases damage.",
-          "ja": "Slash forward. Holding at least 1 Blood Crystal extends range, and each crystal increases damage."
+          "ko": "전방을 벱니다. 혈정이 하나 이상 있으면 사거리가 늘어나며, 혈정이 많을수록 피해가 증가합니다.",
+          "ja": "前方を斬る。血の結晶が1個以上あると射程が延び、結晶が多いほどダメージが増加する。"
         }
       },
       {
@@ -5503,8 +5503,8 @@
           ["Corrosion Damage", "20/s for 2s"]
         ],
         "description_trans": {
-          "ko": "Fire a torrent of blood that pulls struck foes toward you and applies Corrosion, dealing damage over time.",
-          "ja": "Fire a torrent of blood that pulls struck foes toward you and applies Corrosion, dealing damage over time."
+          "ko": "피의 급류를 발사해 적중한 적을 끌어당기고 부식을 부여해 지속 피해를 줍니다.",
+          "ja": "血の奔流を放ち、命中した敵を引き寄せ、腐食による継続ダメージを与える。"
         }
       },
       {
@@ -5527,8 +5527,8 @@
           ["Thrall Revival Health", "50% Max Health"]
         ],
         "description_trans": {
-          "ko": "Turn nearby allies into Thralls while gaining a Speed Boost and enhanced Lifesteal. A portion of Thralls' damage and healing heals you. If you survive until the ability ends, any defeated Thralls revive beside you with partial Health.",
-          "ja": "Turn nearby allies into Thralls while gaining a Speed Boost and enhanced Lifesteal. A portion of Thralls' damage and healing heals you. If you survive until the ability ends, any defeated Thralls revive beside you with partial Health."
+          "ko": "주변 아군을 권속으로 만들고 자신의 이동 속도와 생명력 흡수율을 높입니다. 권속이 주는 피해와 치유량의 일부만큼 자신의 체력을 회복합니다. 효과가 끝날 때까지 생존하면 쓰러진 권속이 체력을 일부 회복한 채 곁에서 부활합니다.",
+          "ja": "周囲の味方を眷属にし、自身の移動速度とライフスティールを強化する。眷属の与ダメージと回復量の一部で自身の体力を回復する。効果終了まで生き残ると、倒れた眷属が体力の一部を回復して自分のそばで復活する。"
         }
       },
       {
@@ -5550,8 +5550,8 @@
           ["Damage Reduction", "40%"]
         ],
         "description_trans": {
-          "ko": "Turn into a bat swarm to reduce incoming damage and continuously damage nearby foes. If not ended early, it consumes Blood Crystals one by one upon expiring to extend flight; more crystals spent grant higher Movement Speed.",
-          "ja": "Turn into a bat swarm to reduce incoming damage and continuously damage nearby foes. If not ended early, it consumes Blood Crystals one by one upon expiring to extend flight; more crystals spent grant higher Movement Speed."
+          "ko": "박쥐 떼로 변해 받는 피해를 줄이고 주변 적에게 지속 피해를 줍니다. 일찍 해제하지 않으면 지속 시간이 끝날 때마다 혈정을 하나씩 소모해 비행을 연장합니다. 소모한 혈정이 많을수록 이동 속도가 증가합니다.",
+          "ja": "コウモリの群れに変身して被ダメージを軽減し、周囲の敵に継続ダメージを与える。途中で解除しなければ、効果が切れるたびに血の結晶を1個消費して飛行を延長する。消費した結晶が多いほど移動速度が上昇する。"
         }
       },
       {
@@ -5577,8 +5577,8 @@
           ["Crimson Vortex Movement Speed", "10m/s (12.4m tracking radius)"]
         ],
         "description_trans": {
-          "ko": "Conjure a blade array that continuously damages foes inside; its perimeter Slows and applies Corrosion. If not ended early, it consumes Blood Crystals one by one upon expiring to extend its duration, firing a homing Crimson Vortex at the nearest foe per crystal.",
-          "ja": "Conjure a blade array that continuously damages foes inside; its perimeter Slows and applies Corrosion. If not ended early, it consumes Blood Crystals one by one upon expiring to extend its duration, firing a homing Crimson Vortex at the nearest foe per crystal."
+          "ko": "칼날 결계를 펼쳐 내부의 적에게 지속 피해를 주고, 경계를 지나는 적에게 감속과 부식을 부여합니다. 일찍 해제하지 않으면 지속 시간이 끝날 때마다 혈정을 하나씩 소모해 결계를 연장하고 가장 가까운 적에게 추적 소용돌이를 발사합니다.",
+          "ja": "刃の結界を展開し、内部の敵に継続ダメージを与え、境界に触れた敵に減速と腐食を付与する。途中で解除しなければ、効果が切れるたびに血の結晶を1個消費して結界を延長し、最も近い敵を追尾する渦を放つ。"
         }
       },
       {
@@ -5597,8 +5597,8 @@
           ["Shield Duration", "Up to 2s (decays at 150/s after 1s)"]
         ],
         "description_trans": {
-          "ko": "Consume Blood Crystals to form a blood shield that blocks incoming damage.",
-          "ja": "Consume Blood Crystals to form a blood shield that blocks incoming damage."
+          "ko": "혈정을 소모해 피해를 막는 피의 방패를 생성합니다.",
+          "ja": "血の結晶を消費して血の盾を形成し、ダメージを防ぐ。"
         }
       },
       {
@@ -5617,8 +5617,8 @@
           ["Max Blood Crystals", "5"]
         ],
         "description_trans": {
-          "ko": "Dealing damage grants Lifesteal, converting a portion of Lifesteal healing into Blood.",
-          "ja": "Dealing damage grants Lifesteal, converting a portion of Lifesteal healing into Blood."
+          "ko": "피해를 주면 생명력을 흡수하고, 흡수한 생명력의 일부를 혈액으로 전환합니다.",
+          "ja": "ダメージを与えるとライフスティールが発生し、その回復量の一部を血液に変換する。"
         }
       }
     ],
@@ -5653,8 +5653,8 @@
           ["Hit Effect", "Applies Corrosion (20/s for 2s)"]
         ],
         "description_trans": {
-          "ko": "Launch multiple piercing blood swords that deal damage and apply Corrosion to enemies in their path, stopping and spinning in place upon reaching maximum distance or hitting terrain.",
-          "ja": "Launch multiple piercing blood swords that deal damage and apply Corrosion to enemies in their path, stopping and spinning in place upon reaching maximum distance or hitting terrain."
+          "ko": "관통하는 피의 검을 여러 자루 발사해 적에게 피해와 부식을 부여합니다. 검은 최대 거리에 도달하거나 지형에 닿으면 그 자리에서 회전합니다.",
+          "ja": "敵を貫く血の剣を複数放ち、ダメージと腐食を与える。剣は最大射程に達するか地形に当たると、その場で回転する。"
         }
       },
       {
@@ -5681,8 +5681,8 @@
           ["Recall Hit Effect", "Applies Corrosion (20/s for 2s)"]
         ],
         "description_trans": {
-          "ko": "When teaming up with Doctor Strange, recast the ability to recall the blood swords, dealing damage and applying Corrosion to all foes in their path.",
-          "ja": "When teaming up with Doctor Strange, recast the ability to recall the blood swords, dealing damage and applying Corrosion to all foes in their path."
+          "ko": "닥터 스트레인지와 팀업하면 기술을 다시 사용해 피의 검을 회수할 수 있습니다. 돌아오는 검은 경로상의 모든 적에게 피해와 부식을 부여합니다.",
+          "ja": "ドクター・ストレンジとの連携時、再発動すると血の剣を呼び戻し、経路上のすべての敵にダメージと腐食を与える。"
         }
       },
       {
@@ -5709,8 +5709,8 @@
           ["Continuous Blood Gain", "125/s for 5s"]
         ],
         "description_trans": {
-          "ko": "Continuously generate Blood for a period when Health drops below half.",
-          "ja": "Continuously generate Blood for a period when Health drops below half."
+          "ko": "체력이 절반 아래로 떨어지면 일정 시간 동안 혈액을 지속적으로 생성합니다.",
+          "ja": "体力が半分を下回ると、一定時間血液を生成し続ける。"
         }
       },
       {
@@ -5736,8 +5736,8 @@
           ["Enhanced Continuous Blood Gain", "125/s for 6s"]
         ],
         "description_trans": {
-          "ko": "When teaming up with Wolverine, Dracula's maximum Blood Crystal cap is increased, and he generates even more Blood when Health drops below half.",
-          "ja": "When teaming up with Wolverine, Dracula's maximum Blood Crystal cap is increased, and he generates even more Blood when Health drops below half."
+          "ko": "울버린과 팀업하면 혈정의 최대 보유량이 늘어나고, 체력이 절반 아래로 떨어질 때 생성하는 혈액량도 증가합니다.",
+          "ja": "ウルヴァリンとの連携時、血の結晶の所持上限が増え、体力が半分を下回ったときの血液生成量も増加する。"
         }
       }
     ]

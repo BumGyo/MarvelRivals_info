@@ -23,6 +23,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 BASE_URL = "https://www.marvelrivals.com/heroes/index.html?heroId=0"
 
 HERO_NAMES = {
+    "DRACULA": {"ko": "드라큘라", "ja": "ドラキュラ"},
     "NIGHTCRAWLER": {"ko": "나이트크롤러", "ja": "ナイトクローラー"},
     "Nightcrawler": {"ko": "나이트크롤러", "ja": "ナイトクローラー"},
     "The Hood": {"ko": "더 후드", "ja": "ザ・フッド"},
