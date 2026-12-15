@@ -486,8 +486,8 @@
         "description": "Glide freely through the air. Continuous flight builds Attack Charge",
         "stats": [
           ["Time Required to Enter Glide", "0.1s"],
-          ["Glide Activation Condition", "Maintain the forward speed faster than 5m/s for 1s"],
-          ["Glide Speed", "10m/s"],
+          ["Glide Activation Condition", "Maintain a forward speed of at least 1m/s for 0.5s"],
+          ["Glide Speed", "11m/s"],
           ["Passive Energy Gained During Glide", "22.2/s"]
         ],
         "description_trans": {
@@ -918,7 +918,7 @@
         },
         "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/variants/02-icon_e3b63492.png",
         "base_stats": {
-          "Health": "275",
+          "Health": "150+125 Regenerative Shield",
           "Movement Speed": "6 m/s",
           "Movement Mode": "Ground"
         },
@@ -974,7 +974,7 @@
             "description": "Issue a Calling Card to all enemies. Instantly dash to any enemy in sight and range, tearing into them with your claws to deal Damage",
             "stats": [
               ["Energy Cost", "3100"],
-              ["Maximum Dash Distance", "60m"],
+              ["Maximum Dash Distance", "40m"],
               ["Fore-swing Damage Reduction", "50%"],
               ["Ability Duration", "10s"],
               ["Maximum Targeting Distance", "8m"],
@@ -1083,7 +1083,7 @@
         },
         "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/variants/03-icon_7025dc48.png",
         "base_stats": {
-          "Health": "275",
+          "Health": "150+125 Regenerative Shield",
           "Movement Speed": "6 m/s",
           "Movement Mode": "Ground"
         },
@@ -1203,7 +1203,7 @@
               "ko": "F",
               "ja": "F"
             },
-            "name": "MENTO-FISH",
+            "name": "HYPNO-FISH",
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/skills/duelist-25_6d787622.png",
             "description": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within",
             "stats": [
@@ -1304,7 +1304,7 @@
           ["Projectile Speed", "60m/s"],
           ["Range", "5m spherical radius"],
           ["Damage", "50"],
-          ["Cooldown", "6s"],
+          ["Cooldown", "5s"],
           ["Charges", "2"]
         ],
         "description_trans": {
@@ -1559,7 +1559,7 @@
           "ko": "마우스 좌클릭",
           "ja": "左クリック"
         },
-        "name": "WIDOW'S BITE BATON",
+        "name": "ELECTRIC BATONS",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/023s6ao1s3qto/skills/duelist-01_fba16860.png",
         "description": "Strike with the enhanced electric batons",
         "stats": [
@@ -1932,7 +1932,7 @@
         "stats": [
           ["Casting", "Dash. Cause damage and special effects to the enemies hit"],
           ["Dash Distance", "15m"],
-          ["Damage", "30"],
+          ["Damage", "20 with the shotgun, 30 with the sword"],
           ["Special Effect", "Hit while wielding the gun, inflict Slow effect to the enemy; hit while wielding the sword,  deal Healing Reduction to the enemy"],
           ["Healing Reduction Proportion", "apply 8% Healing Reduction per strike (32% total if all hit)"],
           ["Healing Reduction Duration", "3s"],
@@ -2346,7 +2346,7 @@
           "ja": "C"
         },
         "stats": [
-          ["Cooldown", "15s"],
+          ["Cooldown", "25s"],
           ["Ability Duration", "10s"],
           ["Thunderous Shield Damage", "50"],
           ["Special Effect", "Automatically target enemies near the crosshair"]
@@ -2758,7 +2758,7 @@
               "ko": "E",
               "ja": "E"
             },
-            "name": "VEIL OF LIGHTFORCE",
+            "name": "LIGHT EXPLOSION",
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/26wq9lvvt43cn/skills/strategist-10_da6887d2.png",
             "description": "Deploy a Veil of Lightforce to heal allies upon touch and grant them a Healing Boost",
             "stats": [
@@ -4932,8 +4932,8 @@
         "stats": [
           ["Energy Cost", "3400"],
           ["Stomp Field Spawn Interval", "0.3"],
-          ["Frenzied Feast Cooldown Reduction", "1s"],
-          ["Savage Predation Cooldown Reduction", "4s"],
+          ["Enhanced Frenzied Feast Cooldown", "1s"],
+          ["Enhanced Savage Predation Cooldown", "4s"],
           ["Speed Boost During Ultimate", "70%"],
           ["Stomp Field Range", "8m radius spherical spell field"],
           ["Stomp Field Damage", "10"],
@@ -6116,7 +6116,7 @@
           ["Damage", "Damage increases with energy: 0 - 70/s, 99 - 110/s, full energy - 140/s"],
           ["Attack Range", "20m"],
           ["Ammo Consumption", "10/s"],
-          ["Special Effect", "Energy gain: Hero hit: 12/s; Sentience hit: 18/s; Common summons hit: 5/s; Shield hit: 6/s. Falloff begins 4s after not hitting an enemy, at a rate of 30/s"]
+          ["Special Effect", "Energy gain: Hero hit: 12/s; Sentience hit: 18/s; Common summons hit: 6/s; Shield hit: 6/s. Falloff begins 4s after not hitting an enemy, at a rate of 30/s"]
         ],
         "description_trans": {
           "ko": "사이오닉 광선을 발사합니다. 광선을 오래 적중시킬수록 피해량이 지속적으로 상승합니다.",
@@ -6281,7 +6281,7 @@
         "description": "Deals damage to the summoned Soul Crystal, which can be converted into Bonus Healthfor yourself.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "MANTIS",
+          "en": "Mantis",
           "ko": "맨티스",
           "ja": "マンティス"
         },
@@ -6307,7 +6307,7 @@
         "description": "When Emma Frost teams up with Mantis, shattering the Soul Crystalgrants a one-time Bonus Healthand reduces the cooldown of Mind Control.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "MANTIS",
+          "en": "Mantis",
           "ko": "맨티스",
           "ja": "マンティス"
         },
@@ -6695,7 +6695,7 @@
         },
         "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/1e3akq165rqt0/variants/02-icon_66e62e7b.png",
         "base_stats": {
-          "Health": "275",
+          "Health": "250",
           "Movement Speed": "6 m/s",
           "Movement Mode": "Ground"
         },
@@ -6962,7 +6962,7 @@
           "ko": "패시브",
           "ja": "パッシブ"
         },
-        "name": "BERSERKER SWARM",
+        "name": "SYMBIOTE SWARM",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3srgsedhnqwpy/skills/duelist-06_e75a0f28.png",
         "description": "Black Berserker damage grants Gorr Bonus Health. Defeating an enemy instantly spawns a Black Berserker at their location",
         "stats": [
@@ -8144,7 +8144,7 @@
         },
         "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/26wbd16jct7y3/variants/01-icon_5440aab2.png",
         "base_stats": {
-          "Health": "200",
+          "Health": "225",
           "Movement Speed": "6 m/s",
           "Movement Mode": "Ground"
         },
@@ -8368,7 +8368,7 @@
         },
         "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/26wbd16jct7y3/variants/03-icon_8f0d18b5.png",
         "base_stats": {
-          "Health": "1400",
+          "Health": "1500",
           "Movement Speed": "6.5 m/s",
           "Movement Mode": "Ground"
         },
@@ -8523,7 +8523,7 @@
           ["Fire Rate", "0.5s per round"],
           ["Projectile Speed", "150m/s"],
           ["Shot Damage", "5.5 per round"],
-          ["Damage Falloff", "Falloff begins at 15m, decreasing to 60% at 20m."],
+          ["Damage Falloff", "Falloff begins at 10m, decreasing to 60% at 20m."],
           ["Crosshair Spread Radius (at 10m)", "0.33m"],
           ["Critical Hit", "Yes"]
         ],
@@ -9284,7 +9284,7 @@
         "description": "Unleash a powerful uppercut to Launch Up enemies; can be followed up with a sweeping kick after release.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "The Thing",
+          "en": "THE THING",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9294,7 +9294,7 @@
           "ja": "C"
         },
         "stats": [
-          ["Cooldown", "8s"],
+          ["Cooldown", "12s"],
           ["Damage Distance", "5m"],
           ["Damage", "45"]
         ],
@@ -9312,7 +9312,7 @@
         "description": "When teaming up The Thing, the uppercut can still be chained directly into a sweeping leg kick, and the damage dealt is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "The Thing",
+          "en": "THE THING",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9339,7 +9339,7 @@
         "description": "Hitting an enemy with Yat Jee Chung Kuen provides a burst of healing to nearby allies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "WHITE FOX",
+          "en": "White Fox",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -9366,7 +9366,7 @@
         "description": "When teaming up White Fox, the lock-on distance for Yat Jee Chung Kuen is significantly increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "WHITE FOX",
+          "en": "White Fox",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -9433,15 +9433,15 @@
           ["Spell Field Damage", "45"],
           ["Spell Field Damage Falloff", "40% falloff at 3m"],
           ["Fire Rate", "1.67 rounds per second"],
-          ["Ammo Consumption", "10 damage per round"],
+          ["Ammo Consumption", "10 ammo per shot"],
           ["Two-handed Repulsors", ""],
           ["Projectile Speed", "80 m/s"],
-          ["Damage", "50"],
+          ["Damage", "45"],
           ["Range", "5m spherical radius"],
           ["Spell Field Damage", "50"],
           ["Spell Field Damage Falloff", "40% falloff at 5m"],
           ["Fire Rate", "1.39 rounds per second"],
-          ["Ammo Consumption", "16 damage per round"]
+          ["Ammo Consumption", "14 ammo per shot"]
         ],
         "description_trans": {
           "ko": "전방으로 나노 펄스 리펄서 광선을 발사합니다.",
@@ -9832,7 +9832,7 @@
           ["Damage Falloff", "Falloff begins at 1m, decreasing to 50% at 3m (projectile damage has no falloff)"],
           ["Projectile Speed", "150m/s"],
           ["Fire Rate", "1.75 rounds per second"],
-          ["Cooldown", "3 charges, with each charge taking 3s to recharge"],
+          ["Cooldown", "3 charges, with each charge taking approximately 3.33s to recharge"],
           ["Special Effect", "Direct hits can launch enemies up"],
           ["Critical Hit", "No"]
         ],
@@ -9897,7 +9897,7 @@
         },
         "name": "HEALING BUBBLE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0qmdlat6ntsoy/skills/strategist-05_3966c197.png",
-        "description": "Spit a bubble that heals the ally who collects it, granting them Healing Boost and Movement Boost while also launching up nearby enemies",
+        "description": "Spit a bubble that heals the ally who collects it, granting them Healing Boost and Movement Boost",
         "stats": [
           ["Casting", "Summons"],
           ["Special Effect", "Touching the bubble will immediately activate its effect"],
@@ -9909,8 +9909,8 @@
           ["Cooldown", "3 charges, with each charge taking 6s to recharge"]
         ],
         "description_trans": {
-          "ko": "방울을 뱉어 이를 획득한 아군을 치유하고 치유 증폭과 이동 속도를 높이며 주변 적들을 띄웁니다.",
-          "ja": "泡を吐き出し、獲得した味方を回復して回復強化と移動速度上昇を与え、周囲の敵を打ち上げる。"
+          "ko": "Spit a bubble that heals the ally who collects it, granting them Healing Boost and Movement Boost",
+          "ja": "Spit a bubble that heals the ally who collects it, granting them Healing Boost and Movement Boost"
         }
       },
       {
@@ -11263,7 +11263,7 @@
         },
         "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/28nlw6cpjo8pz/variants/02-icon_e156d2c8.png",
         "base_stats": {
-          "Health": "250",
+          "Health": "150+125 Regenerative Shield",
           "Movement Speed": "6 m/s",
           "Movement Mode": "Ground"
         },
@@ -11717,7 +11717,7 @@
     "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/25xs3w66dq13a/card-image_b5606f0d.png",
     "full_img": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/25xs3w66dq13a/avatar_c3756432.png",
     "base_stats": {
-      "Health": "250",
+      "Health": "275",
       "Movement Speed": "6 m/s",
       "Life Orb Cooldown": "4 charges, with each charge taking 4s to recharge",
       "Movement Mode": "Ground"
@@ -12963,7 +12963,7 @@
           ["Damage Boost", "20% for 10s"],
           ["Bonus Health", "200; an additional 200 upon landing after teleportation"],
           ["Healing Over Time Amount", "50/sec for 10 seconds"],
-          ["Area of Effect Healing", "70/S"],
+          ["Area of Effect Healing", "50/sec"],
           ["Enemy Teleport Range", "15m radius"],
           ["Second-stage Damage", "60"]
         ],
@@ -13231,7 +13231,7 @@
         },
         "name": "CYBER-WEB SNARE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3d57v7spb7z92/skills/vanguard-07_787e5d5e.png",
-        "description": "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
+        "description": "Cast webbing that applies a Web-Tracer and Slows enemies. Hitting an enemy with a Web-Tracer again Immobilizes them. Hitting the environment creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
         "stats": [
           ["Casting", "Single-cast projectile with delayed impact"],
           ["Projectile Speed", "60 m/s"],
@@ -13245,8 +13245,8 @@
           ["Special Effect 2", "While trapped in the Cyber-Web, Peni Parker receives 25 healing per second. Any excess healing is converted into Bonus Health, up to a maximum of 150 Health, and grants a 25% Movement Boost"]
         ],
         "description_trans": {
-          "ko": "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
-          "ja": "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health"
+          "ko": "Cast webbing that applies a Web-Tracer and Slows enemies. Hitting an enemy with a Web-Tracer again Immobilizes them. Hitting the environment creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
+          "ja": "Cast webbing that applies a Web-Tracer and Slows enemies. Hitting an enemy with a Web-Tracer again Immobilizes them. Hitting the environment creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health"
         }
       },
       {
@@ -13508,7 +13508,7 @@
         },
         "name": "COSMIC FLAMES",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3jcs8kuv4wzpi/skills/duelist-01_402f361c.png",
-        "description": "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and Healing Over Time to self. Sparks from explosions will not stack within a brief period",
+        "description": "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and briefly grants Phoenix Bonus Health. Sparks from explosions will not stack within a brief period",
         "stats": [
           ["Damage", "65"],
           ["Damage Falloff", "Falloff begins at 10m, decreasing to 65% at 30m"],
@@ -13520,8 +13520,8 @@
           ["Self Bonus Health After the Explosion", "5/s for 4 s"]
         ],
         "description_trans": {
-          "ko": "우주 화염 투사체를 발사하여 적중한 적에게 불꽃(Spark) 1개를 부여합니다. 치명타 시 2개를 부여합니다. 불꽃 3개가 중첩되면 연쇄 폭발을 일으켜 주변 적에게 불꽃 1개를 부여하고 자신에게 지속 치유를 부여합니다.",
-          "ja": "宇宙の火炎弾を発射し、命中した敵に火花(Spark)1個を付与する。クリティカル時は2個付与。火花が3個に達すると爆発を起こし、周囲の敵に火花1個を付与して自身に持続回復を与える。"
+          "ko": "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and briefly grants Phoenix Bonus Health. Sparks from explosions will not stack within a brief period",
+          "ja": "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and briefly grants Phoenix Bonus Health. Sparks from explosions will not stack within a brief period"
         }
       },
       {
@@ -13530,7 +13530,7 @@
           "ko": "마우스 우클릭",
           "ja": "右クリック"
         },
-        "name": "TELEKINESIS BURST",
+        "name": "PSIONIC DETONATION",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3jcs8kuv4wzpi/skills/duelist-02_826b9b98.png",
         "description": "Mark a targeted area with psionic energy, followed by a series of fiery explosions. The first blast Stuns enemies, while the subsequent two explosions inflict Slow. Applies 1 Spark to enemies hit",
         "stats": [
@@ -13621,7 +13621,7 @@
         "tier": "base",
         "name": "CIRCLE OF LIFE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2ggfqgft8uagz-3jcs8kuv4wzpi/base_4e792e48.png",
-        "description": "Psionic Detonation is replaced by Phoenix Netherfire, applying a Telekinetic Mark to the targeted location. Upon hitting, it triggers an initial small explosion that briefly Stuns enemies, followed by two larger explosions. Every single blast inflicts Sparks onto the enemies.",
+        "description": "The cooldown of Psionic Detonation is reduced. Phoenix Netherfire replaces Psionic Detonation and applies a Telekinetic Mark to the targeted location. Upon hitting, it triggers an initial small explosion that briefly Stuns enemies, followed by two larger explosions. Every single blast inflicts Sparks onto the enemies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2ggfqgft8uagz-3srgsedhnqwpy/avatar_c08d79ad.png",
         "partner_name": {
           "en": "HELA",
@@ -13708,7 +13708,7 @@
         "tier": "enhanced",
         "name": "TELEKINETIC BEATDOWN",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3jcs8kuv4wzpi-0arjd4dso01gy/base_547b347d.png",
-        "description": "When teaming up with Rogue, the width of the telekinetic shockwave expands, and the Phoenix Force's target detection range is increased.",
+        "description": "When Phoenix teams up with Rogue, the Phoenix Force applies one additional Spark per strike, restores more Health to Phoenix, and can strike more times.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3jcs8kuv4wzpi-0arjd4dso01gy/avatar_e27d0aeb.png",
         "partner_name": {
           "en": "ROGUE",
@@ -14877,7 +14877,7 @@
         },
         "stats": [
           ["Cooldown", "12s"],
-          ["Explosion Damage", "46"],
+          ["Explosion Damage", "40"],
           ["Vulnerability", "15%"],
           ["Vulnerability Duration", "2s"],
           ["Explosion Range", "6m spherical radius"]
@@ -15795,7 +15795,7 @@
           ["Casting", "Projectile that fires in a straight trajectory"],
           ["Projectile Speed", "150m/s"],
           ["Damage", "60 damage per round"],
-          ["Damage Falloff", "Falloff begins at 15m, decreasing to 60% at 30m"],
+          ["Damage Falloff", "Falloff begins at 15m, decreasing to 75% at 30m"],
           ["Fire Rate", "2 rounds per second"],
           ["Ammo", "12"],
           ["Critical Hit", "No"],
@@ -15838,7 +15838,7 @@
         "stats": [
           ["Casting", "Spherical Spell Field"],
           ["Maximum Selection Duration", "5s"],
-          ["Tornado Duration", "5s"],
+          ["Tornado Duration", "4.5s"],
           ["Range", "8m spherical radius"],
           ["Attack Interval", "2 hits per second"],
           ["Damage", "80"],
@@ -15910,9 +15910,9 @@
     "teamups": [
       {
         "loadout_number": 1,
-        "loadout_name": "GOD OF THUNDER",
+        "loadout_name": "GODS OF THUNDER",
         "tier": "base",
-        "name": "GOD OF THUNDER",
+        "name": "GODS OF THUNDER",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0szgnvcxspazm-0eez9a3uaamlz/base_e3699b6c.png",
         "description": "Upgrade Wind Blade into a hitscan beam that detonates upon striking a target.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2dtihs4hzomix-0eez9a3uaamlz/avatar_56d959fd.png",
@@ -15940,9 +15940,9 @@
       },
       {
         "loadout_number": 1,
-        "loadout_name": "GOD OF THUNDER",
+        "loadout_name": "GODS OF THUNDER",
         "tier": "enhanced",
-        "name": "GOD OF THUNDER",
+        "name": "GODS OF THUNDER",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0szgnvcxspazm-0eez9a3uaamlz/base_e3699b6c.png",
         "description": "When teaming up with Thor, Bolt Rush becomes Chain Lightning, allowing it to bounce from foe to foe",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2dtihs4hzomix-0eez9a3uaamlz/avatar_56d959fd.png",
@@ -16156,7 +16156,7 @@
         "description": "Enter the Void for free-flight. Upon reappearing, gain a decaying Movement Boost and damage surrounding enemies",
         "stats": [
           ["Cooldown", "15s"],
-          ["Movement Boost", "40% during the Ability, decaying to 0% over 2s after it ends"],
+          ["Movement Boost", "40% during the Ability, decaying to 0% over 3s after it ends"],
           ["Damage", "40"],
           ["Spell Field Range", "4.5m spherical radius"],
           ["Max Duration", "1.2s"]
@@ -16712,7 +16712,7 @@
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/3g61jk7soo18x/skills/vanguard-06_0142069e.png",
         "description": "Use immense power to launch up all enemies in front of the Thing into the air",
         "stats": [
-          ["Energy Cost", "2800"],
+          ["Energy Cost", "3100"],
           ["Range", "Step spell field: 3m high, 10m wide, advancing 2m every 0.1 seconds, up to a maximum of 18m"],
           ["Damage", "100"],
           ["Special Effect", "Stun duration 2.5s"]
@@ -17005,7 +17005,7 @@
           ["Casting", "A persistent spell field that generates a one-time spell field upon expiration"],
           ["Range", "The sustained spell field is cylindrical, measuring 8m in radius and 20m in height, whereas the one-time spell field has an 8m spherical radius"],
           ["Height", "9m"],
-          ["Duration", "1.5s"],
+          ["Duration", "2.5s"],
           ["Damage", "The sustained spell field lasts for 0.5s, dealing 40 damage, while the one-time spell field deals 220 damage"],
           ["Special Effect", "After Ultimate Ability lands, Stun surrounding enemies for 1s"],
           ["Energy Cost", "3100"]
@@ -17524,7 +17524,7 @@
         },
         "name": "DARK PREDATION",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0igspdjvuz3u1/skills/vanguard-01_842ebd1e.png",
-        "description": "Unleash tentacles forward to attack enemies; projectile detection radius is slightly increased",
+        "description": "Unleash tentacles forward to attack enemies",
         "stats": [
           ["Casting", "Quad-cast delayed spell field"],
           ["Range", "15m"],
@@ -17533,8 +17533,8 @@
           ["Critical Hit", "Yes"]
         ],
         "description_trans": {
-          "ko": "전방으로 촉수를 뻗어 적들을 타격합니다. 투사체 판정 반경이 소폭 증가했습니다.",
-          "ja": "前方へ触手を伸ばして敵を攻撃する。弾の判定半径がわずかに拡大されている。"
+          "ko": "전방으로 촉수를 뻗어 적들을 공격합니다.",
+          "ja": "前方に触手を伸ばして敵を攻撃する。"
         }
       },
       {
