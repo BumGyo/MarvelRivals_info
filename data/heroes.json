@@ -2199,7 +2199,7 @@
           ["Casting", "Activation"],
           ["Range", "A spherical spell field with a 4m radius enveloping the caster, and a spell area with a width of 4m along the path"],
           ["Spell Field Duration", "10s"],
-          ["Spell Area Duration", "3s"],
+          ["Spell Area Duration", "5s"],
           ["Health Recovery Rate", "Cast to gain 150 Bonus Health and grant allies 100 Bonus Health. Every second afterward, gain 100 Bonus Health and grant allies 60 Bonus Health"],
           ["Movement Boost", "Grant a 30% Movement Boost to both yourself and your allies"],
           ["Energy Cost", "3100"],
@@ -5950,7 +5950,7 @@
         "stats": [
           ["Instinct from Kos", "100"],
           ["Additional Instinct from Kos Caught by Smoky Snare", "200"],
-          ["Damage/Instinct Conversion Rate", "0.009"],
+          ["Damage/Instinct Conversion Rate", "0.09"],
           ["Special Effect 1", "Instinct levels up when it reaches 100, up to 3 levels"],
           ["Special Effect 2", "For each Instinct level gained, reduce the cooldown of Helix Advance by 2s"]
         ],
@@ -6067,7 +6067,7 @@
           "ja": "パッシブ"
         },
         "stats": [
-          ["Energy Gain Multiplier from Damage", "0.0012"]
+          ["Energy Gained per Point of Damage", "0.12"]
         ],
         "description_trans": {
           "ko": "데드풀과 함께 플레이 시, 데드풀이 제4의 벽을 깨부수며 본능(Instinct) 게이지 획득 속도가 대폭 증가합니다.",
@@ -7893,7 +7893,7 @@
           "ja": "パッシブ"
         },
         "stats": [
-          ["Cooldown", "10"],
+          ["Cooldown", "12s"],
           ["Gravity Field Range", "3m spherical radius"],
           ["Max Gravity Duration", "2s"],
           ["Stun Duration", "0.5s"],
@@ -8879,7 +8879,7 @@
         "description": "Gather psionic energy and then cast it, upon impact or pressing the Ability key again, it erupts into a psionic vortex, continuously drawing in enemies and causing damage",
         "stats": [
           ["Casting", "Single-cast projectile with delayed impact that also generates a spell field"],
-          ["Projectile Speed", "80 m/s"],
+          ["Projectile Speed", "40 m/s"],
           ["Spell Field Range", "5m radius"],
           ["Spell Field Damage", "25/sec"],
           ["Spell Field Duration", "4s"],
@@ -9591,7 +9591,7 @@
         "description": "Activate Armor Overdrive state, enhancing the damage of Repulsor Blast and Unibeam",
         "stats": [
           ["Duration", "10s"],
-          ["Bonus Health", "100"],
+          ["Bonus Health", "50, up to 100"],
           ["Cooldown", "20s"],
           ["Special Effect", "Each KO while Armor Overdrive is active extends its duration by 2s"]
         ],
@@ -9804,7 +9804,7 @@
         "description": "Unleash a healing splash",
         "stats": [
           ["Casting", "Rapid-fire, delayed projectile"],
-          ["Projectile Speed", "100m/s"],
+          ["Projectile Speed", "120m/s"],
           ["Healing Amount", "140/s"],
           ["Damage", "70/s"],
           ["Damage Falloff", "Damage falloff starts at 15m to a maximum of 60% at 30m"],
@@ -10657,7 +10657,7 @@
         "stats": [
           ["Casting", "A triple shot that hits instantly"],
           ["Damage", "24 damage per round, for a total of 72 damage"],
-          ["Damage Falloff", "Falloff begins at 20m, decreasing to 70% at 40m"],
+          ["Damage Falloff", "Falloff begins at 20m, decreasing to 75% at 40m"],
           ["Healing Amount", "24 health per round, for a total of 72 health"],
           ["Fire Rate", "0.5s for three shots. The interval between the first two shots is 0.05s"],
           ["Ammo", "30"],
@@ -10725,7 +10725,7 @@
           ["Casting", "Single-cast spell field that pierces through enemies"],
           ["Special Effect", "Replace the previous Light & Dark Ice cast"],
           ["Damage", "50 damage per round"],
-          ["Healing Amount", "75 health per round"],
+          ["Healing Amount", "85 health per round"],
           ["Range", "A cylindrical spell field with a radius of 1m and a height of 40m"],
           ["Fire Rate", "1.43 rounds per second"],
           ["Duration", "6s"],
@@ -11321,7 +11321,7 @@
               ["Casting", "Projectile that fires in a straight trajectory"],
               ["Maximum Charge Time", "2s"],
               ["Projectile Speed", "100m/s"],
-              ["Damage", "90 - 180 (Maximum damage is achieved after 1.8s of charging)"],
+              ["Damage", "90 - 180 (Maximum damage is achieved after 1.2s of charging)"],
               ["Cooldown", "3s"]
             ],
             "description_trans": {
@@ -12274,12 +12274,12 @@
         },
         "stats": [
           ["Distended Hammer Cooldown", "3s"],
-          ["Distended Hammer Damage", "70, 90 when fully charged"],
+          ["Distended Hammer Damage", "70, 100 when fully charged"],
           ["Time to Full Charge", "1s"],
           ["Max Hold Time", "1s"],
           ["Bonus Health Conversion Rate from Damage", "0.75"],
           ["Max Bonus Health", "50"],
-          ["Attack Range", "15m"]
+          ["Attack Range", "25m"]
         ],
         "description_trans": {
           "ko": "더 씽과 함께 플레이 시, 싸움꾼 자세에서 확장 잡기(Distended Grip) 역시 차징형 스킬로 변경되어 확장 망치를 내리찍습니다. 적을 맞추면 피해 비례 추가 체력을 얻고 최대 차징 시 적을 띄웁니다.",
@@ -12511,7 +12511,7 @@
           ["Cooldown", "12"],
           ["Dash Duration", "0.35s"],
           ["Dashing Speed", "50 m/s"],
-          ["Phased Duration", "0.25s"],
+          ["Phased Duration", "0.35s"],
           ["Healing Amount", "55"],
           ["Healing Range", "5m radius"]
         ],
@@ -12526,7 +12526,7 @@
         "tier": "enhanced",
         "name": "LUMINOUS MOON",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/26wq9lvvt43cn-0n19dqb03eafq/base_99966870.png",
-        "description": "When teaming up with Cloak & Dagger, the Phased state duration is extended, the dash distance increases, and the Light Energy Healing Wave boasts a larger radius and stronger healing output.",
+        "description": "When teaming up with Cloak & Dagger, the dash distance increases, and the Light Energy Healing Wave boasts a larger radius and stronger healing output.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0k4tfqxvuk48o-26wq9lvvt43cn/avatar_222c466c.png",
         "partner_name": {
           "en": "CLOAK & DAGGER",
@@ -12750,7 +12750,7 @@
           ["Duration", "2s"],
           ["Monstro Spawn Fire Rate", "5 rounds per second"],
           ["Monstro Spawn Damage", "12"],
-          ["Monstro Spawn Damage Falloff", "Falloff begins at 20m, decreasing to 30% at 40m"]
+          ["Monstro Spawn Damage Falloff", "Falloff begins at 20m, decreasing to 50% at 40m"]
         ],
         "description_trans": {
           "ko": "주변 적들을 자율적으로 추적하여 공격하는 심해의 몬스트로 스폰을 소환합니다.",
@@ -13067,7 +13067,7 @@
         "tier": "base",
         "name": "PROTECTIVE SIBLINGS",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2mpwiwa9ct6hn-0arjd4dso01gy/base_697c9274.png",
-        "description": "Rogue infuses Nightcrawler with Chronovium Power. Upon activation, briefly vanish, and the energy radiates outward from your vanishing point, damaging enemies and healing allies. After a short delay, reappear above your original location, slamming down with three swords to deal secondary damage and apply a Slow to enemies in range.",
+        "description": "Rogue infuses Nightcrawler with Chronovium Power. Upon activation, briefly vanish, and the energy radiates outward from your vanishing point, damaging enemies and healing allies. After a short delay, reappear above your original location, slamming down with three swords to deal secondary damage to enemies in range.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2mpwiwa9ct6hn-0arjd4dso01gy/avatar_e27d0aeb.png",
         "partner_name": {
           "en": "ROGUE",
@@ -14084,7 +14084,7 @@
           ["Damage Boost", "40%"],
           ["Bonus Health", "100/s"],
           ["Bonus Max Health", "150"],
-          ["Range", "20m radius"],
+          ["Range", "25m radius"],
           ["Duration", "12s"],
           ["Summons' Health", "800"],
           ["Special Effect", "During the ability's duration, linked allies will receive an additional 100 Bonus Health points per second, capping at 150. After breaking the link, this bonus starts to falloff after 1 second at a rate of 75 per/s"],
@@ -14731,7 +14731,7 @@
           ["Range", "3m spherical radius"],
           ["Spell Field Duration", "4.5s"],
           ["Detection Interval", "1.25s"],
-          ["Stun Duration per Detection", "0.5s"],
+          ["Initial Explosion Stun Duration", "0.3s"],
           ["Cooldown", "12s"],
           ["Damage", "20/s"],
           ["Slow Rate", "30%"]
@@ -14863,7 +14863,7 @@
         "tier": "base",
         "name": "HEX FIREWORKS",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/20s4uxvi8x721-solo/base_36a98725.png",
-        "description": "Infuse firework energy into the Dark Seal forcefield, turning it into a Plasmoid Seal, allowing for a secondary blast. After expanding the Plasmoid Seal, pressing the {Ability1} key again while it persists will detonate the fireworks, dealing damage and inflicting Vulnerability.",
+        "description": "Infuse firework energy into the Dark Seal forcefield, turning it into a Plasmoid Seal, allowing for a secondary blast. After expanding the Plasmoid Seal, pressing the E key again while it persists will detonate the fireworks, dealing damage and inflicting Vulnerability.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-solo/avatar_6861c0a0.png",
         "partner_name": {
           "en": "Jubilee",
@@ -14906,7 +14906,7 @@
           "ja": "Shift"
         },
         "stats": [
-          ["Healing Amount", "4.2/hit, 10 times per second"]
+          ["Healing Amount", "30/sec"]
         ],
         "description_trans": {
           "ko": "쥬빌리와 함께 플레이 시, 신비한 투영(Mystic Projection)을 사용하는 동안 폭죽 에너지로부터 지속 치유를 받습니다.",
@@ -15374,14 +15374,14 @@
         },
         "name": "MAMMAL BOND",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/2oorwtc594su0/skills/duelist-04_7f870e2d.png",
-        "description": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Upon activation, gain a 100% Attack Speed Boost for 5s. During this time, Burst Acorn projectile speed increases to 150 m/s, damage per acorn is 65% of normal, and projectiles are unaffected by gravity. This boost persists until its duration ends, even after using the refreshed ability",
+        "description": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Upon activation, gain a 100% Attack Speed Boost for 5s. During this time, Burst Acorn projectile speed increases to 120 m/s, damage per acorn is 65% of normal, and projectiles are unaffected by gravity. This boost persists until its duration ends, even after using the refreshed ability",
         "stats": [
           ["Maximum Duration", "5s"],
           ["Cooldown", "12s"]
         ],
         "description_trans": {
-          "ko": "폭발 도토리를 즉시 재장전하고 잠시 동안 스킬 1회를 쿨다운 없이 사용할 수 있습니다. 발동 시 5초간 공격 속도가 100% 증가하며, 이 동안 투사체 속도가 150 m/s로 빨라지고 무중력 직선 탄도가 되는 대신 발당 데미지는 기존의 65%로 조정됩니다. 강화 효과는 초기화 스킬 사용 후에도 지속 시간이 끝날 때까지 유지됩니다.",
-          "ja": "爆発どんぐりを即時リロードし、短時間内にアビリティを1回クールダウンなしで使用できる。発動時に5秒間攻撃速度が100%上昇し、弾速が150 m/sに増加して重力の影響を受けなくなる（1発あたりのダメージは通常の65%）。この強化はスキル使用後も持続終了まで維持される。"
+          "ko": "폭발 도토리를 즉시 재장전하고 잠시 동안 스킬 1회를 쿨다운 없이 사용할 수 있습니다. 발동 시 5초간 공격 속도가 100% 증가하며, 이 동안 투사체 속도가 120 m/s로 빨라지고 무중력 직선 탄도가 되는 대신 발당 데미지는 기존의 65%로 조정됩니다. 강화 효과는 초기화 스킬 사용 후에도 지속 시간이 끝날 때까지 유지됩니다.",
+          "ja": "爆発どんぐりを即時リロードし、短時間内にアビリティを1回クールダウンなしで使用できる。発動時に5秒間攻撃速度が100%上昇し、弾速が120 m/sに増加して重力の影響を受けなくなる（1発あたりのダメージは通常の65%）。この強化はスキル使用後も持続終了まで維持される。"
         }
       }
     ],
@@ -15490,7 +15490,7 @@
           "ja": "C"
         },
         "stats": [
-          ["Web Area Range", "4m spherical radius"],
+          ["Web Area Range", "6m spherical radius"],
           ["Web Area Damage", "2.5/hit, 10 times per second"],
           ["Web Area Duration", "3s"],
           ["Special Effect", "Stunned after remaining in the web zone for 2s"]
@@ -15539,7 +15539,7 @@
         "stats": [
           ["Casting", "Rapid-fire shots with spread."],
           ["Damage", "6.5 damage per round"],
-          ["Damage Falloff", "Falloff begins at 10m, decreasing to 60% at 25m"],
+          ["Damage Falloff", "Falloff begins at 10m, decreasing to 60% at 20m"],
           ["Crosshair Spread Radius (at 10m)", "After 2 consecutive shots, the spread increases to 0.15m; after 5 consecutive shots, the spread expands to 0.2m"],
           ["Fire Rate", "40 rounds per second"],
           ["Ammo", "50"],
@@ -16441,7 +16441,7 @@
           ["Energy Cost", "3400"],
           ["Gatling Gun", ""],
           ["Damage", "8 damage per round"],
-          ["Damage Falloff", "Falloff begins at 20m, decreasing to 70% at 40m"],
+          ["Damage Falloff", "Falloff begins at 20m, decreasing to 85% at 40m"],
           ["Crosshair Spread Radius (at 10m)", "Start with a spread radius of 0.6m, which reduces to 0.3m after 50 shots, and further decreases to 0.15m after 100 shots"],
           ["Fire Rate", "33.33 rounds per second"],
           ["Ammo", "Infinite"],
@@ -16872,7 +16872,7 @@
         "description": "Generate a layer of Psionic Armor upon activation, granting Bonus Health scaling off currently missing Health.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2zwnmbtspadzd-3g61jk7soo18x/avatar_f5e01047.png",
         "partner_name": {
-          "en": "INVISIBLE WOMAN",
+          "en": "Invisible Woman",
           "ko": "인비저블 우먼",
           "ja": "インビジブル・ウーマン"
         },
@@ -16902,7 +16902,7 @@
         "description": "When teaming up Invisible Woman, the Psionic Armor is fortified. While active, every time The Thing takes a set amount of damage, the armor pulses out a wave of area healing for allies. Furthermore, the conversion ratio for missing Health into Bonus Health is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2zwnmbtspadzd-3g61jk7soo18x/avatar_f5e01047.png",
         "partner_name": {
-          "en": "INVISIBLE WOMAN",
+          "en": "Invisible Woman",
           "ko": "인비저블 우먼",
           "ja": "インビジブル・ウーマン"
         },
@@ -17318,7 +17318,7 @@
           ["Duration", "9s"],
           ["Energy Cost", "4300"],
           ["Ultimate Self-healing", "50/s"],
-          ["Special Effect", "Within the ultimate duration, Ultron grants an Unstoppable effect; Deals 125% damage to Bonus Health"]
+          ["Special Effect", "Ultron is Unstoppable during his ultimate. Each hit deals 2 additional damage to Bonus Health."]
         ],
         "description_trans": {
           "ko": "울트론 센트리 드론 군단을 소환하여 적에게는 뇌파 광선 공격을, 아군에게는 치유 광선을 일제 발사합니다.",
