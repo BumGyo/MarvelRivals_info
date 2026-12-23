@@ -37,7 +37,7 @@ async function open(name) {
     c.querySelector('.hero-name-primary').textContent === name);
   check(card, 'missing card ' + name);
   card.querySelector('.open-hero').click();
-  await until(() => $('#hero-modal.open'), name);
+  check($('#hero-modal.open') && $('.skill-header-info'), 'delayed modal: ' + name);
   return card;
 }
 async function run() {
@@ -55,13 +55,7 @@ async function run() {
     click('#favorites');
     check($('.hero-card') === first && saved.textContent === '★', 'favorites');
     click('#favorites');
-    click('#changed');
-    check(all('.hero-card').length > 0 && all('.hero-card').length === all('.patch-badge').length, 'patch filter');
-    click('.open-hero');
-    await until(() => $('#hero-modal.open'), 'patch details');
-    check(!$('#patch-details').hidden && $('.patch-row'), 'changed hero patch details');
-    await close();
-    click('#changed');
+    check(all('.hero-card').length === count, 'restore full roster');
     enter('ironman');
     check($('.hero-name-sub').textContent === 'IRON MAN', 'rank');
     enter('ㅅㅍㅇㄷㅁ');

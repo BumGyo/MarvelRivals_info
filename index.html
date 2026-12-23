@@ -22,7 +22,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="styles.css?v=9e69aba4a8e8">
+  <link rel="stylesheet" href="styles.css?v=a5c547667ebe">
 </head>
 <body>
 
@@ -96,7 +96,6 @@
       </div>
       <div class="filter-tools">
         <button type="button" class="filter-toggle" aria-pressed="false" id="favorites"></button>
-        <button type="button" class="filter-toggle" aria-pressed="false" id="changed"></button>
         <div class="count-indicator" id="heroes-count" role="status">…</div>
       </div>
     </div>
@@ -130,19 +129,15 @@
       </div>
 
       <!-- Navigation Tabs -->
-      <div class="modal-actions">
-        <div class="modal-tabs" role="tablist" aria-label="Hero details">
-          <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="view-skills" id="tab-btn-skills" data-tab="skills">
-            <span id="tab-text-skills">일반 스킬</span>
-          </button>
-          <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="view-teamups" id="tab-btn-teamups" data-tab="teamups">
-            <span id="tab-text-teamups">팀업</span>
-          </button>
-        </div>
-        <button type="button" class="filter-toggle" id="share-link" aria-live="polite"></button>
+      <div class="modal-tabs" role="tablist" aria-label="Hero details">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" aria-controls="view-skills" id="tab-btn-skills" data-tab="skills">
+          <span id="tab-text-skills">일반 스킬</span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="view-teamups" id="tab-btn-teamups" data-tab="teamups">
+          <span id="tab-text-teamups">팀업</span>
+        </button>
       </div>
       <div class="modal-body" id="modal-body">
-        <details id="patch-details" hidden></details>
 
         <!-- Tab 1: Normal Abilities -->
         <div class="tab-view active" role="tabpanel" aria-labelledby="tab-btn-skills" id="view-skills">
@@ -280,7 +275,7 @@
   <!-- Application Logic -->
   <script src="js/translation-engine.js?v=fe61caebbd92"></script>
   <script src="js/search.js?v=04ab1b90fbef"></script>
-  <script src="js/data-loader.js?v=ef7674fc772b"></script>
-  <script src="app.js?v=886f1c263720" data-roster="922deef7a3d4" data-search="67cc0318adcc" data-i18n="790dac5eedba" data-translations="0c7f468cd7b8" data-patch="f1991df23d31"></script>
+  <script src="js/data-loader.js?v=ff6749f26945"></script>
+  <script src="app.js?v=e656f0cab095" data-heroes="71c28e0d18f5" data-i18n="72343f4f77d5" data-translations="0c7f468cd7b8"></script>
 </body>
 </html>

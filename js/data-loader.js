@@ -3,8 +3,8 @@
   else root.RivalsData = factory;
 })(globalThis, function createLoader(versions, request = fetch) {
   const cache = new Map();
-  function load(name, version = versions[name]) {
-    const url = 'data/' + name + '.json?v=' + encodeURIComponent(version);
+  function load(name) {
+    const url = 'data/' + name + '.json?v=' + encodeURIComponent(versions[name]);
     if (!cache.has(url)) {
       const pending = request(url).then(response => {
         if (!response.ok) throw Error(name + ' HTTP ' + response.status);
@@ -17,8 +17,5 @@
     }
     return cache.get(url);
   }
-  return {
-    load,
-    detail: hero => load('heroes/' + hero.id, hero.version)
-  };
+  return { load };
 });

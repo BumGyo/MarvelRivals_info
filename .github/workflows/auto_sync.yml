@@ -43,7 +43,7 @@ jobs:
           python scripts/validate_heroes.py
           node scripts/validate_translations.js
 
-      - name: Generate static assets and patch summary
+      - name: Update static asset versions
         run: node scripts/build_site.js
 
       - name: Test data and application startup
@@ -65,7 +65,7 @@ jobs:
           git config --global user.name "MarvelRivals-SyncBot"
           git config --global user.email "sync-bot@marvelrivals.local"
 
-          git add index.html data/heroes.json data/heroes/ data/translations.json data/roster.json data/search.json data/patch.json data/untranslated.json
+          git add index.html data/heroes.json data/translations.json data/untranslated.json
 
           if git diff --staged --quiet; then
             echo "✅ 최신 상태입니다. (새로운 패치 또는 변경사항 없음)"

@@ -343,7 +343,7 @@ button {
   outline: 3px solid white;
   outline-offset: -3px;
 }
-.favorite-btn, .patch-badge {
+.favorite-btn {
   position: absolute;
   top: 6px;
   border-radius: 4px;
@@ -361,16 +361,6 @@ button {
   cursor: pointer;
 }
 .favorite-btn[aria-pressed="true"] { color: #ffcf57; }
-.patch-badge {
-  z-index: 1;
-  pointer-events: none;
-  left: 6px;
-  background: #ac2835;
-  padding: 3px 6px;
-  color: white;
-  font: 800 10px var(--font-display);
-  letter-spacing: .06em;
-}
 .filter-tools {
   display: flex;
   align-items: center;
@@ -396,19 +386,6 @@ button {
   color: white;
 }
 #load-status:not(:empty) { margin-bottom: 12px; }
-#patch-details {
-  border: 1px solid #474747;
-  background: #242424;
-  border-radius: 4px;
-  padding: 10px 14px;
-  margin-bottom: 16px;
-  font-size: 13px;
-  overflow-wrap: anywhere;
-}
-#patch-details summary { cursor: pointer; font-weight: 700; color: white; }
-.patch-row { margin-top: 10px; border-top: 1px solid #404040; padding-top: 8px; }
-.patch-row del { color: #ffafb0; }
-.patch-row ins { color: #82e9bd; text-decoration: none; }
 .hero-card:hover {
   background: var(--bg-card-hover);
   border-color: #d94149;
@@ -705,18 +682,11 @@ button {
 }
 
 /* Modal Navigation Tabs */
-.modal-actions {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-right: clamp(14px, 3vw, 28px);
-  background: #171717;
-  border-bottom: 1px solid var(--border-subtle);
-}
 .modal-tabs {
   display: flex;
   padding: 0 28px;
   background: #171717;
+  border-bottom: 1px solid var(--border-subtle);
   gap: 24px;
 }
 

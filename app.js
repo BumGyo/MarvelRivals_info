@@ -19,13 +19,10 @@
   let selectedSkillIsUpgraded = false;
   let selectedLoadout = 1;
   let lastFocusedElement = null;
-  const loader = RivalsData(document.querySelector('script[data-roster]').dataset);
+  const loader = RivalsData(document.querySelector('script[data-heroes]').dataset);
   const cardCache = new Map();
-  let patch = { changed: {} };
-  let searchFields;
   let stats;
-  let navigation = 0;
-  let favoritesOnly = false, changedOnly = false;
+  let favoritesOnly = false;
   let favorites = new Set();
   try {
     const saved = JSON.parse(stored('mr_db_favorites'));
@@ -40,11 +37,8 @@
   }
 
   const favoriteFilter = document.getElementById('favorites');
-  const patchFilter = document.getElementById('changed');
-  const shareLink = document.getElementById('share-link');
   const loadStatus = document.getElementById('load-status');
   const modalBody = document.getElementById('modal-body');
-  const patchDetails = document.getElementById('patch-details');
 
   // DOM Elements
   const logoBtn = document.getElementById('logo-btn');
@@ -144,29 +138,26 @@
     return KEY_FALLBACK_TRANS[rawKey]?.[lang] || rawKey;
   }
 
-  let searchLoading = false;
-  async function loadSearch() {
-    if (searchFields || searchLoading) return;
-    searchLoading = true;
-    try {
-      searchFields = await loader.load('search');
-      if (loadStatus.textContent === getUiText().searchError) loadStatus.textContent = '';
-      if (searchQuery) renderHeroGrid();
-    } catch {
-      if (searchQuery) loadStatus.textContent = getUiText().searchError;
-    } finally {
-      searchLoading = false;
-    }
-  }
-
   async function init() {
+    loadStatus.textContent = getUiText().loading || '불러오는 중…';
     try {
-      [heroesData, i18nData, patch] = await Promise.all([
-        loader.load('roster'), loader.load('i18n'),
-        loader.load('patch').catch(() => ({changed:{}}))
+      // Cards become interactive only after every hero and translation is available.
+      const [heroes, ui, bundle] = await Promise.all([
+        loader.load('heroes'), loader.load('i18n'), loader.load('translations')
       ]);
-      if (!heroesData.length) throw Error('Empty roster');
-      for (const hero of heroesData) hero.searchNames = RivalsSearch.index(hero);
+      if (!heroes.length) throw Error('Empty roster');
+      heroesData = heroes;
+      i18nData = ui;
+      stats = RivalsTranslation.stats(bundle);
+      for (const hero of heroesData) {
+        for (const variant of hero.forms || [hero]) {
+          variant.skills.sort((a,b) => (KEY_ORDER[a.key] ?? 15) - (KEY_ORDER[b.key] ?? 15));
+        }
+        hero.searchNames = RivalsSearch.index(hero);
+        hero.searchFields = RivalsSearch.fields(hero, stats);
+      }
+      loadStatus.textContent = '';
+      searchQuery = RivalsSearch.normalize(heroSearchInput.value || '');
       setupEventListeners();
       applyLanguage(currentLang);
       renderHeroGrid();
@@ -175,6 +166,13 @@
       console.error('Initialization error:', err);
       const t = getUiText();
       heroesCountEl.textContent = '—';
+      loadStatus.textContent = '';
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'filter-toggle';
+      retry.textContent = t.retry || '다시 시도';
+      retry.addEventListener('click', () => location.reload());
+      loadStatus.append(retry);
       heroGrid.innerHTML = `
         <div class="empty-state error-state">
           <h3>⚠️ ${escapeHtml(t.loadErrorTitle || '데이터를 불러오는 데 실패했습니다.')}</h3>
@@ -194,31 +192,16 @@
         image.src = 'assets/ignite_icon.png';
       }
     }, true);
-    heroSearchInput.addEventListener('focus', loadSearch);
     favoriteFilter.addEventListener('click', () => {
       favoritesOnly = !favoritesOnly;
       renderHeroGrid();
-    });
-    patchFilter.addEventListener('click', () => {
-      changedOnly = !changedOnly;
-      renderHeroGrid();
-    });
-    shareLink.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(location.href);
-        shareLink.textContent = getUiText().copied;
-        setTimeout(() => { shareLink.textContent = getUiText().share; }, 1600);
-      } catch { window.prompt(getUiText().share, location.href); }
-    });
-    loadStatus.addEventListener('click', e => {
-      if (e.target.matches('button')) syncModalWithHash();
     });
     // Logo Reset
     if (logoBtn) {
       logoBtn.addEventListener('click', (e) => {
         e.preventDefault();
-        if (searchQuery || currentRole !== 'ALL' || favoritesOnly || changedOnly) {
-          favoritesOnly = changedOnly = false;
+        if (searchQuery || currentRole !== 'ALL' || favoritesOnly) {
+          favoritesOnly = false;
           searchQuery = '';
           heroSearchInput.value = '';
           setRoleFilter('ALL');
@@ -254,8 +237,6 @@
     // Real-time Search
     heroSearchInput.addEventListener('input', (e) => {
       searchQuery = RivalsSearch.normalize(e.target.value);
-      if (searchQuery && !searchFields) loadSearch();
-      if (!searchQuery && loadStatus.textContent === getUiText().searchError) loadStatus.textContent = '';
       renderHeroGrid();
     });
 
@@ -413,7 +394,7 @@
   function trapFocus(e, container) {
     if (!container) return;
     const focusable = Array.from(container.querySelectorAll(
-      'summary, a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'
     )).filter(el => el.tabIndex >= 0 && el.getClientRects().length && !el.closest('[hidden]'));
     if (focusable.length === 0) return;
     const first = focusable[0];
@@ -432,50 +413,27 @@
    */
   function updateLink() {
     const params = new URLSearchParams({hero:selectedHero.id});
+    if (selectedHero.forms) params.set('form', selectedHero.forms[currentFormIndex].form_id);
     if (viewTeamups.classList.contains('active')) {
       params.set('loadout', selectedLoadout);
     } else {
-      if (selectedHero.forms) params.set('form', selectedHero.forms[currentFormIndex].form_id);
       params.set('skill', getActiveHeroSkills()[selectedSkillIndex].name);
       if (selectedSkillIsUpgraded) params.set('upgrade', '1');
     }
     history.replaceState(history.state, '', '#' + params);
   }
 
-  async function syncModalWithHash(trigger) {
-    const token = ++navigation;
+  function syncModalWithHash(trigger) {
     const params = new URLSearchParams(location.hash.slice(1));
     const id = params.get('hero')?.trim().toLowerCase();
-    const card = heroesData.find(h => h.id.toLowerCase() === id || h.name.toLowerCase() === id);
-    loadStatus.textContent = '';
-    if (!card) {
+    const hero = heroesData.find(h => h.id.toLowerCase() === id || h.name.toLowerCase() === id);
+    if (!hero) {
       if (id !== undefined) history.replaceState(null, '', location.pathname + location.search);
       hideModal();
       return;
     }
     if (devModal.classList.contains('open')) closeDevModal();
-    loadStatus.textContent = getUiText().loading;
-    try {
-      const [hero, bundle] = await Promise.all([
-        loader.detail(card), stats || currentLang === 'en' ? null : loader.load('translations')
-      ]);
-      if (token !== navigation) return;
-      if (devModal.classList.contains('open')) closeDevModal();
-      if (hero.id !== card.id) throw Error('Hero ID mismatch');
-      if (bundle) stats = RivalsTranslation.stats(bundle);
-      if (!stats && currentLang !== 'en') {
-        stats = RivalsTranslation.stats(await loader.load('translations'));
-        if (token !== navigation) return;
-      }
-      loadStatus.textContent = '';
-      openHeroModal(hero, params, trigger);
-    } catch (err) {
-      if (token !== navigation) return;
-      hideModal();
-      console.error(err);
-      loadStatus.innerHTML = escapeHtml(getUiText().loadErrorTitle) +
-        ' <button class="filter-toggle" type="button">' + escapeHtml(getUiText().retry) + '</button>';
-    }
+    openHeroModal(hero, params, trigger);
   }
 
   /**
@@ -487,9 +445,6 @@
 
     document.documentElement.lang = norm;
     favoriteFilter.textContent = '★ ' + t.favorites;
-    patchFilter.hidden = !patch.date;
-    patchFilter.textContent = t.changed + ' · ' + (patch.date || '');
-    shareLink.textContent = t.share;
     heroSearchInput.setAttribute('aria-label', t.searchPlaceholder);
     document.getElementById('role-filters').setAttribute('aria-label', t.roles);
     document.getElementById('lang-switcher').setAttribute('aria-label', t.language);
@@ -571,8 +526,7 @@
     for (const hero of heroesData) {
       if (currentRole !== 'ALL' && !hero.roles.includes(currentRole)) continue;
       if (favoritesOnly && !favorites.has(hero.id)) continue;
-      if (changedOnly && !patch.changed[hero.id]) continue;
-      const rank = RivalsSearch.rank(hero.searchNames, searchFields?.[hero.id], searchQuery);
+      const rank = RivalsSearch.rank(hero.searchNames, hero.searchFields, searchQuery);
       if (Number.isFinite(rank)) results.push({hero, rank});
     }
     return results.sort((a,b) => a.rank - b.rank).map(result => result.hero);
@@ -580,7 +534,6 @@
 
   function renderHeroGrid() {
     favoriteFilter.setAttribute('aria-pressed', String(favoritesOnly));
-    patchFilter.setAttribute('aria-pressed', String(changedOnly));
     const heroes = getFilteredHeroes();
     const t = getUiText();
     const countText = heroes.length === 1
@@ -630,7 +583,6 @@
       <article class="hero-card role-${roleLower}" data-id="${escapeHtml(hero.id)}">
         <button type="button" class="open-hero" aria-label="${escapeHtml(displayName)}"></button>
         <button type="button" class="favorite-btn" aria-label="${escapeHtml(displayName + ' · ' + t.favorites)}"></button>
-        ${patch.changed[hero.id] ? '<span class="patch-badge">NEW</span>' : ''}
         <div class="hero-avatar-wrapper">
           <img src="${escapeHtml(hero.avatar)}" alt="${escapeHtml(displayName)}" class="hero-avatar" loading="lazy" decoding="async">
           <div class="role-pill ${escapeHtml(hero.role)}" title="${escapeHtml(hero.role)}">
@@ -660,9 +612,6 @@
   function openHeroModal(hero, params, trigger) {
     if (!selectedHero) lastFocusedElement = trigger || cardCache.get(hero.id)?.querySelector('.open-hero') || heroSearchInput;
     selectedHero = hero;
-    for (const variant of hero.forms || [hero]) {
-      variant.skills.sort((a,b) => (KEY_ORDER[a.key] ?? 15) - (KEY_ORDER[b.key] ?? 15));
-    }
     const form = hero.forms?.findIndex(f => String(f.form_id) === params.get('form'));
     currentFormIndex = form >= 0 ? form : hero.name === 'HULK' && hero.forms?.[1] ? 1 : 0;
     const skills = getActiveHeroSkills();
@@ -671,8 +620,6 @@
     selectedSkillIsUpgraded = skillIndex >= 0 && params.get('upgrade') === '1' && !!skills[skillIndex].upgrade;
     const loadout = hero.teamups.find(t => String(t.loadout_number) === params.get('loadout'));
     selectedLoadout = loadout?.loadout_number || 1;
-    patchDetails.open = false;
-    renderPatch(hero);
     switchModalTab(loadout ? 'teamups' : 'skills');
     updateModalContent();
     modalOverlay.classList.add('open');
@@ -682,31 +629,9 @@
     modalCloseBtn.focus({ preventScroll:true });
   }
 
-  function renderPatch(hero) {
-    const rows = patch.changed[hero.id];
-    patchDetails.hidden = !rows;
-    if (!rows) return;
-    const t = getUiText();
-    const labels = {Description:t.description, Partner:t.partner, 'New hero':t.newHero,
-      Key:t.key, Role:t.role, Health:t.health, 'Movement Speed':t.speed, 'Movement Mode':t.movementMode};
-    patchDetails.innerHTML = '<summary>' + escapeHtml(t.changes + ' · ' + patch.date + ' (' + rows.length + ')') +
-      '</summary>' + rows.map(({section,label,before,after,beforeText,afterText}) => {
-        const heading = labels[label] || translateStatLabel(label, currentLang);
-        const value = (v, text) => {
-          if (v == null) return '—';
-          if (text) return escapeHtml(text[currentLang] || v);
-          return escapeHtml(label === 'Health' ? formatHealth(v,currentLang) : translateStatValue(v, currentLang));
-        };
-        return '<div class="patch-row"><strong>' + escapeHtml([section,heading].filter(Boolean).join(' · ')) +
-          '</strong><div><del>' + value(before,beforeText) + '</del> → <ins>' + value(after,afterText) + '</ins></div></div>';
-      }).join('');
-  }
-
   function closeModal() {
     if (history.state?.heroEntry) history.back();
     else history.replaceState(null, '', location.pathname + location.search);
-    ++navigation;
-    loadStatus.textContent = '';
     hideModal();
   }
 

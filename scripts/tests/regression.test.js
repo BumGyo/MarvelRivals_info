@@ -1,7 +1,6 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const {changes} = require('../build_site');
 const {audit} = require('../validate_translations');
 const search = require('../../js/search');
 const loader = require('../../js/data-loader');
@@ -74,21 +73,6 @@ test('report unseen text, reject stale or English-only embedded translations', (
   assert.throws(()=>audit(copy),/post_process/);
 });
 
-test('patch excludes translation and image changes and retains duplicate stat labels', () => {
-  const old = structuredClone(heroes.slice(0,1));
-  old[0].skills[0].stats = [['Damage','10'],['Damage','20']];
-  const next = structuredClone(old);
-  next[0].skills[0].description_trans.ko = '수정';
-  next[0].avatar = 'changed.png';
-  next[0].teamups[0].partner_name.en = 'other case';
-  assert.deepEqual(changes(old,next),{});
-  next[0].skills[0].stats[1][1]='21';
-  const rows = changes(old,next)[old[0].id];
-  assert.equal(rows.length,1);
-  assert.equal(rows[0].before,'20');
-  assert.equal(rows[0].after,'21');
-});
-
 test('rank matching names above partners, include aliases, stats and descriptions', () => {
   const index = heroes.map(h=>[h.name,search.index(h),search.fields(h,tr)]);
   const find = text => index.map(([name,names,fields])=>[name,search.rank(names,fields,search.normalize(text))])
@@ -104,13 +88,12 @@ test('rank matching names above partners, include aliases, stats and description
 
 test('coalesce parallel requests, evict failed fetches and retry',async()=>{
   let calls=0;
-  const data=loader({},async()=>({ok:++calls>1,status:503,json:async()=>42}));
-  const card={id:'a',version:'v'};
-  const first=data.detail(card);
-  assert.equal(first,data.detail(card));
+  const data=loader({heroes:'v'},async()=>({ok:++calls>1,status:503,json:async()=>42}));
+  const first=data.load('heroes');
+  assert.equal(first,data.load('heroes'));
   await assert.rejects(first,/503/);
-  assert.equal(await data.detail(card),42);
-  assert.equal(await data.detail(card),42);
+  assert.equal(await data.load('heroes'),42);
+  assert.equal(await data.load('heroes'),42);
   assert.equal(calls,2);
 });
 
