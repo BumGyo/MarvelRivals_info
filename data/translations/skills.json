@@ -284,8 +284,8 @@
     "ja": "シールドを構えて飛来する弾丸を弾き返す。"
   },
   "Shield held high, carve a path forward, granting both himself and allies along the path continuous Bonus Health and Movement Boosts. Allies also gain Ultimate Ability Charge Acceleration. Using Living Legend and Leading Dash while this ability is active can Launch Up enemies": {
-    "ko": "방패를 높이 들고 전방으로 길을 뚫으며 돌진합니다.",
-    "ja": "シールドを掲げて前方を切り開き突進する。"
+    "ko": "방패를 높이 들고 전진하며 자신과 경로상의 아군에게 지속적으로 추가 체력과 이동 속도 증가 효과를 부여합니다. 아군은 궁극기 충전 속도도 증가합니다. 효과가 지속되는 동안 살아 있는 전설과 선봉 돌진을 사용하면 적을 공중에 띄울 수 있습니다.",
+    "ja": "盾を高く掲げて道を切り開き、自分と進路上の味方に継続的にボーナス体力と移動速度上昇を付与する。味方のアルティメットのチャージも加速する。効果中にリビング・レジェンドとリーディング・ダッシュを使うと敵を打ち上げられる。"
   },
   "Boost speed and enable Fearless Leap to leap into the air": {
     "ko": "이동 속도를 대폭 증가시키며, Fearless Leap를 활성화하여 전방 공중으로 힘차게 도약합니다.",
@@ -365,7 +365,7 @@
   },
   "Fire a beam that can diffract and track nearby enemies after hitting terrain. Upon use, Cyclops gains Bonus Health": {
     "ko": "지형에 부딪힌 후 주변 적을 유도 추적하는 회절 광선을 발사합니다. 시전 시 사이클롭스가 추가 체력을 얻습니다.",
-    "ja": "地形反射後に周囲の敵を自動追尾する回折光線を放つ。発動時にサイクロプスが追加空力を獲得する。"
+    "ja": "地形反射後に周囲の敵を自動追尾する回折光線を放つ。発動時にサイクロプスがボーナス体力を獲得する。"
   },
   "Fire a propulsion beam directly downward to push yourself up and knock back hit enemies, applying a Slow effect to them": {
     "ko": "지면을 향해 광선을 발사하여 자신을 공중으로 띄우고 아래의 적들을 밀쳐내며 감속을 부여합니다.",
@@ -508,8 +508,8 @@
     "ja": "おいそこのお前！チャレンジの準備はいいか？挑戦するだけでスピードと回復を無料提供！スキルを命中させれば超豪華加速回復セット解禁だ！"
   },
   "Don't just stand there, you blockhead! The challenge's still rolling. But don't worry, I'm not one of those money-hungry scam artists. The buffs are on the house, no price hike. Take on this challenge, and you'll get three freebies: a little Speed boost, Continuous Healing, and Damage Up. Hit enough baddies with the right abilities exactly as I ask, and you unlock the ultimate bundle (Super Speed, Super Healing, Damage Boost AND reset all your cooldowns (except Healing Factor; no cheating!). Now THAT'S love": {
-    "ko": "멍하니 서 있지 마 돌머리야! 과제는 계속된다고. 속도 증가, 지속 치유, 공격력 증가 버프를 무료로 퍼준다! 내 지시대로 적들을 패면 슈퍼 스피드, 슈퍼 힐, 쿨다운 전체 초기화가 터진다!",
-    "ja": "突っ立ってんじゃねえ石頭！チャレンジは続行中だ。スピード、持続回復、攻撃力アップを大盤振る舞い！指示通りに敵を殴れば超加速と超回復、全クールダウンリセット発動だぜ！"
+    "ko": "멍하니 서 있지 마, 과제는 계속된다고! 추가 요금은 없어. 도전만 해도 이동 속도 증가, 지속 치유, 공격력 증가를 공짜로 줄게! 지시한 스킬로 적을 충분히 맞히면 슈퍼 스피드, 슈퍼 힐, 공격력 증가에 재사용 대기시간까지 전부 초기화! 힐링 팩터는 제외야. 반칙은 안 되지!",
+    "ja": "突っ立ってないで、チャレンジ続行だ！ 追加料金はなし。挑戦するだけで移動速度アップ、継続回復、ダメージアップをプレゼント！ 指定のアビリティを敵に十分当てれば、超加速、超回復、ダメージアップに加えてクールダウンも全部リセットだ！ ヒーリングファクターだけは対象外だぜ！"
   },
   "True heroes taunt face-to-face! I roast nearby baddies, mess up their vision, and tank their hits like a boss. Try me!": {
     "ko": "진정한 영웅은 면전에서 도발하는 법! 주변 악당들을 극딜하고 시야를 망가뜨리며 공격을 보스처럼 버텨내지. 덤벼봐!",
@@ -557,7 +557,7 @@
   },
   "Unleash a flurry of continuous bites, converting the damage dealt into Bonus Health. Deals extra damage against Bleeding targets": {
     "ko": "연속으로 물어뜯어 입힌 피해를 추가 체력으로 전환합니다. 출혈 중인 적에게 추가 피해를 입힙니다.",
-    "ja": "怒涛の連続噛みつきを放ち、与ダメージを追加空力に変換する。出血中の敵には特効ダメージを与える。"
+    "ja": "怒涛の連続噛みつきを放ち、与ダメージをボーナス体力に変換する。出血中の敵には特効ダメージを与える。"
   },
   "Take reduced damage from headshots. Immune to launch-up, knock-back, and other displacement effects. Enemies and allies generate less Ultimate Ability Energy when damaging or healing him": {
     "ko": "패시브: 헤드샷 피해가 감소하며 띄우기 및 넉백에 면역이 됩니다. 자신을 향한 공격이나 치유 시 상대의 궁극기 게이지 충전량이 감소합니다.",
@@ -565,7 +565,7 @@
   },
   "Gain Bonus Health when you inflict Bleeding upon an enemy": {
     "ko": "패시브: 적에게 출혈을 부여할 때마다 추가 체력을 획득합니다.",
-    "ja": "パッシブ: 敵に出血を付与するたびに追加空力を獲得する。"
+    "ja": "パッシブ: 敵に出血を付与するたびにボーナス体力を獲得する。"
   },
   "The Punisher rides atop Devil Dinosaur, restricting him to only Adjudication/Deliverance and Scourge Grenade while disabling other abilities. While mounted, Devil Dinosaur absorbs a portion of all damage inflicted on The Punisher": {
     "ko": "퍼니셔가 데빌 다이노소어에 탑승하여 화력을 퍼붓습니다. 탑승 중 공룡이 퍼니셔가 받는 피해의 일부를 대신 흡수합니다.",
@@ -593,7 +593,7 @@
   },
   "Invisible Woman enhances Doctor Strange's Maelstrom of Madness with a psionic explosion. The explosion damages and pulls enemies toward Doctor Strange. Based on the explosion's damage, Doctor Strange and nearby allies gain Bonus Health": {
     "ko": "인비저블 우먼이 사이오닉 폭발로 닥터 스트레인지의 Maelstrom of Madness를 강화합니다. 폭발 시 적들에게 피해를 주고 닥터 스트레인지 쪽으로 끌어당기며, 입힌 피해에 비례해 닥터 스트레인지와 주변 아군이 추가 체력을 얻습니다.",
-    "ja": "インビジブル・ウーマンがサイキック爆発でドクター・ストレンジのMaelstrom of Madnessを強化する。爆発時に敵を引き寄せてダメージを与え、与ダメージに応じて自身と周囲の味方に追加空力を付与する。"
+    "ja": "インビジブル・ウーマンがサイキック爆発でドクター・ストレンジのMaelstrom of Madnessを強化する。爆発時に敵を引き寄せてダメージを与え、与ダメージに応じて自身と周囲の味方にボーナス体力を付与する。"
   },
   "Open portals between two locations, enabling all units to travel through them": {
     "ko": "파랄라의 펜타그램(Pentagram of Farallah)을 펼쳐 두 지점 사이에 차원 차원문을 열어 모든 아군과 투사체가 순간이동할 수 있게 합니다.",
@@ -621,15 +621,15 @@
   },
   "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, while Devil's Throw Slows enemies on hit and temporarily enables Cross Interrogation": {
     "ko": "분노를 소모하여 사슬 공격이나 투척 공격을 펼칩니다. 사슬 공격은 피해를 추가 체력으로 변환하며, 투척 공격은 적을 감속시킵니다.",
-    "ja": "フューリーを消費して鎖攻撃または投擲攻撃を放つ。鎖攻撃は与ダメージを追加空力に変換し、投擲は敵にスロウを与える。"
+    "ja": "フューリーを消費して鎖攻撃または投擲攻撃を放つ。鎖攻撃は与ダメージをボーナス体力に変換し、投擲は敵にスロウを与える。"
   },
   "Embrace the Beast within. Enemies in Daredevil's line of sight take damage and suffer a ramping Blind effect. Continually gain Fury while active": {
     "ko": "내면의 야수를 해방합니다. 시야 내의 적들에게 지속 피해와 점진적인 실명 효과를 부여하며 분노를 계속 획득합니다.",
     "ja": "内なる野獣を解放する。視界内の敵に持続ダメージと徐々に強まるブラインドを付与し、フューリーを継続獲得する。"
   },
   "Fire a grappling line that reels Daredevil and his target toward each other. On completion, gain Fury and temporarily enables Cross Interrogation": {
-    "ko": "와이어 갈고리를 발사합니다.",
-    "ja": "ワイヤー付きフックを射出する。"
+    "ko": "갈고리 와이어를 발사해 데어데블과 대상을 서로 끌어당깁니다. 동작이 끝나면 분노를 얻고 잠시 교차 심문을 사용할 수 있습니다.",
+    "ja": "ワイヤーフックを放ち、デアデビルと標的を互いに引き寄せる。動作が完了するとフューリーを獲得し、一時的にクロス・インテロゲーションが使用可能になる。"
   },
   "Locks onto a target, gaining increased Speed; and Damage Reduction when attacked. While in range, dash to the target, Blinding them and restore Fury": {
     "ko": "목표를 포착해 속도와 피해 감소를 얻으며, 사거리 내에서 대상에게 돌진하여 실명을 걸고 분노를 회복합니다.",
@@ -657,7 +657,7 @@
   },
   "Fire a Living Bullet round that splits upon impact, seeking nearby enemies and marking each with a Spectral Sigil. Hitting marked targets with Double-Barrel Blaster or Monster-Piercer grants Elsa a brief Speed boost. Living Bullets deal extra damage to shields and enemies with Bonus Health": {
     "ko": "살아있는 탄환을 발사하여 착탄 시 분열 유도되며 적에게 유령 인장을 남깁니다. 표식 적중 시 이동 속도가 증가하며 보호막과 추가 체력에 추가 피해를 입힙니다.",
-    "ja": "生ける弾丸を放ち、着弾時に分裂して敵を追尾し印を刻む。印の敵への攻撃で加速し、シールドや追加空力に特効ダメージを与える。"
+    "ja": "生ける弾丸を放ち、着弾時に分裂して敵を追尾し印を刻む。印の敵への攻撃で加速し、シールドやボーナス体力に特効ダメージを与える。"
   },
   "Deadpool hands Jeff the Land Shark a plushie. Jeff can spit it ahead where it'll continuously Taunt nearby enemies and Block Vision, while allies in range are healed! Elsa Bloodstone's Living Bullet changes to special rounds that Taunt targets with Deadpool's chatter, while Slowing, and damaging nearby enemies over time. Elsa can recall the rounds to heal based on damage dealt": {
     "ko": "데드풀과 제프, 엘사 블러드스톤의 연계 능력입니다. 엘사의 탄환이 데드풀의 수다로 적을 도발하고 감속시키며, 회수 시 체력을 회복합니다.",
@@ -673,7 +673,7 @@
   },
   "Dash forward, gaining Bonus Health and launching enemies hit. Follow up with a Double-Barrel Blaster shot that propels you backward and Slows enemies. Using either stage empowers your next Double-Barrel Blaster, transforming it into Monster-Piercer": {
     "ko": "전방으로 돌진하여 추가 체력을 얻고 적을 띄운 뒤, 후방 반동 사격으로 적을 감속시키며 다음 사격을 강화합니다.",
-    "ja": "前方へ突進して追加空力を獲得し敵を打ち上げ、反動射撃で敵を減速させつつ次の射撃を強化する。"
+    "ja": "前方へ突進してボーナス体力を獲得し敵を打ち上げ、反動射撃で敵を減速させつつ次の射撃を強化する。"
   },
   "Launch a trap containing the monster Diablo. Once deployed, it becomes Invisible and Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free": {
     "ko": "괴수 디아블로가 든 덫을 설치합니다. 투명 무적 상태로 잠복하다가 적이 밟으면 속박하고 피해를 입힙니다.",
@@ -737,7 +737,7 @@
   },
   "Target a location and grow an Ironwood Wall. When the wall is Awakened, damage dealt by Groot and nearby allies grants Groot Bonus Health. Groot gains Unstoppable while near Ironwood Walls": {
     "ko": "목표 위치에 단단한 아이언우드 벽(Ironwood Wall)을 생성합니다. 벽이 각성하면 그루트와 주변 아군이 입힌 피해에 비례해 그루트가 추가 체력을 얻으며, 벽 근처에서 저지 불가 상태가 됩니다.",
-    "ja": "目標地点に硬質なアイアンウッドの壁を展開する。覚醒時、グルートや味方の与ダメージに応じてグルートが追加空力を獲得し、壁の近くで阻止不能状態となる。"
+    "ja": "目標地点に硬質なアイアンウッドの壁を展開する。覚醒時、グルートや味方の与ダメージに応じてグルートがボーナス体力を獲得し、壁の近くで阻止不能状態となる。"
   },
   "Mantis enhances Groot's wooden walls and Loki's Rune Stones with life energy. Groot can additionally unleash a Flower Wall, which, when in Flora Colossus state, restores health to random nearby allies and grants them Damage Reduction. Loki's Rune Stones grant allies within Regeneration Domain a Damage Boost": {
     "ko": "맨티스가 생명 에너지로 그루트의 나무 벽과 로키의 룬스톤을 강화합니다. 그루트는 꽃나무 벽(Flower Wall)을 추가로 생성할 수 있으며, Flora Colossus 상태일 때 주변 아군의 체력을 무작위로 회복시키고 받는 피해를 감소시킵니다. 로키의 룬스톤은 치유 영역 내 아군의 공격력을 강화합니다.",
@@ -853,7 +853,7 @@
   },
   "Transform into a Nastrond Crow to glide forth, press again to undo the transformation. Gain Bonus Health when the transformation ends": {
     "ko": "나스트론드 까마귀로 변신하여 전방으로 비행합니다. 재입력 시 변신을 해제하며 추가 체력을 획득합니다.",
-    "ja": "カラスに変身して前方へ滑空飛行する。再発動で変身を解除し、終了時に追加空力を獲得する。"
+    "ja": "カラスに変身して前方へ滑空飛行する。再発動で変身を解除し、終了時にボーナス体力を獲得する。"
   },
   "Project an explosive Hel sphere to Stun nearby enemies.": {
     "ko": "헬의 폭발 구체를 투척하여 착탄 범위 내의 모든 적을 기절(Stun)시킵니다.",
@@ -981,7 +981,7 @@
   },
   "The Invisible Woman taps into her powers, channeling Psionic Might to fortify the entire Fantastic Four team, granting damage resistance. Once activated, they can continually generate Bonus Health, making up for lost Health": {
     "ko": "인비저블 우먼이 사이오닉 힘을 방출하여 판타스틱 4 팀원 전체를 강화하고 받는 피해 감소 효과를 부여합니다. 활성화 중에는 지속적으로 추가 체력을 생성하여 잃은 체력을 보충합니다.",
-    "ja": "インビジブル・ウーマンがサイキックの力でファンタスティック4全員を強化し、被ダメージ軽減を付与する。発動中は持続的に追加空力を生成し、損失した体力を補填する。"
+    "ja": "インビジブル・ウーマンがサイキックの力でファンタスティック4全員を強化し、被ダメージ軽減を付与する。発動中は持続的にボーナス体力を生成し、損失した体力を補填する。"
   },
   "Human Torch can lift The Thing into the air and slam him down, dealing damage, launching enemies, and creating a zone that disables mobility abilities": {
     "ko": "휴먼 토치가 씽을 공중으로 들어 올려 지면으로 내리찍어 범위 피해와 띄우기, 이동기 차단 구역을 형성합니다.",
@@ -1013,7 +1013,7 @@
   },
   "Cross legs and channel Chi, slowly gaining Bonus Health": {
     "ko": "가부좌를 틀고 기를 운기조식하여 지속적으로 추가 체력을 회복합니다.",
-    "ja": "胡座を組んで気を巡らせ、持続的に追加空力を回復する。"
+    "ja": "胡座を組んで気を巡らせ、持続的にボーナス体力を回復する。"
   },
   "Luna Snow grants Winter's Chill to Hawkeye and Iron Fist. When Iron Fist activates Harmony Recovery, he can heal nearby allies with Lunar Chi": {
     "ko": "루나 스노우가 아이언 피스트에게 한기의 기운을 전수합니다. 아이언 피스트가 Harmony Recovery를 시전할 때 달의 기운(Lunar Chi)으로 주변 아군까지 함께 치유합니다.",
@@ -1029,7 +1029,7 @@
   },
   "Assists in taking down enemies allow him to absorb their Chi and gain Bonus Health": {
     "ko": "적 처치 및 처치 지원 시 적의 기를 흡수하여 추가 체력을 획득합니다.",
-    "ja": "敵撃破およびキルアシスト時に敵の気を吸収し、追加空力を獲得する。"
+    "ja": "敵撃破およびキルアシスト時に敵の気を吸収し、ボーナス体力を獲得する。"
   },
   "Fire nano pulse cannons forward": {
     "ko": "전방으로 나노 펄스 리펄서 광선을 발사합니다.",
@@ -1149,7 +1149,7 @@
   },
   "Hitting targets with Dazzling Detonation and  Firework Finale applies a Sparkle Mark. Energy Plasmoids can detonate marks, granting allies a Healing Boost and Bonus Health, while dealing burst damage to enemies": {
     "ko": "스킬 적중 시 불꽃 표식을 부착합니다. 기본 사격으로 표식을 터뜨리면 적에게 폭발 피해를 입히고 아군에게 추가 체력과 치유 증폭을 제공합니다.",
-    "ja": "スキル命中で標識を付着させる。通常弾で起爆すると敵に大ダメージを与え、味方に追加空力と回復力強化を付与する。"
+    "ja": "スキル命中で標識を付着させる。通常弾で起爆すると敵に大ダメージを与え、味方にボーナス体力と回復力強化を付与する。"
   },
   "Fire Mystical Missiles to heal allies or deal damage to enemies. Direct hits on allies provide extra healing": {
     "ko": "신비한 마법 미사일을 발사해 아군을 치유하거나 적에게 피해를 줍니다. 아군 직격 시 추가 치유를 제공합니다.",
@@ -1253,7 +1253,7 @@
   },
   "Convert damage inflicted on enemies into Bonus Health to herself": {
     "ko": "적에게 입힌 피해의 일부를 자신의 추가 체력으로 흡수 전환합니다.",
-    "ja": "敵に与えたダメージの一部を自身の追加空力へと変換・吸収する。"
+    "ja": "敵に与えたダメージの一部を自身のボーナス体力へと変換・吸収する。"
   },
   "Fire a volley of magnetic orbs forward. The range of the resulting explosion increases based on distance flown": {
     "ko": "전방으로 자기장 구체들을 일제히 발사합니다. 구체의 비행거리가 멀어질수록 착탄 폭발 범위가 증가합니다.",
@@ -1389,7 +1389,7 @@
   },
   "Cast futuristic webbing that Immobilizes enemies or creates a Cyber-Web. While in the Cyber-Web, Peni and allies gain Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health": {
     "ko": "적을 속박하거나 바닥에 사이버 거미줄을 생성하는 첨단 웨빙을 투척합니다. 거미줄 영역 내에서 페니와 아군은 지속 치유와 이동 속도 증가를 얻으며, 초과 치유량은 추가 체력으로 전환됩니다.",
-    "ja": "敵を移動不能にするかサイバーウェブを生成する最新のウェブを放つ。ウェブ内ではペニと味方が持続回復と移動速度上昇を得て、超過回復分は追加空力に変換される。"
+    "ja": "敵を移動不能にするかサイバーウェブを生成する最新のウェブを放つ。ウェブ内ではペニと味方が持続回復と移動速度上昇を得て、超過回復分はボーナス体力に変換される。"
   },
   "Enhance the SP//dr suit, launching up enemies in its path and deploying Arachno-Mines, Spider-Drones, and Cyber-Webs repeatedly": {
     "ko": "SP//dr 슈트를 전면 강화하여 경로 상의 적들을 공중으로 띄우며, 거미 지뢰(Arachno-Mines), 스파이더 드론, 사이버 거미줄을 연속으로 대량 전개합니다.",
@@ -1397,7 +1397,7 @@
   },
   "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni and allies gain Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits": {
     "ko": "목표 지점에 생체 거미집(Bionic Spider-Nest)을 설치하여 주기적으로 스파이더 드론을 생성하고 거미줄 영역을 형성합니다. 영역 내 아군은 지속 치유와 가속을 얻고 초과 치유는 추가 체력으로 전환됩니다. 드론은 적 적중 시 중첩되는 둔화 효과를 부여합니다.",
-    "ja": "目標地点にバイオニック・スパイダーネストを展開し、定期的にスパイダードローンを生成してウェブ領域を構築する。ウェブ内の味方は持続回復と加速を得て、超過分は追加空力となる。ドローン命中時に重複するスロウ効果を付与する。"
+    "ja": "目標地点にバイオニック・スパイダーネストを展開し、定期的にスパイダードローンを生成してウェブ領域を構築する。ウェブ内の味方は持続回復と加速を得て、超過分はボーナス体力となる。ドローン命中時に重複するスロウ効果を付与する。"
   },
   "Deploy Arachno-Mines that can be concealed within the confines of a Cyber-Web": {
     "ko": "사이버 거미줄 영역 내에 은폐할 수 있는 거미 지뢰(Arachno-Mines)를 설치합니다.",
@@ -1409,7 +1409,7 @@
   },
   "Enhanced by Rocket Raccoon, Peni Parker’s Bionic Spider-Nest regularly generates strengthened armor packs. Each armor pack grants bonus health to the hero who picks up the pack. Peni Parker can deploy Bionic Spider-Nest and Armored Spider-Nest at the same time": {
     "ko": "로켓 라쿤의 강화로 페니 파커의 거미집이 주기적으로 강화 아머팩을 생성합니다. 아머팩을 획득한 영웅은 추가 체력을 얻습니다. 페니는 일반 거미집과 장갑 거미집을 동시에 배치할 수 있습니다.",
-    "ja": "ロケット・ラクーンの強化により、ペニ・パーカーの巣が強化アーマーパックを定期生成する。獲得したヒーローは追加空力を得る。ペニは通常ネストと装甲ネストを同時に展開可能になる。"
+    "ja": "ロケット・ラクーンの強化により、ペニ・パーカーの巣が強化アーマーパックを定期生成する。獲得したヒーローはボーナス体力を得る。ペニは通常ネストと装甲ネストを同時に展開可能になる。"
   },
   "HOLD Jump to crawl on vertical surfaces": {
     "ko": "점프 키를 길게 눌러 수직 벽면을 타고 이동합니다.",
@@ -1417,7 +1417,7 @@
   },
   "Peni Parker whips up a Sticky Bomb for Spider-Man! Prime it, then toss it before the timer's up for a blast that damages nearby enemies and attaches a Spider-Tracer to them. If not thrown in time, it explodes on Spider-Man, recharging a Web-Cluster shot and granting Bonus Health": {
     "ko": "페니 파커가 스파이더맨을 위해 점착 폭탄을 제작합니다! 신관을 작동시킨 후 제한 시간 내에 투척하면 주변 적에게 피해를 주고 스파이더 트레이서를 부착합니다. 시간 내에 던지지 못하면 스파이더맨 본인에게서 폭발하며 웹 클러스터 탄환을 충전하고 추가 체력을 부여합니다.",
-    "ja": "ペニ・パーカーがスパイダーマンのために粘着爆弾を準備する！起爆準備後、時間内に投擲すると周囲の敵にダメージを与えてスパイダートレイサーを付着させる。時間内に投げないとスパイダーマン自身で爆発し、ウェブ弾をリチャージして追加空力を獲得する。"
+    "ja": "ペニ・パーカーがスパイダーマンのために粘着爆弾を準備する！起爆準備後、時間内に投擲すると周囲の敵にダメージを与えてスパイダートレイサーを付着させる。時間内に投げないとスパイダーマン自身で爆発し、ウェブ弾をリチャージしてボーナス体力を獲得する。"
   },
   "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and Healing Over Time to self. Sparks from explosions will not stack within a brief period": {
     "ko": "우주 화염 투사체를 발사하여 적중한 적에게 불꽃(Spark) 1개를 부여합니다. 치명타 시 2개를 부여합니다. 불꽃 3개가 중첩되면 연쇄 폭발을 일으켜 주변 적에게 불꽃 1개를 부여하고 자신에게 지속 치유를 부여합니다.",
@@ -1429,7 +1429,7 @@
   },
   "Soar into the sky with the Phoenix and crash down onto a selected area, dealing devastating damage to enemies while creating a shockwave that destroys enemy summons, shields, and any Bonus Health. Enemies hit are applied with 1 Spark": {
     "ko": "피닉스와 함께 하늘로 솟구친 뒤 목표 지점으로 급강하하여 막대한 피해를 입히고 모든 적 소환수와 보호막, 추가 체력을 파괴하는 충격파를 일으킵니다. 적중당한 적에게 불꽃 1개를 부여합니다.",
-    "ja": "フェニックスと共に上空へ舞い上がり、目標地点へ急降下して甚大なダメージを与え、敵の召喚物・シールド・追加空力を消滅させる。命中時に火花1個を付与。"
+    "ja": "フェニックスと共に上空へ舞い上がり、目標地点へ急降下して甚大なダメージを与え、敵の召喚物・シールド・ボーナス体力を消滅させる。命中時に火花1個を付与。"
   },
   "Leave behind an illusion and instantly teleport in the desired direction, followed by detonating the illusion. Enemies hit are applied with 1 Spark": {
     "ko": "환영을 남기고 원하는 방향으로 즉시 순간이동하며, 직후 남겨진 환영이 폭발합니다. 적중한 적에게 불꽃 1개를 부여합니다.",
@@ -1513,7 +1513,7 @@
   },
   "Dash forward and launch the enemy, entering flight; activate again to Knock Down nearby enemies. Your next two Power Surge Punch attacks become ranged, piercing enemies and granting Bonus Health": {
     "ko": "적을 차올려 비행 상태에 돌입한 뒤 급강하하여 적들을 격추시킵니다. 이후 두 차례의 기본 공격이 관통 원거리 펀치로 강화되며 추가 체력을 부여합니다.",
-    "ja": "敵を蹴り上げて飛行状態に入り、急降下で撃墜する。次の2回のパンチが貫通遠距離攻撃へ変化し追加空力を得る。"
+    "ja": "敵を蹴り上げて飛行状態に入り、急降下で撃墜する。次の2回のパンチが貫通遠距離攻撃へ変化しボーナス体力を得る。"
   },
   "Dash forward to knock down your target and absorb their energy; after absorbing, replace Ability Absorption with one of their abilities or refresh Fatal Attraction. Also absorb Health and stats based on their role": {
     "ko": "전방으로 돌진하여 적을 넘어뜨리고 능력을 흡수합니다. 대상의 핵심 스킬을 복사하여 사용하며 체력과 능력치를 흡수합니다.",
@@ -1705,7 +1705,7 @@
   },
   "Hulk charges Black Panther and The Thing with gamma radiation. When Black Panther's health is low, he gains a gamma shield, becoming Unstoppable and blocking attacks. The Thing gains Gamma Gauntlets, boosting Damage and range of his Rocky Jab and Stone Haymaker. Dealing damage with these attacks grants Bonus Health, and maximum Bonus Health cap is increased": {
     "ko": "헐크가 블랙 팬서와 씽에게 감마 방사선을 주입합니다. 블랙 팬서는 체력이 낮아지면 감마 실드를 얻어 저지 불가 상태가 됩니다. 씽은 감마 건틀릿을 얻어 Rocky Jab과 Stone Haymaker의 피해량 및 사거리가 증가하며, 공격 적중 시 추가 체력을 얻고 최대 추가 체력 상한이 증가합니다.",
-    "ja": "ハルクがブラック・パンサーとザ・シングにガンマ放射線を注入する。ブラック・パンサーは瀕死時にガンマシールドを得て阻止不能となる。ザ・シングはガンマ・ガントレットを獲得してパンチの威力と射程が上昇し、攻撃時に追加空力を得て上限値が拡張される。"
+    "ja": "ハルクがブラック・パンサーとザ・シングにガンマ放射線を注入する。ブラック・パンサーは瀕死時にガンマシールドを得て阻止不能となる。ザ・シングはガンマ・ガントレットを獲得してパンチの威力と射程が上昇し、攻撃時にボーナス体力を得て上限値が拡張される。"
   },
   "Wolverine and The Thing can interact with each other. Once both parties confirm, The Thing can lift Wolverine and press the key to hurl him forward": {
     "ko": "울버린과 씽이 특수 상호작용을 활성화합니다. 양측이 확인하면 씽이 울버린을 들어 올려 전방으로 강력하게 던집니다 (Cosmic Fastball).",
@@ -1757,7 +1757,7 @@
   },
   "Enter Full Demon State. Fire up to 6 high-powered shots that pierce through enemies and barriers, with the final shot being the most powerful. Hitting enemies grants Bonus Health to yourself and nearby allies": {
     "ko": "완전한 악마 상태(Full Demon State)에 돌입합니다. 적과 방벽을 관통하는 고화력 탄환을 최대 6발 발사하며, 마지막 발이 가장 강력합니다. 적 적중 시 자신과 주변 아군에게 추가 체력을 부여합니다.",
-    "ja": "完全な悪魔形態(Full Demon State)に突入する。敵とバリアを貫通する強力な弾丸を最大6発発射し、最終弾が最も強力な威力を発揮する。敵に命中時、自身と周囲の味方に追加空力を付与する。"
+    "ja": "完全な悪魔形態(Full Demon State)に突入する。敵とバリアを貫通する強力な弾丸を最大6発発射し、最終弾が最も強力な威力を発揮する。敵に命中時、自身と周囲の味方にボーナス体力を付与する。"
   },
   "Enter the Void for free-flight. Upon reappearing, gain a decaying Movement Boost and damage surrounding enemies": {
     "ko": "공허 속으로 뛰어들어 자유롭게 비행합니다. 재출현 시 점차 감소하는 이동 속도 증가를 얻고 주변 적에게 피해를 입힙니다.",
@@ -1788,8 +1788,8 @@
     "ja": "移動方向へ高速飛行し、その後に加速状態に入る。"
   },
   "Command up to 2 giant drones to follow 2 allies, constantly healing allies within its radius, with more healing for the designated allies.": {
-    "ko": "최대 2대의 거대 드론을 아군에게 호위시켜 반경 내 아군을 지속 치유하며 호위 대상에게 더 큰 치유를 제공합니다.",
-    "ja": "最大2機の巨大ドローンを味方に追従させ、範囲内の味方を持続回復し護衛対象にさらに強力な回復を与える。"
+    "ko": "최대 2대의 대형 드론이 아군 2명을 따라다니며 범위 내 아군을 지속적으로 치유합니다. 지정한 아군은 더 많은 치유를 받습니다.",
+    "ja": "最大2機の大型ドローンを味方2人に追従させ、範囲内の味方を継続的に回復する。指定した味方への回復量は増加する。"
   },
   "Unleash tentacles forward to attack enemies": {
     "ko": "전방으로 촉수를 뻗어 적들을 공격합니다.",
@@ -1841,11 +1841,11 @@
   },
   "Inspired by Captain America's resolve, Winter Soldier can leap to the aid of a designated ally, slamming the ground with his mechanical arm to damage nearby foes and grant Bonus Health to allies within range. Captain America and Winter Soldier can interact with each other once both parties confirm. The duo then collides and unleashes a shockwave that damages and slows enemies": {
     "ko": "윈터 솔져가 아군에게 도약해 지면을 강타하여 주변 적에게 피해를 주고 아군에게 추가 체력을 부여합니다. 캡틴 아메리카와 상호작용하여 충돌 시 적들을 감속시키는 충격파를 발산합니다.",
-    "ja": "指定の味方へ跳躍し、機械の腕で地面を叩きつけて敵にダメージを与え味方に追加空力を付与する。キャプテン・アメリカと連携して強力な衝撃波を放つ。"
+    "ja": "指定の味方へ跳躍し、機械の腕で地面を叩きつけて敵にダメージを与え味方にボーナス体力を付与する。キャプテン・アメリカと連携して強力な衝撃波を放つ。"
   },
   "Roterstern reloads automatically while the bionic arm is in action, granting Bonus Health to the Winter Soldier": {
     "ko": "기계 팔 스킬을 시전하는 동안 로터슈테른이 자동으로 재장전되며 윈터 솔져에게 추가 체력을 부여합니다.",
-    "ja": "機械の腕のアビリティ発動中に銃が自動リロードされ、ウィンター・ソルジャーに追加空力を付与する。"
+    "ja": "機械の腕のアビリティ発動中に銃が自動リロードされ、ウィンター・ソルジャーにボーナス体力を付与する。"
   },
   "Fire a Fox Marble forward that bounces off terrain or heroes, then homes in on nearby heroes. It damages enemies, heals allies, and restores Spirit Tail energy": {
     "ko": "여우구슬을 던져 지형과 영웅 사이를 도탄시키며, 적에게 피해를 주고 아군을 치유하며 여우꼬리 에너지를 회복합니다.",
@@ -1913,11 +1913,11 @@
   },
   "Begin to heal and rise with a hefty Bonus Health, shaking off all debuffs. After a brief moment, any remaining Bonus Health morphs into a one-off heal, zeroing out his Rage. Assists in KOs reduce this cooldown": {
     "ko": "힐링 팩터가 발동하여 모든 약화 효과를 해제하고 대량의 추가 체력을 얻으며 부활합니다. 적 처치 관여 시 쿨다운이 감소합니다.",
-    "ja": "ヒーリングファクターが発動して全デバフを解除し、大量の追加空力を得て回復する。キル関与でクールダウンが短縮する。"
+    "ja": "ヒーリングファクターが発動して全デバフを解除し、大量のボーナス体力を得て回復する。キル関与でクールダウンが短縮する。"
   },
   "Rage builds when Wolverine attacks or takes hits, boosting the damage of his Claw Strikes and the Bonus Health from his regenerative healing factor": {
     "ko": "공격하거나 피해를 입을 때 분노가 차오르며, 발톱 공격력과 힐링 팩터의 추가 체력이 대폭 증가합니다.",
-    "ja": "攻撃または被弾時に怒りが蓄積し、爪撃の威力とヒーリングファクターによる追加空力が上昇する。"
+    "ja": "攻撃または被弾時に怒りが蓄積し、爪撃の威力とヒーリングファクターによるボーナス体力が上昇する。"
   },
   "Unleash up to a 4-strike rapid combo with All-Black the Necrosword": {
     "ko": "올블랙 네크로소드로 최대 4타의 연속 베기 콤보를 펼칩니다.",
@@ -2017,7 +2017,7 @@
   },
   "Devour enemies in the targeted area, dealing massive damage and generating Bonus Health": {
     "ko": "지정한 영역의 적들을 집어삼켜 막대한 피해를 입히고 추가 체력을 생성합니다.",
-    "ja": "指定エリアの敵を捕食し、大ダメージを与えて追加空力を獲得する。"
+    "ja": "指定エリアの敵を捕食し、大ダメージを与えてボーナス体力を獲得する。"
   },
   "Shoot a webline forward to swing in the chosen direction": {
     "ko": "전방으로 거미줄을 발사하여 지정한 방향으로 스윙 이동합니다.",
@@ -2025,7 +2025,7 @@
   },
   "Generate Symbiote Resilience to gain large amounts of Bonus Health": {
     "ko": "심비오트 탄력성을 발동하여 대량의 추가 체력을 획득합니다.",
-    "ja": "シンビオートの回復力を発動し、大量の追加空力を獲得する。"
+    "ja": "シンビオートの回復力を発動し、大量のボーナス体力を獲得する。"
   },
   "Unleash cellular spikes from within to impale all surrounding enemies": {
     "ko": "몸속에서 심비오트 가시를 사방으로 뿜어내어 주변의 모든 적을 꿰뚫습니다.",
@@ -2085,15 +2085,15 @@
   },
   "Dash forward to strike enemies. Hitting marked enemies refreshes the ability and grants Bonus Health": {
     "ko": "전방으로 빠르게 돌진하여 적을 베어냅니다. 표식이 부착된 적을 적중시키면 쿨다운이 즉시 초기화되고 추가 체력을 얻습니다.",
-    "ja": "前方へ素早く突進して敵を切り裂く。標識が付着した敵に命中するとクールダウンが即時解消され、追加空力を獲得する。"
+    "ja": "前方へ素早く突進して敵を切り裂く。標識が付着した敵に命中するとクールダウンが即時解消され、ボーナス体力を獲得する。"
   },
   "Spiral upward to strike enemies. Hitting marked enemies refreshes the ability and grants Bonus Health": {
     "ko": "공중으로 나선 회전하며 상승 타격을 가합니다. 표식이 부착된 적을 적중시키면 쿨다운이 즉시 초기화되고 추가 체력을 얻습니다.",
-    "ja": "螺旋状に旋回上昇しながら攻撃する。標識が付着した敵に命中するとクールダウンが即時解消され、追加空力を獲得する。"
+    "ja": "螺旋状に旋回上昇しながら攻撃する。標識が付着した敵に命中するとクールダウンが即時解消され、ボーナス体力を獲得する。"
   },
   "Consume a Vibranium Mark to gain Bonus Health": {
     "ko": "적의 비브라늄 표식을 소모하여 즉시 추가 체력을 획득합니다.",
-    "ja": "ヴィブラニウム標識を消費して即座に追加空力を獲得する。"
+    "ja": "ヴィブラニウム標識を消費して即座にボーナス体力を獲得する。"
   },
   "HOLD Jump to scale vertical surfaces": {
     "ko": "점프 키를 길게 눌러 수직 벽면을 타고 신속하게 이동합니다.",
@@ -2121,7 +2121,7 @@
   },
   "Assists in KOs grant Blade temporary Bonus Health": {
     "ko": "적 처치 또는 처치 지원 시 블레이드가 일시적인 추가 체력을 획득합니다.",
-    "ja": "敵の撃破またはキルアシスト時、一時的な追加空力を獲得する。"
+    "ja": "敵の撃破またはキルアシスト時、一時的なボーナス体力を獲得する。"
   },
   "Fire high-caliber sniper rounds forward": {
     "ko": "대구경 저격 탄환을 발사하여 원거리 적에게 치명적인 헤드샷 피해를 입힙니다.",
@@ -2173,7 +2173,7 @@
   },
   "Unleash a dazzling burst of Lightforce that damages foes and grants allies Bonus Health": {
     "ko": "강렬한 빛의 폭발을 일으켜 적에게 피해를 입히고 아군에게 대량의 추가 체력을 부여합니다.",
-    "ja": "強烈な光の爆発を起こして敵にダメージを与え、味方に大量の追加空力を付与する。"
+    "ja": "強烈な光の爆発を起こして敵にダメージを与え、味方に大量のボーナス体力を付与する。"
   },
   "Passively gain energy when healing or dealing damage, empowering subsequent abilities": {
     "ko": "치유 또는 피해를 입힐 때 에너지를 축적하여 다음 스킬의 위력을 강화합니다.",
@@ -2273,7 +2273,7 @@
   },
   "Storm Siblings: The Invisible Woman taps into her powers, channeling Psionic Might to fortify the entire Fantastic Four team, granting damage resistance. Once activated, they can continually generate Bonus Health, making up for lost Health": {
     "ko": "인비저블 우먼이 사이오닉 힘을 방출하여 판타스틱 4 팀원 전체를 강화하고 받는 피해 감소 효과를 부여합니다. 활성화 중에는 지속적으로 추가 체력을 생성하여 잃은 체력을 보충합니다.",
-    "ja": "インビジブル・ウーマンがサイキックの力でファンタスティック4全員を強化し、被ダメージ軽減を付与する。発動中は持続的に追加空力を生成し、損失した体力を補填する。"
+    "ja": "インビジブル・ウーマンがサイキックの力でファンタスティック4全員を強化し、被ダメージ軽減を付与する。発動中は持続的にボーナス体力を生成し、損失した体力を補填する。"
   },
   "Two In One: Human Torch can lift The Thing into the air and slam him down, dealing damage, launching enemies, and creating a zone that disables mobility abilities": {
     "ko": "휴먼 토치가 씽을 공중으로 들어 올려 지면으로 내리찍어 범위 피해와 띄우기, 이동기 차단 구역을 형성합니다.",
@@ -2305,7 +2305,7 @@
   },
   "Harmony Recovery: Cross legs and channel Chi, slowly gaining Bonus Health": {
     "ko": "가부좌를 틀고 기를 운기조식하여 지속적으로 추가 체력을 회복합니다.",
-    "ja": "胡座を組んで気を巡らせ、持続的に追加空力を回復する。"
+    "ja": "胡座を組んで気を巡らせ、持続的にボーナス体力を回復する。"
   },
   "Lunar Chi: Luna Snow grants Winter's Chill to Hawkeye and Iron Fist. When Iron Fist activates Harmony Recovery, he can heal nearby allies with Lunar Chi": {
     "ko": "루나 스노우가 아이언 피스트에게 한기의 기운을 전수합니다. 아이언 피스트가 Harmony Recovery를 시전할 때 달의 기운(Lunar Chi)으로 주변 아군까지 함께 치유합니다.",
@@ -2321,7 +2321,7 @@
   },
   "Chi Absorption: Assists in taking down enemies allow him to absorb their Chi and gain Bonus Health": {
     "ko": "적 처치 및 처치 지원 시 적의 기를 흡수하여 추가 체력을 획득합니다.",
-    "ja": "敵撃破およびキルアシスト時に敵の気を吸収し、追加空力を獲得する。"
+    "ja": "敵撃破およびキルアシスト時に敵の気を吸収し、ボーナス体力を獲得する。"
   },
   "Repulsor Blast: Fire nano pulse cannons forward": {
     "ko": "전방으로 나노 펄스 리펄서 광선을 발사합니다.",
@@ -2381,7 +2381,7 @@
   },
   "Limbo's Might: Convert damage inflicted on enemies into Bonus Health to herself": {
     "ko": "적에게 입힌 피해의 일부를 자신의 추가 체력으로 흡수 전환합니다.",
-    "ja": "敵に与えたダメージの一部を自身の追加空力へと変換・吸収する。"
+    "ja": "敵に与えたダメージの一部を自身のボーナス体力へと変換・吸収する。"
   },
   "Crescent Dart: Unleash Crescent Darts forward that can bounce between enemies and Ankhs, dealing damage to enemies": {
     "ko": "전방으로 초승달 다트를 날립니다. 적들과 앙크(Ankh) 사이를 연쇄 도탄하며 피해를 입힙니다.",
@@ -2693,11 +2693,11 @@
   },
   "Stellar Impact: Inspired by Captain America's resolve, Winter Soldier can leap to the aid of a designated ally, slamming the ground with his mechanical arm to damage nearby foes and grant Bonus Health to allies within range. Captain America and Winter Soldier can interact with each other once both parties confirm. The duo then collides and unleashes a shockwave that damages and slows enemies": {
     "ko": "윈터 솔져가 아군에게 도약해 지면을 강타하여 주변 적에게 피해를 주고 아군에게 추가 체력을 부여합니다. 캡틴 아메리카와 상호작용하여 충돌 시 적들을 감속시키는 충격파를 발산합니다.",
-    "ja": "指定の味方へ跳躍し、機械の腕で地面を叩きつけて敵にダメージを与え味方に追加空力を付与する。キャプテン・アメリカと連携して強力な衝撃波を放つ。"
+    "ja": "指定の味方へ跳躍し、機械の腕で地面を叩きつけて敵にダメージを与え味方にボーナス体力を付与する。キャプテン・アメリカと連携して強力な衝撃波を放つ。"
   },
   "Ceaseless Charge: Roterstern reloads automatically while the bionic arm is in action, granting Bonus Health to the Winter Soldier": {
     "ko": "기계 팔 스킬을 시전하는 동안 로터슈테른이 자동으로 재장전되며 윈터 솔져에게 추가 체력을 부여합니다.",
-    "ja": "機械の腕のアビリティ発動中に銃が自動リロードされ、ウィンター・ソルジャーに追加空力を付与する。"
+    "ja": "機械の腕のアビリティ発動中に銃が自動リロードされ、ウィンター・ソルジャーにボーナス体力を付与する。"
   },
   "Savage Claw: Slash with Adamantium claws for a Claw Strike. Unleashing Feral Leap will enhance it to Berserk Claw Strike for a brief period": {
     "ko": "아다만티움 발톱으로 전방을 베어냅니다. Feral Leap 시전 후 잠시 동안 광폭 공격으로 강화됩니다.",
@@ -2729,11 +2729,11 @@
   },
   "Regenerative Healing Factor: Begin to heal and rise with a hefty Bonus Health, shaking off all debuffs. After a brief moment, any remaining Bonus Health morphs into a one-off heal, zeroing out his Rage. Assists in KOs reduce this cooldown": {
     "ko": "힐링 팩터가 발동하여 모든 약화 효과를 해제하고 대량의 추가 체력을 얻으며 부활합니다. 적 처치 관여 시 쿨다운이 감소합니다.",
-    "ja": "ヒーリングファクターが発動して全デバフを解除し、大量の追加空力を得て回復する。キル関与でクールダウンが短縮する。"
+    "ja": "ヒーリングファクターが発動して全デバフを解除し、大量のボーナス体力を得て回復する。キル関与でクールダウンが短縮する。"
   },
   "Berserker Rage: Rage builds when Wolverine attacks or takes hits, boosting the damage of his Claw Strikes and the Bonus Health from his regenerative healing factor": {
     "ko": "공격하거나 피해를 입을 때 분노가 차오르며, 발톱 공격력과 힐링 팩터의 추가 체력이 대폭 증가합니다.",
-    "ja": "攻撃または被弾時に怒りが蓄積し、爪撃の威力とヒーリングファクターによる追加空力が上昇する。"
+    "ja": "攻撃または被弾時に怒りが蓄積し、爪撃の威力とヒーリングファクターによるボーナス体力が上昇する。"
   },
   "Burst Acorn: Shoot bouncing Burst Acorns": {
     "ko": "지형에 튕기는 도탄 폭발 도토리를 발사합니다.",
@@ -2773,7 +2773,7 @@
   },
   "INFERNAL FURY: Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, while Devil's Throw Slows enemies on hit and temporarily enables Cross Interrogation": {
     "ko": "분노를 소모하여 사슬 공격이나 투척 공격을 펼칩니다. 사슬 공격은 피해를 추가 체력으로 변환하며, 투척 공격은 적을 감속시킵니다.",
-    "ja": "フューリーを消費して鎖攻撃または投擲攻撃を放つ。鎖攻撃は与ダメージを追加空力に変換し、投擲は敵にスロウを与える。"
+    "ja": "フューリーを消費して鎖攻撃または投擲攻撃を放つ。鎖攻撃は与ダメージをボーナス体力に変換し、投擲は敵にスロウを与える。"
   },
   "LET THE DEVIL OUT: Embrace the Beast within. Enemies in Daredevil's line of sight take damage and suffer a ramping Blind effect. Continually gain Fury while active": {
     "ko": "내면의 야수를 해방합니다. 시야 내의 적들에게 지속 피해와 점진적인 실명 효과를 부여하며 분노를 계속 획득합니다.",
@@ -2805,7 +2805,7 @@
   },
   "LIVING BULLET: Fire a Living Bullet round that splits upon impact, seeking nearby enemies and marking each with a Spectral Sigil. Hitting marked targets with Double-Barrel Blaster or Monster-Piercer grants Elsa a brief Speed boost. Living Bullets deal extra damage to shields and enemies with Bonus Health": {
     "ko": "살아있는 탄환을 발사하여 착탄 시 분열 유도되며 적에게 유령 인장을 남깁니다. 표식 적중 시 이동 속도가 증가하며 보호막과 추가 체력에 추가 피해를 입힙니다.",
-    "ja": "生ける弾丸を放ち、着弾時に分裂して敵を追尾し印を刻む。印の敵への攻撃で加速し、シールドや追加空力に特効ダメージを与える。"
+    "ja": "生ける弾丸を放ち、着弾時に分裂して敵を追尾し印を刻む。印の敵への攻撃で加速し、シールドやボーナス体力に特効ダメージを与える。"
   },
   "BLOODSTONE'S BOOMBOX BULLETS: Deadpool hands Jeff the Land Shark a plushie. Jeff can spit it ahead where it'll continuously Taunt nearby enemies and Block Vision, while allies in range are healed! Elsa Bloodstone's Living Bullet changes to special rounds that Taunt targets with Deadpool's chatter, while Slowing, and damaging nearby enemies over time. Elsa can recall the rounds to heal based on damage dealt": {
     "ko": "데드풀과 제프, 엘사 블러드스톤의 연계 능력입니다. 엘사의 탄환이 데드풀의 수다로 적을 도발하고 감속시키며, 회수 시 체력을 회복합니다.",
@@ -2821,7 +2821,7 @@
   },
   "RUTHLESS PURSUIT: Dash forward, gaining Bonus Health and launching enemies hit. Follow up with a Double-Barrel Blaster shot that propels you backward and Slows enemies. Using either stage empowers your next Double-Barrel Blaster, transforming it into Monster-Piercer": {
     "ko": "전방으로 돌진하여 추가 체력을 얻고 적을 띄운 뒤, 후방 반동 사격으로 적을 감속시키며 다음 사격을 강화합니다.",
-    "ja": "前方へ突進して追加空力を獲得し敵を打ち上げ、反動射撃で敵を減速させつつ次の射撃を強化する。"
+    "ja": "前方へ突進してボーナス体力を獲得し敵を打ち上げ、反動射撃で敵を減速させつつ次の射撃を強化する。"
   },
   "SMOKY SNARE: Launch a trap containing the monster Diablo. Once deployed, it becomes Invisible and Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free": {
     "ko": "괴수 디아블로가 든 덫을 설치합니다. 투명 무적 상태로 잠복하다가 적이 밟으면 속박하고 피해를 입힙니다.",
@@ -2849,11 +2849,11 @@
   },
   "Hide and Seek: Dive into the scene and swim freely across surfaces, gaining Movement Speed and Bonus Health": {
     "ko": "바닥 속으로 잠수하여 벽과 지형을 자유롭게 헤엄치며 이동 속도와 추가 체력을 얻습니다.",
-    "ja": "地面へ潜り込んで壁面を自在に泳ぎ回り、移動速度と追加空力を獲得する。"
+    "ja": "地面へ潜り込んで壁面を自在に泳ぎ回り、移動速度とボーナス体力を獲得する。"
   },
   "Dive into the scene and swim freely across surfaces, gaining Movement Speed and Bonus Health": {
     "ko": "바닥 속으로 잠수하여 벽과 지형을 자유롭게 헤엄치며 이동 속도와 추가 체력을 얻습니다.",
-    "ja": "地面へ潜り込んで壁面を自在に泳ぎ回り、移動速度と追加空力を獲得する。"
+    "ja": "地面へ潜り込んで壁面を自在に泳ぎ回り、移動速度とボーナス体力を獲得する。"
   },
   "It's Jeff!: Submerge and emerge as a massive whirlpool, swallowing all allies and enemies before spitting them out": {
     "ko": "거대한 소용돌이로 솟구쳐 범위 내 모든 아군과 적을 한꺼번에 삼킨 뒤 원하는 위치로 뱉어냅니다.",
@@ -3017,11 +3017,11 @@
   },
   "B.R.B. (Battle Rebirth Beacon): Deploy a respawn beacon that can revive fallen allies or provide armor packs": {
     "ko": "부활 및 장갑 공급 비콘(B.R.B.)을 설치하여 쓰러진 아군을 부활시키거나 아머팩을 제공합니다.",
-    "ja": "リスポーン＆アーマー供給ビーコン(B.R.B.)を展開し、倒れた味方の蘇生や追加空力を支援する。"
+    "ja": "リスポーン＆アーマー供給ビーコン(B.R.B.)を展開し、倒れた味方の蘇生やボーナス体力を支援する。"
   },
   "Deploy a respawn beacon that can revive fallen allies or provide armor packs": {
     "ko": "부활 및 장갑 공급 비콘(B.R.B.)을 설치하여 쓰러진 아군을 부활시키거나 아머팩을 제공합니다.",
-    "ja": "リスポーン＆アーマー供給ビーコン(B.R.B.)を展開し、倒れた味方の蘇生や追加空力を支援する。"
+    "ja": "リスポーン＆アーマー供給ビーコン(B.R.B.)を展開し、倒れた味方の蘇生やボーナス体力を支援する。"
   },
   "C.Y.A.: Deploy a heavy cosmic amplifier device that supercharges ally firepower": {
     "ko": "거대 우주 화력 증폭 장치를 투하하여 주변 아군의 공격력을 폭발적으로 강화합니다.",
@@ -3089,11 +3089,11 @@
   },
   "IMPERATIVE: FIREWALL: Deploy drones to an ally marked by Imperative: Patch, granting them increased Speed and Damage. Additionally, all allies within range of you and the chosen teammate receive Bonus Health.": {
     "ko": "지정 아군에게 방화벽 드론을 급파하여 속도와 공격력을 높이고, 자신과 대상 주변의 모든 아군에게 추가 체력을 부여합니다.",
-    "ja": "指定の味方へドローンを展開して速度と攻撃力を高め、自身と対象の周囲の全味方に追加空力を付与する。"
+    "ja": "指定の味方へドローンを展開して速度と攻撃力を高め、自身と対象の周囲の全味方にボーナス体力を付与する。"
   },
   "FIREWALL: Deploy drones to an ally marked by Imperative: Patch, granting them increased Speed and Damage. Additionally, all allies within range of you and the chosen teammate receive Bonus Health.": {
     "ko": "지정 아군에게 방화벽 드론을 급파하여 속도와 공격력을 높이고, 자신과 대상 주변의 모든 아군에게 추가 체력을 부여합니다.",
-    "ja": "指定の味方へドローンを展開して速度と攻撃力を高め、自身と対象の周囲の全味方に追加空力を付与する。"
+    "ja": "指定の味方へドローンを展開して速度と攻撃力を高め、自身と対象の周囲の全味方にボーナス体力を付与する。"
   },
   "RAGE OF ULTRON: Summon Ultron Drones to fire Encephalo-Rays, damaging enemies or healing allies": {
     "ko": "울트론 센트리 드론 군단을 소환하여 적에게는 뇌파 광선 공격을, 아군에게는 치유 광선을 일제 발사합니다.",
@@ -3104,12 +3104,12 @@
     "ja": "移動方向へ高速飛行し、その後に加速状態に入る。"
   },
   "IMPERATIVE: PATCH: Command up to 2 giant drones to follow 2 allies, constantly healing allies within its radius, with more healing for the designated allies.": {
-    "ko": "최대 2기의 대형 드론에게 명령해 아군 2명을 호위하며 영역 내 아군을 지속 치유합니다.",
-    "ja": "最大2機の大型ドローンに味方2名を追従させ、範囲内の味方を持続回復する。"
+    "ko": "최대 2대의 대형 드론이 아군 2명을 따라다니며 범위 내 아군을 지속적으로 치유합니다. 지정한 아군은 더 많은 치유를 받습니다.",
+    "ja": "最大2機の大型ドローンを味方2人に追従させ、範囲内の味方を継続的に回復する。指定した味方への回復量は増加する。"
   },
   "PATCH: Command up to 2 giant drones to follow 2 allies, constantly healing allies within its radius, with more healing for the designated allies.": {
-    "ko": "최대 2기의 대형 드론에게 명령해 아군 2명을 호위하며 영역 내 아군을 지속 치유합니다.",
-    "ja": "最大2機の大型ドローンに味方2名を追従させ、範囲内の味方を持続回復する。"
+    "ko": "최대 2대의 대형 드론이 아군 2명을 따라다니며 범위 내 아군을 지속적으로 치유합니다. 지정한 아군은 더 많은 치유를 받습니다.",
+    "ja": "最大2機の大型ドローンを味方2人に追従させ、範囲内の味方を継続的に回復する。指定した味方への回復量は増加する。"
   },
   "NANO RAY: When Iron Man, Ultron and Squirrel Girl team up, Ultron's Encephalo-Ray upgrades to Nano-Ray, firing a beam that pierces through all characters, dealing continuous damage to foes while healing allies; Squirrel Girl gains the Squirrel Missile ability. She directs a squirrel to ride Iron Man's nanotech glove as a homing missile. Upon hit, the squirrel flees just before a fiery explosion!": {
     "ko": "울트론의 광선이 모든 영웅을 관통하며 적에게 피해를 주고 아군을 치유하는 나노 레이로 진화합니다.",
@@ -3137,11 +3137,11 @@
   },
   "Sparkle Mark: Hitting targets with Dazzling Detonation and  Firework Finale applies a Sparkle Mark. Energy Plasmoids can detonate marks, granting allies a Healing Boost and Bonus Health, while dealing burst damage to enemies": {
     "ko": "스킬 적중 시 불꽃 표식을 부착합니다. 기본 사격으로 표식을 터뜨리면 적에게 폭발 피해를 입히고 아군에게 추가 체력과 치유 증폭을 제공합니다.",
-    "ja": "スキル命中で標識を付着させる。通常弾で起爆すると敵に大ダメージを与え、味方に追加空力と回復力強化を付与する。"
+    "ja": "スキル命中で標識を付着させる。通常弾で起爆すると敵に大ダメージを与え、味方にボーナス体力と回復力強化を付与する。"
   },
   "Hitting targets with Dazzling Detonation and  Firework Finale applies a Sparkle Mark. Energy Plasmoids can detonate marks, granting allies a Healing Boost and Bonus Health, while dealing burst damage to enemies": {
     "ko": "스킬 적중 시 불꽃 표식을 부착합니다. 기본 사격으로 표식을 터뜨리면 적에게 폭발 피해를 입히고 아군에게 추가 체력과 치유 증폭을 제공합니다.",
-    "ja": "スキル命中で標識を付着させる。通常弾で起爆すると敵に大ダメージを与え、味方に追加空力と回復力強化を付与する。"
+    "ja": "スキル命中で標識を付着させる。通常弾で起爆すると敵に大ダメージを与え、味方にボーナス体力と回復力強化を付与する。"
   },
   "YEOWOO GUSEUL: Fire a Fox Marble forward that bounces off terrain or heroes, then homes in on nearby heroes. It damages enemies, heals allies, and restores Spirit Tail energy": {
     "ko": "여우구슬을 던져 지형과 영웅 사이를 도탄시키며, 적에게 피해를 주고 아군을 치유하며 여우꼬리 에너지를 회복합니다.",
@@ -3209,7 +3209,7 @@
   },
   "Ricochet Force: Fire a beam that can diffract and track nearby enemies after hitting terrain. Upon use, Cyclops gains Bonus Health": {
     "ko": "지형에 부딪힌 후 주변 적을 유도 추적하는 회절 광선을 발사합니다. 시전 시 사이클롭스가 추가 체력을 얻습니다.",
-    "ja": "地形反射後に周囲の敵を自動追尾する回折光線を放つ。発動時にサイクロプスが追加空力を獲得する。"
+    "ja": "地形反射後に周囲の敵を自動追尾する回折光線を放つ。発動時にサイクロプスがボーナス体力を獲得する。"
   },
   "Optic Ascent: Fire a propulsion beam directly downward to push yourself up and knock back hit enemies, applying a Slow effect to them": {
     "ko": "지면을 향해 광선을 발사하여 자신을 공중으로 띄우고 아래의 적들을 밀쳐내며 감속을 부여합니다.",
@@ -3237,7 +3237,7 @@
   },
   "Frenzied Feast: Unleash a flurry of continuous bites, converting the damage dealt into Bonus Health. Deals extra damage against Bleeding targets": {
     "ko": "연속으로 물어뜯어 입힌 피해를 추가 체력으로 전환합니다. 출혈 중인 적에게 추가 피해를 입힙니다.",
-    "ja": "怒涛の連続噛みつきを放ち、与ダメージを追加空力に変換する。出血中の敵には特効ダメージを与える。"
+    "ja": "怒涛の連続噛みつきを放ち、与ダメージをボーナス体力に変換する。出血中の敵には特効ダメージを与える。"
   },
   "Prehistoric Plating: Take reduced damage from headshots. Immune to launch-up, knock-back, and other displacement effects. Enemies and allies generate less Ultimate Ability Energy when damaging or healing him": {
     "ko": "패시브: 헤드샷 피해가 감소하며 띄우기 및 넉백에 면역이 됩니다. 자신을 향한 공격이나 치유 시 상대의 궁극기 게이지 충전량이 감소합니다.",
@@ -3245,7 +3245,7 @@
   },
   "Apex Advantage: Gain Bonus Health when you inflict Bleeding upon an enemy": {
     "ko": "패시브: 적에게 출혈을 부여할 때마다 추가 체력을 획득합니다.",
-    "ja": "パッシブ: 敵に出血を付与するたびに追加空力を獲得する。"
+    "ja": "パッシブ: 敵に出血を付与するたびにボーナス体力を獲得する。"
   },
   "Prehistoric Partner: The Punisher rides atop Devil Dinosaur, restricting him to only Adjudication/Deliverance and Scourge Grenade while disabling other abilities. While mounted, Devil Dinosaur absorbs a portion of all damage inflicted on The Punisher": {
     "ko": "퍼니셔가 데빌 다이노소어에 탑승하여 화력을 퍼붓습니다. 탑승 중 공룡이 퍼니셔가 받는 피해의 일부를 대신 흡수합니다.",
@@ -3337,7 +3337,7 @@
   },
   "Chrono Kick Combo: Dash forward and launch the enemy, entering flight; activate again to Knock Down nearby enemies. Your next two Power Surge Punch attacks become ranged, piercing enemies and granting Bonus Health": {
     "ko": "적을 차올려 비행 상태에 돌입한 뒤 급강하하여 적들을 격추시킵니다. 이후 두 차례의 기본 공격이 관통 원거리 펀치로 강화되며 추가 체력을 부여합니다.",
-    "ja": "敵を蹴り上げて飛行状態に入り、急降下で撃墜する。次の2回のパンチが貫通遠距離攻撃へ変化し追加空力を得る。"
+    "ja": "敵を蹴り上げて飛行状態に入り、急降下で撃墜する。次の2回のパンチが貫通遠距離攻撃へ変化しボーナス体力を得る。"
   },
   "Ability Absorption: Dash forward to knock down your target and absorb their energy; after absorbing, replace Ability Absorption with one of their abilities or refresh Fatal Attraction. Also absorb Health and stats based on their role": {
     "ko": "전방으로 돌진하여 적을 넘어뜨리고 능력을 흡수합니다. 대상의 핵심 스킬을 복사하여 사용하며 체력과 능력치를 흡수합니다.",
@@ -3357,7 +3357,7 @@
   },
   "Endsong Inferno: Soar into the sky with the Phoenix and crash down onto a selected area, dealing devastating damage to enemies while creating a shockwave that destroys enemy summons, shields, and any Bonus Health. Enemies hit are applied with 1 Spark": {
     "ko": "피닉스와 함께 하늘로 솟구친 뒤 목표 지점으로 급강하하여 막대한 피해를 입히고 모든 적 소환수와 보호막, 추가 체력을 파괴하는 충격파를 일으킵니다. 적중당한 적에게 불꽃 1개를 부여합니다.",
-    "ja": "フェニックスと共に上空へ舞い上がり、目標地点へ急降下して甚大なダメージを与え、敵の召喚物・シールド・追加空力を消滅させる。命中時に火花1個を付与。"
+    "ja": "フェニックスと共に上空へ舞い上がり、目標地点へ急降下して甚大なダメージを与え、敵の召喚物・シールド・ボーナス体力を消滅させる。命中時に火花1個を付与。"
   },
   "Telepathic Illusion: Leave behind an illusion and instantly teleport in the desired direction, followed by detonating the illusion. Enemies hit are applied with 1 Spark": {
     "ko": "환영을 남기고 원하는 방향으로 즉시 순간이동하며, 직후 남겨진 환영이 폭발합니다. 적중한 적에게 불꽃 1개를 부여합니다.",
@@ -3582,5 +3582,9 @@
   "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage": {
     "ko": "착지 지점에 장막을 펼치는 암흑 마법 구체를 던집니다. 장막을 통과한 저주받은 쌍권총의 탄환은 악마 에너지를 더 많이 생성하고, 반악마 상태에서 발사한 악마의 소총 탄환은 생명력 흡수율이 증가합니다. 장막을 통과한 적 투사체의 피해량과 치유량은 감소하며, 장막을 통과하는 적은 피해를 받습니다.",
     "ja": "着弾地点に帳を張る闇の魔球を投げる。帳を通過した呪いの二丁拳銃の弾はより多くの悪魔エネルギーを生成し、半悪魔形態で放つ悪魔のライフルの弾はライフスティールが強化される。帳を通過した敵の投射物はダメージと回復量が低下し、帳を通り抜けた敵はダメージを受ける。"
+  },
+  "Hold Jump to crawl up vertical surfaces": {
+    "ko": "점프 키를 길게 눌러 수직 벽면을 기어오릅니다.",
+    "ja": "ジャンプ長押しで垂直な壁面を這い登る。"
   }
 }

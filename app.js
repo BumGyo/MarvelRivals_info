@@ -10,7 +10,7 @@
   // Application State
   let heroesData = [];
   let i18nData = {};
-  let currentLang = normalizeLang(localStorage.getItem('mr_db_lang') || 'ko');
+  let currentLang = normalizeLang(stored('mr_db_lang') || 'ko');
   let currentRole = 'ALL';
   let searchQuery = '';
   let selectedHero = null;
@@ -19,17 +19,32 @@
   let selectedSkillIsUpgraded = false;
   let selectedLoadout = 1;
   let lastFocusedElement = null;
-  let isSyncingFromUrl = false;
+  const loader = RivalsData(document.querySelector('script[data-roster]').dataset);
+  const cardCache = new Map();
+  let patch = { changed: {} };
+  let searchFields;
+  let stats;
+  let navigation = 0;
+  let favoritesOnly = false, changedOnly = false;
+  let favorites = new Set();
+  try {
+    const saved = JSON.parse(stored('mr_db_favorites'));
+    if (Array.isArray(saved)) favorites = new Set(saved);
+  } catch { /* Invalid preference. Keep the in-memory default. */ }
 
-  // Pre-indexed Translation Caches (O(1) lookups & pre-compiled RegExps)
-  let statLabelsExact = Object.create(null);
-  let statLabelsLower = new Map();
-  let statValuesExact = Object.create(null);
-  let statValuesLower = new Map();
-  let statValueNumTemplates = new Map();
-  let compiledStatPatterns = [];
-  const labelMemo = { ko: new Map(), ja: new Map() };
-  const valueMemo = { ko: new Map(), ja: new Map() };
+  function stored(key, value) {
+    try {
+      if (value === undefined) return localStorage.getItem(key);
+      localStorage.setItem(key, value);
+    } catch { /* Storage can be disabled in private mode. */ }
+  }
+
+  const favoriteFilter = document.getElementById('favorites');
+  const patchFilter = document.getElementById('changed');
+  const shareLink = document.getElementById('share-link');
+  const loadStatus = document.getElementById('load-status');
+  const modalBody = document.getElementById('modal-body');
+  const patchDetails = document.getElementById('patch-details');
 
   // DOM Elements
   const logoBtn = document.getElementById('logo-btn');
@@ -129,136 +144,29 @@
     return KEY_FALLBACK_TRANS[rawKey]?.[lang] || rawKey;
   }
 
-  /**
-   * Build fast O(1) lookup tables and pre-compiled RegExps
-   */
-  function indexTranslations(trans) {
-    if (!trans || typeof trans !== 'object') return;
-
-    statLabelsExact = trans.stat_labels || Object.create(null);
-    statLabelsLower = new Map();
-    for (const [k, v] of Object.entries(statLabelsExact)) {
-      const lk = k.trim().toLowerCase();
-      if (!statLabelsLower.has(lk) || (v.ko && v.ko.toLowerCase() !== lk)) {
-        statLabelsLower.set(lk, v);
-      }
-    }
-
-    statValuesExact = trans.stat_values || Object.create(null);
-    statValuesLower = new Map();
-    statValueNumTemplates = new Map();
-    for (const [k, v] of Object.entries(statValuesExact)) {
-      const cleanK = k.trim();
-      statValuesLower.set(cleanK.toLowerCase(), v);
-      const nums = cleanK.match(/\d+(?:\.\d+)?/g);
-      if (nums && nums.length > 0 && v && v.ko && v.ja) {
-        const tpl = cleanK.replace(/\.$/, '').replace(/\d+(?:\.\d+)?/g, '<NUM>').toLowerCase();
-        if (!statValueNumTemplates.has(tpl)) statValueNumTemplates.set(tpl, []);
-        statValueNumTemplates.get(tpl).push({ nums, trans: v });
-      }
-    }
-
-    compiledStatPatterns = [];
-    for (const p of (trans.stat_patterns || [])) {
-      try {
-        compiledStatPatterns.push({
-          regex: new RegExp(p.regex, 'i'),
-          ko: p.ko || '',
-          ja: p.ja || p.ko || ''
-        });
-      } catch (_) {
-        // Ignore malformed pattern safely
-      }
-    }
-  }
-
-  /**
-   * Pre-sort skills and build a unified search string per hero
-   */
-  function prepareHeroesData(heroes) {
-    const sortSkills = list => {
-      if (Array.isArray(list)) {
-        list.sort((a, b) => (KEY_ORDER[a.key] || 15) - (KEY_ORDER[b.key] || 15));
-      }
-    };
-
-    heroes.forEach(hero => {
-      sortSkills(hero.skills);
-      if (Array.isArray(hero.forms)) {
-        hero.forms.forEach(f => sortSkills(f.skills));
-      }
-
-      const tokens = [
-        hero.id,
-        hero.name,
-        hero.names?.en,
-        hero.names?.ko,
-        hero.names?.ja,
-        hero.role,
-        hero.role_name?.ko,
-        hero.role_name?.ja
-      ];
-
-      const collectSkillTokens = s => {
-        if (!s) return;
-        tokens.push(s.name, s.key, s.description_trans?.ko, s.description_trans?.ja);
-        if (s.upgrade) tokens.push(s.upgrade.name);
-      };
-
-      (hero.skills || []).forEach(collectSkillTokens);
-      (hero.forms || []).forEach(f => {
-        tokens.push(f.name, f.names?.en, f.names?.ko, f.names?.ja);
-        (f.skills || []).forEach(collectSkillTokens);
-      });
-      (hero.teamups || []).forEach(tu => {
-        tokens.push(
-          tu.name,
-          tu.loadout_name,
-          tu.partner_name?.en,
-          tu.partner_name?.ko,
-          tu.partner_name?.ja
-        );
-      });
-
-      hero._searchBlob = tokens.filter(Boolean).join(' ').toLowerCase();
-    });
-  }
-
-  /**
-   * Initialize Application
-   */
-  async function init() {
-    const scriptEl = document.querySelector('script[data-version]');
-    const version = scriptEl?.getAttribute('data-version') || '1';
-    const qs = `?v=${encodeURIComponent(version)}`;
-
+  let searchLoading = false;
+  async function loadSearch() {
+    if (searchFields || searchLoading) return;
+    searchLoading = true;
     try {
-      const [heroesRes, i18nRes, transRes] = await Promise.all([
-        fetch(`data/heroes.json${qs}`),
-        fetch(`data/i18n.json${qs}`),
-        fetch(`data/translations.json${qs}`).catch(() => null)
+      searchFields = await loader.load('search');
+      if (loadStatus.textContent === getUiText().searchError) loadStatus.textContent = '';
+      if (searchQuery) renderHeroGrid();
+    } catch {
+      if (searchQuery) loadStatus.textContent = getUiText().searchError;
+    } finally {
+      searchLoading = false;
+    }
+  }
+
+  async function init() {
+    try {
+      [heroesData, i18nData, patch] = await Promise.all([
+        loader.load('roster'), loader.load('i18n'),
+        loader.load('patch').catch(() => ({changed:{}}))
       ]);
-
-      if (!heroesRes.ok || !i18nRes.ok) {
-        throw new Error(`HTTP ${heroesRes.status || i18nRes.status}`);
-      }
-
-      heroesData = await heroesRes.json();
-      i18nData = await i18nRes.json();
-
-      if (!Array.isArray(heroesData) || heroesData.length === 0) {
-        throw new Error('Hero data is empty or invalid');
-      }
-
-      if (transRes && transRes.ok) {
-        try {
-          indexTranslations(await transRes.json());
-        } catch (e) {
-          console.warn('Could not parse translations.json:', e);
-        }
-      }
-
-      prepareHeroesData(heroesData);
+      if (!heroesData.length) throw Error('Empty roster');
+      for (const hero of heroesData) hero.searchNames = RivalsSearch.index(hero);
       setupEventListeners();
       applyLanguage(currentLang);
       renderHeroGrid();
@@ -280,11 +188,37 @@
    * Setup Delegated & Global Event Listeners
    */
   function setupEventListeners() {
+    document.addEventListener('error', e => {
+      const image = e.target;
+      if (image.tagName === 'IMG' && !image.src.endsWith('/assets/ignite_icon.png')) {
+        image.src = 'assets/ignite_icon.png';
+      }
+    }, true);
+    heroSearchInput.addEventListener('focus', loadSearch);
+    favoriteFilter.addEventListener('click', () => {
+      favoritesOnly = !favoritesOnly;
+      renderHeroGrid();
+    });
+    patchFilter.addEventListener('click', () => {
+      changedOnly = !changedOnly;
+      renderHeroGrid();
+    });
+    shareLink.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(location.href);
+        shareLink.textContent = getUiText().copied;
+        setTimeout(() => { shareLink.textContent = getUiText().share; }, 1600);
+      } catch { window.prompt(getUiText().share, location.href); }
+    });
+    loadStatus.addEventListener('click', e => {
+      if (e.target.matches('button')) syncModalWithHash();
+    });
     // Logo Reset
     if (logoBtn) {
       logoBtn.addEventListener('click', (e) => {
         e.preventDefault();
-        if (searchQuery || currentRole !== 'ALL') {
+        if (searchQuery || currentRole !== 'ALL' || favoritesOnly || changedOnly) {
+          favoritesOnly = changedOnly = false;
           searchQuery = '';
           heroSearchInput.value = '';
           setRoleFilter('ALL');
@@ -299,7 +233,8 @@
         const lang = normalizeLang(btn.getAttribute('data-lang'));
         if (lang !== currentLang) {
           currentLang = lang;
-          localStorage.setItem('mr_db_lang', currentLang);
+          stored('mr_db_lang', currentLang);
+          cardCache.clear();
           applyLanguage(currentLang);
           renderHeroGrid();
           if (selectedHero) {
@@ -318,25 +253,28 @@
 
     // Real-time Search
     heroSearchInput.addEventListener('input', (e) => {
-      searchQuery = e.target.value.trim().toLowerCase();
+      searchQuery = RivalsSearch.normalize(e.target.value);
+      if (searchQuery && !searchFields) loadSearch();
+      if (!searchQuery && loadStatus.textContent === getUiText().searchError) loadStatus.textContent = '';
       renderHeroGrid();
     });
 
-    // Delegated Hero Card Click & Keydown
-    heroGrid.addEventListener('click', (e) => {
+    heroGrid.addEventListener('click', e => {
       const card = e.target.closest('.hero-card');
-      if (card) {
-        openHeroModal(card.getAttribute('data-id'), card);
+      if (!card) return;
+      const id = card.dataset.id;
+      if (e.target.closest('.favorite-btn')) {
+        if (favorites.has(id)) favorites.delete(id);
+        else favorites.add(id);
+        stored('mr_db_favorites', JSON.stringify([...favorites]));
+        renderHeroGrid();
+        if (!card.isConnected) favoriteFilter.focus();
+        return;
       }
-    });
-    heroGrid.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') {
-        const card = e.target.closest('.hero-card');
-        if (card) {
-          e.preventDefault();
-          openHeroModal(card.getAttribute('data-id'), card);
-        }
-      }
+      const url = '#hero=' + encodeURIComponent(id);
+      if (history.state?.heroEntry) history.replaceState(history.state, '', url);
+      else history.pushState({ heroEntry:true }, '', url);
+      syncModalWithHash(card.querySelector('.open-hero'));
     });
 
     // Delegated Form Switcher Click
@@ -350,6 +288,8 @@
           selectedSkillIndex = 0;
           selectedSkillIsUpgraded = false;
           updateModalContent();
+          heroFormsBar.querySelector('.active')?.focus();
+          updateLink();
         }
       });
     }
@@ -362,8 +302,12 @@
       if (!Number.isNaN(idx) && selectedSkillIndex !== idx) {
         selectedSkillIndex = idx;
         selectedSkillIsUpgraded = false;
-        renderSkillSelectorList();
+        for (const button of skillSelectorList.children) {
+          button.classList.toggle('active', button === item);
+          button.setAttribute('aria-pressed', String(button === item));
+        }
         renderSkillDetailDisplay();
+        updateLink();
       }
     });
 
@@ -372,6 +316,8 @@
       if (e.target.closest('#skill-upgrade-star-btn')) {
         selectedSkillIsUpgraded = !selectedSkillIsUpgraded;
         renderSkillDetailDisplay();
+        document.getElementById('skill-upgrade-star-btn').focus({preventScroll:true});
+        updateLink();
       }
     });
 
@@ -383,6 +329,8 @@
       if (!Number.isNaN(num) && selectedLoadout !== num) {
         selectedLoadout = num;
         renderTeamupTab();
+        loadoutSelector.querySelector('.active')?.focus();
+        updateLink();
       }
     });
 
@@ -400,7 +348,7 @@
       if (e.key === 'Escape') {
         if (isDevModalOpen) {
           closeDevModal();
-        } else if (isHeroModalOpen) {
+        } else if (isHeroModalOpen || location.hash.startsWith('#hero=')) {
           closeModal();
         }
         return;
@@ -412,7 +360,7 @@
     });
 
     // URL Hash Navigation (Back button closes modal on mobile/desktop)
-    window.addEventListener('hashchange', syncModalWithHash);
+    window.addEventListener('hashchange', () => syncModalWithHash());
 
     // Developer Modal
     if (devInfoBtn) {
@@ -435,8 +383,21 @@
     modalOverlay.addEventListener('click', (e) => {
       if (e.target === modalOverlay) closeModal();
     });
-    tabBtnSkills.addEventListener('click', () => switchModalTab('skills'));
-    tabBtnTeamups.addEventListener('click', () => switchModalTab('teamups'));
+    for (const button of [tabBtnSkills, tabBtnTeamups]) {
+      button.addEventListener('click', () => {
+        switchModalTab(button.dataset.tab);
+        modalBody.scrollTop = 0;
+        updateLink();
+      });
+      button.addEventListener('keydown', e => {
+        if (!['ArrowLeft','ArrowRight','Home','End'].includes(e.key)) return;
+        e.preventDefault();
+        const next = e.key === 'Home' ? tabBtnSkills : e.key === 'End' ? tabBtnTeamups :
+          button === tabBtnSkills ? tabBtnTeamups : tabBtnSkills;
+        next.click();
+        next.focus();
+      });
+    }
   }
 
   function setRoleFilter(role) {
@@ -444,16 +405,16 @@
     roleBtns.forEach(b => {
       const active = (b.getAttribute('data-role') || 'ALL') === role;
       b.classList.toggle('active', active);
-      b.setAttribute('aria-selected', active ? 'true' : 'false');
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
     renderHeroGrid();
   }
 
   function trapFocus(e, container) {
     if (!container) return;
-    const focusable = container.querySelectorAll(
-      'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'
-    );
+    const focusable = Array.from(container.querySelectorAll(
+      'summary, a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'
+    )).filter(el => el.tabIndex >= 0 && el.getClientRects().length && !el.closest('[hidden]'));
     if (focusable.length === 0) return;
     const first = focusable[0];
     const last = focusable[focusable.length - 1];
@@ -469,23 +430,51 @@
   /**
    * Sync Hero Modal with URL Hash (#hero=<id or slug>)
    */
-  function syncModalWithHash() {
-    const hash = window.location.hash || '';
-    const match = hash.match(/^#hero=(.+)$/i);
-    if (match) {
-      const target = decodeURIComponent(match[1]).trim().toLowerCase();
-      const hero = heroesData.find(
-        h => h.id.toLowerCase() === target || (h.names?.en || h.name || '').toLowerCase() === target
-      );
-      if (hero && (!selectedHero || selectedHero.id !== hero.id)) {
-        isSyncingFromUrl = true;
-        openHeroModal(hero.id, null);
-        isSyncingFromUrl = false;
+  function updateLink() {
+    const params = new URLSearchParams({hero:selectedHero.id});
+    if (viewTeamups.classList.contains('active')) {
+      params.set('loadout', selectedLoadout);
+    } else {
+      if (selectedHero.forms) params.set('form', selectedHero.forms[currentFormIndex].form_id);
+      params.set('skill', getActiveHeroSkills()[selectedSkillIndex].name);
+      if (selectedSkillIsUpgraded) params.set('upgrade', '1');
+    }
+    history.replaceState(history.state, '', '#' + params);
+  }
+
+  async function syncModalWithHash(trigger) {
+    const token = ++navigation;
+    const params = new URLSearchParams(location.hash.slice(1));
+    const id = params.get('hero')?.trim().toLowerCase();
+    const card = heroesData.find(h => h.id.toLowerCase() === id || h.name.toLowerCase() === id);
+    loadStatus.textContent = '';
+    if (!card) {
+      if (id !== undefined) history.replaceState(null, '', location.pathname + location.search);
+      hideModal();
+      return;
+    }
+    if (devModal.classList.contains('open')) closeDevModal();
+    loadStatus.textContent = getUiText().loading;
+    try {
+      const [hero, bundle] = await Promise.all([
+        loader.detail(card), stats || currentLang === 'en' ? null : loader.load('translations')
+      ]);
+      if (token !== navigation) return;
+      if (devModal.classList.contains('open')) closeDevModal();
+      if (hero.id !== card.id) throw Error('Hero ID mismatch');
+      if (bundle) stats = RivalsTranslation.stats(bundle);
+      if (!stats && currentLang !== 'en') {
+        stats = RivalsTranslation.stats(await loader.load('translations'));
+        if (token !== navigation) return;
       }
-    } else if (selectedHero) {
-      isSyncingFromUrl = true;
-      closeModal();
-      isSyncingFromUrl = false;
+      loadStatus.textContent = '';
+      openHeroModal(hero, params, trigger);
+    } catch (err) {
+      if (token !== navigation) return;
+      hideModal();
+      console.error(err);
+      loadStatus.innerHTML = escapeHtml(getUiText().loadErrorTitle) +
+        ' <button class="filter-toggle" type="button">' + escapeHtml(getUiText().retry) + '</button>';
     }
   }
 
@@ -497,9 +486,20 @@
     const t = i18nData[norm] || i18nData.en || {};
 
     document.documentElement.lang = norm;
+    favoriteFilter.textContent = '★ ' + t.favorites;
+    patchFilter.hidden = !patch.date;
+    patchFilter.textContent = t.changed + ' · ' + (patch.date || '');
+    shareLink.textContent = t.share;
+    heroSearchInput.setAttribute('aria-label', t.searchPlaceholder);
+    document.getElementById('role-filters').setAttribute('aria-label', t.roles);
+    document.getElementById('lang-switcher').setAttribute('aria-label', t.language);
+    document.querySelector('.modal-tabs').setAttribute('aria-label', t.details);
+    logoBtn.setAttribute('aria-label', 'Marvel Rivals ' + t.home);
+    devModalCloseBtn.setAttribute('aria-label', t.closeModalLabel);
 
     langBtns.forEach(btn => {
       btn.classList.toggle('active', normalizeLang(btn.getAttribute('data-lang')) === norm);
+      btn.setAttribute('aria-pressed', String(btn.classList.contains('active')));
     });
 
     if (siteLogoSubtitle) {
@@ -567,19 +567,20 @@
   }
 
   function getFilteredHeroes() {
-    return heroesData.filter(hero => {
-      if (currentRole !== 'ALL') {
-        const roles = hero.roles || [hero.role];
-        if (!roles.includes(currentRole)) return false;
-      }
-      if (searchQuery && !hero._searchBlob.includes(searchQuery)) {
-        return false;
-      }
-      return true;
-    });
+    const results = [];
+    for (const hero of heroesData) {
+      if (currentRole !== 'ALL' && !hero.roles.includes(currentRole)) continue;
+      if (favoritesOnly && !favorites.has(hero.id)) continue;
+      if (changedOnly && !patch.changed[hero.id]) continue;
+      const rank = RivalsSearch.rank(hero.searchNames, searchFields?.[hero.id], searchQuery);
+      if (Number.isFinite(rank)) results.push({hero, rank});
+    }
+    return results.sort((a,b) => a.rank - b.rank).map(result => result.hero);
   }
 
   function renderHeroGrid() {
+    favoriteFilter.setAttribute('aria-pressed', String(favoritesOnly));
+    patchFilter.setAttribute('aria-pressed', String(changedOnly));
     const heroes = getFilteredHeroes();
     const t = getUiText();
     const countText = heroes.length === 1
@@ -598,105 +599,143 @@
       return;
     }
 
-    heroGrid.innerHTML = heroes.map(hero => {
-      const displayName = hero.names?.[currentLang] || hero.names?.en || hero.name;
-      const subName = currentLang !== 'en' ? (hero.names?.en || hero.name) : '';
-      const health = formatHealth(hero.base_stats?.Health, currentLang, true);
-      const speed = formatSpeed(hero.base_stats?.['Movement Speed']);
-      const roleLower = hero.role.toLowerCase();
-
-      return `
-        <article class="hero-card role-${roleLower}" data-id="${escapeHtml(hero.id)}" tabindex="0" role="button" aria-label="${escapeHtml(displayName)}">
-          <div class="hero-avatar-wrapper">
-            <img src="${escapeHtml(hero.avatar)}" alt="${escapeHtml(displayName)}" class="hero-avatar" loading="lazy" decoding="async">
-            <div class="role-pill ${escapeHtml(hero.role)}" title="${escapeHtml(hero.role)}">
-              <img src="assets/icons/role_${escapeHtml(roleLower)}.png" class="role-pill-icon" alt="${escapeHtml(hero.role)}">
-            </div>
-          </div>
-          <div class="hero-info">
-            <h3 class="hero-name-primary">${escapeHtml(displayName)}</h3>
-            ${subName ? `<div class="hero-name-sub">${escapeHtml(subName)}</div>` : '<div class="hero-name-sub"></div>'}
-            <div class="hero-chips">
-              <span class="stat-chip">HP <strong>${escapeHtml(health)}</strong></span>
-              <span class="stat-chip">SPD <strong>${escapeHtml(speed)}</strong></span>
-            </div>
-          </div>
-        </article>
-      `;
-    }).join('');
+    const nodes = heroes.map(hero => {
+      if (!cardCache.has(hero.id)) cardCache.set(hero.id, createCard(hero));
+      const node = cardCache.get(hero.id);
+      const star = node.querySelector('.favorite-btn');
+      const active = favorites.has(hero.id);
+      if (star.getAttribute('aria-pressed') !== String(active)) {
+        star.setAttribute('aria-pressed', String(active));
+        star.textContent = active ? '★' : '☆';
+      }
+      return node;
+    });
+    const visible = new Set(nodes);
+    for (const node of Array.from(heroGrid.children)) if (!visible.has(node)) node.remove();
+    nodes.forEach((node, i) => {
+      if (heroGrid.children[i] !== node) heroGrid.insertBefore(node, heroGrid.children[i] || null);
+    });
   }
 
-  /**
-   * Open & Close Modals
-   */
-  function openHeroModal(heroId, triggerEl) {
-    const hero = heroesData.find(h => h.id === heroId);
-    if (!hero) return;
+  function createCard(hero) {
+    const t = getUiText();
+    const displayName = hero.names?.[currentLang] || hero.names?.en || hero.name;
+    const subName = currentLang !== 'en' ? (hero.names?.en || hero.name) : '';
+    const health = formatHealth(hero.base_stats?.Health, currentLang, true);
+    const speed = formatSpeed(hero.base_stats?.['Movement Speed']);
+    const roleLower = hero.role.toLowerCase();
 
-    lastFocusedElement = triggerEl || document.activeElement;
-    selectedHero = hero;
+    const template = document.createElement('template');
+    template.innerHTML = `
+      <article class="hero-card role-${roleLower}" data-id="${escapeHtml(hero.id)}">
+        <button type="button" class="open-hero" aria-label="${escapeHtml(displayName)}"></button>
+        <button type="button" class="favorite-btn" aria-label="${escapeHtml(displayName + ' · ' + t.favorites)}"></button>
+        ${patch.changed[hero.id] ? '<span class="patch-badge">NEW</span>' : ''}
+        <div class="hero-avatar-wrapper">
+          <img src="${escapeHtml(hero.avatar)}" alt="${escapeHtml(displayName)}" class="hero-avatar" loading="lazy" decoding="async">
+          <div class="role-pill ${escapeHtml(hero.role)}" title="${escapeHtml(hero.role)}">
+            <img src="assets/icons/role_${escapeHtml(roleLower)}.png" class="role-pill-icon" alt="${escapeHtml(hero.role)}">
+          </div>
+        </div>
+        <div class="hero-info">
+          <h3 class="hero-name-primary">${escapeHtml(displayName)}</h3>
+          ${subName ? `<div class="hero-name-sub">${escapeHtml(subName)}</div>` : '<div class="hero-name-sub"></div>'}
+          <div class="hero-chips">
+            <span class="stat-chip">HP <strong>${escapeHtml(health)}</strong></span>
+            <span class="stat-chip">SPD <strong>${escapeHtml(speed)}</strong></span>
+          </div>
+        </div>
+      </article>
+    `;
+    return template.content.firstElementChild;
+  }
 
-    if (hero.forms && hero.forms.length > 0) {
-      currentFormIndex = (hero.names?.en?.toUpperCase() === 'HULK' && hero.forms[1]) ? 1 : 0;
-    } else {
-      currentFormIndex = 0;
+  function lockPage(active) {
+    for (const id of ['main-header', 'filter-section', 'main-content']) {
+      document.getElementById(id).inert = active;
     }
-    selectedSkillIndex = 0;
-    selectedSkillIsUpgraded = false;
-    selectedLoadout = 1;
+    document.body.style.overflow = active ? 'hidden' : '';
+  }
 
+  function openHeroModal(hero, params, trigger) {
+    if (!selectedHero) lastFocusedElement = trigger || cardCache.get(hero.id)?.querySelector('.open-hero') || heroSearchInput;
+    selectedHero = hero;
+    for (const variant of hero.forms || [hero]) {
+      variant.skills.sort((a,b) => (KEY_ORDER[a.key] ?? 15) - (KEY_ORDER[b.key] ?? 15));
+    }
+    const form = hero.forms?.findIndex(f => String(f.form_id) === params.get('form'));
+    currentFormIndex = form >= 0 ? form : hero.name === 'HULK' && hero.forms?.[1] ? 1 : 0;
+    const skills = getActiveHeroSkills();
+    const skillIndex = skills.findIndex(s => s.name === params.get('skill'));
+    selectedSkillIndex = Math.max(0, skillIndex);
+    selectedSkillIsUpgraded = skillIndex >= 0 && params.get('upgrade') === '1' && !!skills[skillIndex].upgrade;
+    const loadout = hero.teamups.find(t => String(t.loadout_number) === params.get('loadout'));
+    selectedLoadout = loadout?.loadout_number || 1;
+    patchDetails.open = false;
+    renderPatch(hero);
+    switchModalTab(loadout ? 'teamups' : 'skills');
     updateModalContent();
-    switchModalTab('skills');
-
     modalOverlay.classList.add('open');
     modalOverlay.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
+    lockPage(true);
+    modalBody.scrollTop = 0;
+    modalCloseBtn.focus({ preventScroll:true });
+  }
 
-    if (!isSyncingFromUrl) {
-      const targetHash = `#hero=${encodeURIComponent(hero.id)}`;
-      if (window.location.hash !== targetHash) {
-        history.pushState(null, '', targetHash);
-      }
-    }
-
-    modalCloseBtn.focus({ preventScroll: true });
+  function renderPatch(hero) {
+    const rows = patch.changed[hero.id];
+    patchDetails.hidden = !rows;
+    if (!rows) return;
+    const t = getUiText();
+    const labels = {Description:t.description, Partner:t.partner, 'New hero':t.newHero,
+      Key:t.key, Role:t.role, Health:t.health, 'Movement Speed':t.speed, 'Movement Mode':t.movementMode};
+    patchDetails.innerHTML = '<summary>' + escapeHtml(t.changes + ' · ' + patch.date + ' (' + rows.length + ')') +
+      '</summary>' + rows.map(({section,label,before,after,beforeText,afterText}) => {
+        const heading = labels[label] || translateStatLabel(label, currentLang);
+        const value = (v, text) => {
+          if (v == null) return '—';
+          if (text) return escapeHtml(text[currentLang] || v);
+          return escapeHtml(label === 'Health' ? formatHealth(v,currentLang) : translateStatValue(v, currentLang));
+        };
+        return '<div class="patch-row"><strong>' + escapeHtml([section,heading].filter(Boolean).join(' · ')) +
+          '</strong><div><del>' + value(before,beforeText) + '</del> → <ins>' + value(after,afterText) + '</ins></div></div>';
+      }).join('');
   }
 
   function closeModal() {
-    if (!modalOverlay.classList.contains('open')) return;
-    modalOverlay.classList.remove('open');
-    modalOverlay.setAttribute('aria-hidden', 'true');
-    if (!devModal || !devModal.classList.contains('open')) {
-      document.body.style.overflow = '';
-    }
+    if (history.state?.heroEntry) history.back();
+    else history.replaceState(null, '', location.pathname + location.search);
+    ++navigation;
+    loadStatus.textContent = '';
+    hideModal();
+  }
+
+  function hideModal() {
+    if (!selectedHero) return;
     selectedHero = null;
-
-    if (!isSyncingFromUrl && window.location.hash.startsWith('#hero=')) {
-      history.pushState(null, '', window.location.pathname + window.location.search);
-    }
-
-    if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
-      lastFocusedElement.focus({ preventScroll: true });
-      lastFocusedElement = null;
-    }
+    modalOverlay.classList.remove('open');
+    lockPage(false);
+    (lastFocusedElement?.isConnected ? lastFocusedElement : heroSearchInput).focus({preventScroll:true});
+    modalOverlay.setAttribute('aria-hidden', 'true');
+    lastFocusedElement = null;
   }
 
   function openDevModal(triggerEl) {
     if (!devModal) return;
+    if (location.hash.startsWith('#hero=')) closeModal();
     lastFocusedElement = triggerEl || document.activeElement;
     devModal.classList.add('open');
     devModal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
+    lockPage(true);
     if (devModalCloseBtn) devModalCloseBtn.focus({ preventScroll: true });
   }
 
   function closeDevModal() {
     if (!devModal || !devModal.classList.contains('open')) return;
     devModal.classList.remove('open');
+    lockPage(false);
+    devModalCloseBtn.blur();
     devModal.setAttribute('aria-hidden', 'true');
-    if (!modalOverlay || !modalOverlay.classList.contains('open')) {
-      document.body.style.overflow = '';
-    }
     if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
       lastFocusedElement.focus({ preventScroll: true });
       lastFocusedElement = null;
@@ -705,6 +744,8 @@
 
   function switchModalTab(tab) {
     const isSkills = tab === 'skills';
+    tabBtnSkills.tabIndex = isSkills ? 0 : -1;
+    tabBtnTeamups.tabIndex = isSkills ? -1 : 0;
     tabBtnSkills.classList.toggle('active', isSkills);
     tabBtnSkills.setAttribute('aria-selected', isSkills ? 'true' : 'false');
     tabBtnTeamups.classList.toggle('active', !isSkills);
@@ -765,9 +806,7 @@
     renderHeroFormsBar();
     renderSkillSelectorList();
     renderSkillDetailDisplay();
-    if (viewTeamups.classList.contains('active')) {
-      renderTeamupTab();
-    }
+
   }
 
   function renderHeroFormsBar() {
@@ -900,52 +939,24 @@
       return;
     }
 
-    const l1Items = teamups.filter(tu => tu.loadout_number === 1);
-    const l2Items = teamups.filter(tu => tu.loadout_number === 2);
-    if (selectedLoadout === 2 && l2Items.length === 0) {
-      selectedLoadout = 1;
-    }
-
-    const l1Base = l1Items.find(x => x.tier === 'base') || l1Items[0] || {};
-    const l1Enhanced = l1Items.find(x => x.tier === 'enhanced') || l1Items[1] || {};
-    const l2Base = l2Items.find(x => x.tier === 'base') || l2Items[0] || {};
-    const l2Enhanced = l2Items.find(x => x.tier === 'enhanced') || l2Items[1] || {};
-
-    const l1Name = l1Base.name || l1Enhanced.name || 'Loadout 1';
-    const l2Name = l2Base.name || l2Enhanced.name || 'Loadout 2';
-    const l1Icon = l1Base.icon || l1Enhanced.icon || '';
-    const l2Icon = l2Base.icon || l2Enhanced.icon || '';
-    const l1PartnerPic = l1Enhanced.partner_avatar || l1Base.partner_avatar || '';
-    const l2PartnerPic = l2Enhanced.partner_avatar || l2Base.partner_avatar || '';
-
-    const loadoutLabel1 = (t.loadoutLabel || 'Loadout {n}').replace('{n}', '1');
-    const loadoutLabel2 = (t.loadoutLabel || 'Loadout {n}').replace('{n}', '2');
-
-    loadoutSelector.innerHTML = `
-      <button type="button" class="loadout-btn ${selectedLoadout === 1 ? 'active' : ''}" data-loadout="1" aria-pressed="${selectedLoadout === 1 ? 'true' : 'false'}">
-        ${l1Icon ? `<img src="${escapeHtml(l1Icon)}" alt="" class="loadout-icon">` : '<span class="loadout-icon-fallback">⚡</span>'}
-        <span class="loadout-btn-text">
-          <strong>${escapeHtml(l1Name)}</strong>
-          <span>${escapeHtml(loadoutLabel1)}</span>
-        </span>
-        ${l1PartnerPic ? `<img src="${escapeHtml(l1PartnerPic)}" alt="" class="loadout-partner-avatar">` : ''}
-      </button>
-
-      ${l2Items.length > 0 ? `
-      <button type="button" class="loadout-btn ${selectedLoadout === 2 ? 'active' : ''}" data-loadout="2" aria-pressed="${selectedLoadout === 2 ? 'true' : 'false'}">
-        ${l2Icon ? `<img src="${escapeHtml(l2Icon)}" alt="" class="loadout-icon">` : '<span class="loadout-icon-fallback">⚡</span>'}
-        <span class="loadout-btn-text">
-          <strong>${escapeHtml(l2Name)}</strong>
-          <span>${escapeHtml(loadoutLabel2)}</span>
-        </span>
-        ${l2PartnerPic ? `<img src="${escapeHtml(l2PartnerPic)}" alt="" class="loadout-partner-avatar">` : ''}
-      </button>
-      ` : ''}
-    `;
-
-    const activeItems = selectedLoadout === 1 ? l1Items : l2Items;
-    const baseItem = activeItems.find(x => x.tier === 'base') || activeItems[0];
-    const enhancedItem = activeItems.find(x => x.tier === 'enhanced') || activeItems[1];
+    const loadouts = teamups.filter(tu => tu.tier === 'base');
+    loadoutSelector.innerHTML = loadouts.map(item => {
+      const num = item.loadout_number;
+      const active = num === selectedLoadout;
+      const label = t.loadoutLabel.replace('{n}', num);
+      return `
+        <button type="button" class="loadout-btn ${active ? 'active' : ''}" data-loadout="${num}" aria-pressed="${active}">
+          <img src="${escapeHtml(item.icon)}" alt="" class="loadout-icon">
+          <span class="loadout-btn-text">
+            <strong>${escapeHtml(item.name)}</strong>
+            <span>${escapeHtml(label)}</span>
+          </span>
+          <img src="${escapeHtml(item.partner_avatar)}" alt="" class="loadout-partner-avatar">
+        </button>`;
+    }).join('');
+    const activeItems = teamups.filter(tu => tu.loadout_number === selectedLoadout);
+    const baseItem = activeItems.find(item => item.tier === 'base');
+    const enhancedItem = activeItems.find(item => item.tier === 'enhanced');
 
     const partnerPic = enhancedItem?.partner_avatar || baseItem?.partner_avatar || '';
     const partnerNameObj = enhancedItem?.partner_name || baseItem?.partner_name || {};
@@ -963,8 +974,8 @@
 
     const baseKeyDisplay = translateKeyName(baseItem?.key || 'Passive', baseItem?.key_trans, currentLang);
     const enhancedKeyDisplay = translateKeyName(enhancedItem?.key || 'Passive', enhancedItem?.key_trans, currentLang);
-    const baseDesc = getTeamupDescription(baseItem, 'base', currentLang) || t.baseFallbackDesc || '';
-    const enhancedDesc = getTeamupDescription(enhancedItem, 'enhanced', currentLang) ||
+    const baseDesc = getSkillDescription(baseItem, currentLang) || t.baseFallbackDesc || '';
+    const enhancedDesc = getSkillDescription(enhancedItem, currentLang) ||
       (t.enhancedFallbackDesc || '').replace('{partner}', partnerNameDisplay);
 
     teamupColumns.innerHTML = `
@@ -1047,115 +1058,12 @@
     return skill.description_trans?.[lang] || skill.description || '';
   }
 
-  function getTeamupDescription(item, tier, lang) {
-    if (!item) return '';
-    if (lang === 'en') {
-      const desc = item.description || '';
-      if (/Base Effect\s*:/i.test(desc) || /Enhanced Effect\s*:/i.test(desc)) {
-        if (tier === 'base') {
-          const m = desc.match(/Base Effect\s*:\s*([\s\S]*?)(?=\n?\s*Enhanced Effect\s*:|$)/i);
-          return m ? m[1].trim() : desc;
-        }
-        const m = desc.match(/Enhanced Effect\s*:\s*([\s\S]*)$/i);
-        return m ? m[1].trim() : desc;
-      }
-      return desc;
-    }
-    return item.description_trans?.[lang] || item.description || '';
+  function translateStatLabel(key, lang) {
+    return stats?.label(key, lang) ?? key;
   }
 
-  function translateStatLabel(k, lang) {
-    if (!k || lang === 'en') return k;
-    const trimmed = String(k).trim();
-    const memo = labelMemo[lang];
-    if (memo && memo.has(trimmed)) return memo.get(trimmed);
-
-    let result = trimmed;
-    const exact = statLabelsExact[trimmed]?.[lang];
-    if (exact && exact.toLowerCase() !== trimmed.toLowerCase()) {
-      result = exact;
-    } else {
-      const ci = statLabelsLower.get(trimmed.toLowerCase())?.[lang];
-      if (ci) result = ci;
-    }
-
-    if (memo) memo.set(trimmed, result);
-    return result;
-  }
-
-  function translateStatValue(v, lang) {
-    if (!v || typeof v !== 'string' || lang === 'en') return v;
-    const trimmed = v.trim();
-    const memo = valueMemo[lang];
-    if (memo && memo.has(trimmed)) return memo.get(trimmed);
-
-    const stripped = trimmed.replace(/\.$/, '');
-    const candidates = [trimmed, stripped, `${stripped}.`];
-
-    for (const cand of candidates) {
-      const exact = statValuesExact[cand]?.[lang];
-      if (exact) {
-        if (memo) memo.set(trimmed, exact);
-        return exact;
-      }
-    }
-
-    for (const cand of candidates) {
-      const ci = statValuesLower.get(cand.toLowerCase())?.[lang];
-      if (ci) {
-        if (memo) memo.set(trimmed, ci);
-        return ci;
-      }
-    }
-
-    for (const p of compiledStatPatterns) {
-      if (p.regex.test(trimmed)) {
-        const repl = p[lang];
-        if (repl) {
-          const out = trimmed.replace(p.regex, repl);
-          if (memo) memo.set(trimmed, out);
-          return out;
-        }
-      }
-    }
-
-    // Dynamic numerical template fallback for balance-patched sentence stats
-    const targetNums = stripped.match(/\d+(?:\.\d+)?/g);
-    if (targetNums && targetNums.length > 0) {
-      const tpl = stripped.replace(/\d+(?:\.\d+)?/g, '<NUM>').toLowerCase();
-      const candidatesList = statValueNumTemplates.get(tpl);
-      if (candidatesList) {
-        for (const cand of candidatesList) {
-          if (cand.nums.length === targetNums.length && cand.trans[lang]) {
-            const subbed = substituteNumbersInText(cand.trans[lang], cand.nums, targetNums);
-            if (subbed) {
-              if (memo) memo.set(trimmed, subbed);
-              return subbed;
-            }
-          }
-        }
-      }
-    }
-
-    if (memo) memo.set(trimmed, v);
-    return v;
-  }
-
-  function substituteNumbersInText(text, oldNums, newNums) {
-    const tNums = text.match(/\d+(?:\.\d+)?/g) || [];
-    if (tNums.length === oldNums.length && tNums.every((n, i) => n === oldNums[i])) {
-      let idx = 0;
-      return text.replace(/\d+(?:\.\d+)?/g, () => newNums[idx++]);
-    }
-    const rep = new Map();
-    for (let i = 0; i < oldNums.length; i++) {
-      if (rep.has(oldNums[i]) && rep.get(oldNums[i]) !== newNums[i]) return null;
-      rep.set(oldNums[i], newNums[i]);
-    }
-    if (oldNums.every(o => tNums.includes(o))) {
-      return text.replace(/\d+(?:\.\d+)?/g, m => rep.get(m) ?? m);
-    }
-    return null;
+  function translateStatValue(value, lang) {
+    return stats?.value(value, lang) ?? value;
   }
 
   function escapeHtml(str) {

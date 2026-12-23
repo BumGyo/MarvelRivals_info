@@ -4950,10 +4950,6 @@
       "ko": "없음",
       "ja": "なし"
     },
-    "Veil of Lightforce & Terror Cape share charges, capped out at 2 with each taking 10s to recharge. After using either, both abilities enter a 2s cooldown": {
-      "ko": "Veil of Lightforce와 Terror Cape는 충전을 공유하며(최대 2회, 충전당 10초), 어느 하나를 사용하면 두 스킬 모두 2초의 쿨다운에 들어갑니다.",
-      "ja": "Veil of LightforceとTerror Capeはチャージを共有し（最大2回、1回10秒）、どちらかを使用すると両方のアビリティが2秒のクールダウンに入ります。"
-    },
     "Upon activation: 15%; challenge completed: 30%": {
       "ko": "시전 시: 15% | 챌린지 완료 시: 30%",
       "ja": "発動時: 15% | チャレンジ完了時: 30%"
@@ -5274,10 +5270,6 @@
       "ko": "초기 반경 1m 구형 장판 생성, 투사체가 최대 거리에 도달하면 폭발 반경이 3m 구형 장판으로 확장",
       "ja": "初期は半径1mの球状フィールド生成、弾が最大距離到達時に爆発範囲が半径3mの球状フィールドへ拡大"
     },
-    "Projectile Damage: 40. The spell field deals 40 damage at its center, reducing to 50% within a 3m radius from the center": {
-      "ko": "투사체 데미지: 40. 장판 중심 데미지: 40 (중심 3m 반경 외곽은 50%로 감소)",
-      "ja": "弾ダメージ: 40。フィールド中心ダメージ40（中心から3m範囲で50%に減衰）"
-    },
     "Iron Rings' first charge deals 40 damage, the second charge deals 65 damage, and the third charge deals 90 damage": {
       "ko": "Iron Rings 1단계 충전: 40 데미지, 2단계 충전: 65 데미지, 3단계 충전: 90 데미지",
       "ja": "Iron Rings 1段階チャージ: 40ダメージ、2段階チャージ: 65ダメージ、3段階チャージ: 90ダメージ"
@@ -5406,10 +5398,6 @@
       "ko": "기본 쿨다운 3초 (시전당 10초 충전)",
       "ja": "基本クールダウン3秒（1使用あたり10秒チャージ）"
     },
-    "Apply a 20% damage reduction effect to self and 20% damage reduction to all allies within 5m of his landing point for 3s": {
-      "ko": "자신 및 착지점 5m 이내의 모든 아군에게 3초간 20% 피해 감소 효과 부여",
-      "ja": "自身および着地点5m以内の全味方に3秒間20%の被ダメージ軽減を付与"
-    },
     "Basic Cooldown 3s, with a charge of 10s per use, shares the same Cooldown with the E Key ability": {
       "ko": "기본 쿨다운 3초 (시전당 10초 충전, E 스킬과 쿨다운 공유)",
       "ja": "基本クールダウン3秒（1回10秒チャージ、Eアビリティとクールダウン共有）"
@@ -5445,10 +5433,6 @@
     "A persistent spell field that generates a one-time spell field upon expiration": {
       "ko": "만료 시 1회성 폭발 장판을 생성하는 지속 장판",
       "ja": "効果終了時に1回限りの爆発フィールドを発生させる継続フィールド"
-    },
-    "The sustained spell field is cylindrical, measuring 8m in radius and 20m in height, whereas the one-time spell field has an 8m spherical radius": {
-      "ko": "지속 장판은 반경 8m, 높이 20m 원기둥형이며, 1회성 장판은 반경 8m 구형 장판입니다.",
-      "ja": "継続フィールドは半径8m・高さ20mの円柱状、1回限りフィールドは半径8mの球状です。"
     },
     "The sustained spell field lasts for 0.5s, dealing 40 damage, while the one-time spell field deals 220 damage": {
       "ko": "지속 장판 0.5초간 지속 (40 데미지), 1회성 폭발 장판 220 데미지",
@@ -6418,10 +6402,6 @@
       "ko": "Adam을 중심으로 범위 내 아군 부활. 해당 범위 내 쓰러진 아군을 지속 감지하여 영역에 들어오면 시전 위치에서 부활시킵니다",
       "ja": "Adamを中心に範囲内の味方を蘇生。範囲内の倒れた味方を継続監視し、エリア内に入れば発動地点で蘇生させます"
     },
-    "Allies revived will be blessed with Bonus Health equal to 70% of their Maximum Health with a 5s duration. Bonus Health falloff begins at 5s, decreasing to 0 in 2s.": {
-      "ko": "부활한 아군은 5초 동안 최대 체력의 70%에 해당하는 Bonus Health를 부여받습니다. Bonus Health는 5초 후 감쇠가 시작되어 2초에 걸쳐 0으로 감소합니다.",
-      "ja": "蘇生された味方は5秒間、最大HPの70%に相当するBonus Healthを獲得。Bonus Healthは5秒後に減衰開始し、2秒かけて0になります。"
-    },
     "Adam Warlock will share a portion of the damage sustained by linked allies. If Adam Warlock sustains damage that would KO him due to the link, then the link will be broken, and he will retain 1 Health. The link will also break once enough damage is sustained, if Adam Warlock or the linked ally leave the link's range, or after a certain length of time has passed": {
       "ko": "Adam Warlock은 연결된 아군이 받는 피해의 일부를 공유합니다. 연결로 인해 처치당할 수준의 피해를 받으면 링크가 끊어지고 체력 1로 생존합니다. 일정량 이상의 피해를 받거나 연결 범위를 벗어나거나 일정 시간이 지나도 링크가 해제됩니다",
       "ja": "Adam Warlockはリンクされた味方の被ダメージの一部を共有します。リンクにより戦闘不能になるダメージを受けた場合はリンクが切れ、HP 1で耐えます。一定以上のダメージを受けるか範囲外に出るか一定時間経過でもリンクが解除されます"
@@ -6441,10 +6421,6 @@
     "150° cone spell field with a radius of 7.5m and a height of 2.5m": {
       "ko": "반경 7.5m, 높이 2.5m, 각도 150°의 부채꼴 장판",
       "ja": "半径7.5m、高さ2.5m、角度150°の扇形フィールド"
-    },
-    "Falloff begins at 30°, drop to 30% of maximum damage at 75°": {
-      "ko": "30°에서 감쇠 시작, 75°에서 최대 피해의 30%까지 감소",
-      "ja": "30°で減衰開始、75°で最大ダメージの30%まで低下"
     },
     "Gain 0/50/200/500 Fortune randomly": {
       "ko": "Fortune 0/50/200/500을 무작위로 획득",
@@ -6601,14 +6577,6 @@
     "Large-ranged Persistent Spell Field": {
       "ko": "광범위 지속형 장판",
       "ja": "広範囲持続型フィールド"
-    },
-    "Basic damage 80/s; distance falloff: falloff begins at 10m, decreasing to 70% at 30m; angle falloff: falloff begins at 7° from the center of view, decreasing to 80% at 20°": {
-      "ko": "기본 데미지 초당 80. 거리 감쇠: 10m에서 감쇠 시작, 30m에서 70%로 감소. 각도 감쇠: 시야 중심 7°에서 감쇠 시작, 20°에서 80%로 감소",
-      "ja": "基本ダメージ毎秒80。距離減衰: 10mで減衰開始、30mで70%に低下。角度減衰: 視界中央7°で減衰開始、20°で80%に低下"
-    },
-    "When exposed to the ability, enemies accumulate 10 stacks per second, and the stacks decrease by 10 stacks per second when they leave the exposure. At 15 stacks, a control effect is triggered. Each enemy can only be controlled once per ultimate activation. Gain 25% Damage Reduction during the ability.": {
-      "ko": "스킬 범위 노출 시 적은 초당 10스택이 누적되며 벗어나면 초당 10스택씩 감소합니다. 15스택 시 제어 효과가 발동합니다. 궁극기 발동당 적마다 1회만 제어 가능. 스킬 지속 중 피해 감소 25% 획득.",
-      "ja": "効果範囲にいる敵は毎秒10スタック蓄積し、離脱すると毎秒10スタック減少します。15スタックで行動妨害が発動。アルティメット発動ごとに各敵1回のみ妨害可能。発動中は被ダメージ25%軽減を獲得。"
     },
     "Switch Form": {
       "ko": "형태 전환",
@@ -6922,10 +6890,6 @@
       "ko": "발당 24 데미지 (총 72 데미지)",
       "ja": "1発あたり24ダメージ（合計72ダメージ）"
     },
-    "24 health per round, for a total of 72 health": {
-      "ko": "발당 24 치유 (총 72 치유)",
-      "ja": "1発あたり24回復（合計72回復）"
-    },
     "0.5s for three shots. The interval between the first two shots is 0.05s": {
       "ko": "3발 발사 시 0.5초. 첫 2발 간의 간격은 0.05초",
       "ja": "3発で0.5秒。最初の2発の間隔は0.05秒"
@@ -7157,10 +7121,6 @@
     "40%, Max100": {
       "ko": "40%, 최대 100",
       "ja": "40%、最大100"
-    },
-    "Spread radius reaches 0.5m after 10 consecutive shots (calculated at 10m distance)": {
-      "ko": "연속 10발 사격 후 탄 퍼짐 반경 0.5m 도달 (10m 거리 기준 계산)",
-      "ja": "連続10発射撃後に拡散半径が0.5mに到達（10m地点換算）"
     },
     "90 + 10% of Target's Max Health": {
       "ko": "90 + 대상 최대 체력의 10%",
@@ -7541,6 +7501,61 @@
   },
   "patterns": [
     {
+      "regex": "^The sustained spell field is cylindrical, measuring (\\d+(?:\\.\\d+)?)m in radius and (\\d+(?:\\.\\d+)?)m in height, whereas the one-time spell field has an (\\d+(?:\\.\\d+)?)m spherical radius\\.?$",
+      "ko": "지속 장판은 반경 $1m, 높이 $2m의 원기둥이며 일회성 장판은 반경 $3m의 구체입니다.",
+      "ja": "継続フィールドは半径$1m、高さ$2mの円柱状で、単発フィールドは半径$3mの球状です。"
+    },
+    {
+      "regex": "^Apply a (\\d+(?:\\.\\d+)?)% damage reduction effect to self and (\\d+(?:\\.\\d+)?)% damage reduction to all allies within (\\d+(?:\\.\\d+)?)m of his landing point for (\\d+(?:\\.\\d+)?)s\\.?$",
+      "ko": "$4초간 자신은 $1%, 착지점 $3m 이내의 모든 아군은 $2%의 피해 감소 효과를 얻습니다.",
+      "ja": "$4秒間、自身の被ダメージが$1%、着地点から$3m以内の味方全員の被ダメージが$2%減少する。"
+    },
+    {
+      "regex": "^Spread radius reaches (\\d+(?:\\.\\d+)?)m after (\\d+(?:\\.\\d+)?) consecutive shots \\(calculated at (\\d+(?:\\.\\d+)?)m distance\\)\\.?$",
+      "ko": "연속 $2발 사격 후 탄 퍼짐 반경 $1m 도달 ($3m 거리 기준)",
+      "ja": "連続$2発射撃後に拡散半径が$1mに到達（$3m地点換算）"
+    },
+    {
+      "regex": "^Projectile Damage: (\\d+(?:\\.\\d+)?)\\. The spell field deals (\\d+(?:\\.\\d+)?) damage at its center, reducing to (\\d+(?:\\.\\d+)?)% within a (\\d+(?:\\.\\d+)?)m radius from the center\\.?$",
+      "ko": "투사체 피해 $1, 장판 중심 피해 $2 (중심으로부터 반경 $4m 이내에서 $3%까지 감소)",
+      "ja": "投射物のダメージは$1、フィールド中心では$2（中心から半径$4m以内で$3%まで減衰）"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?) health per round, for a total of (\\d+(?:\\.\\d+)?) health\\.?$",
+      "ko": "발당 $1 치유 (총 $2 치유)",
+      "ja": "1発あたり$1回復（合計$2回復）"
+    },
+    {
+      "regex": "^When exposed to the ability, enemies accumulate (\\d+(?:\\.\\d+)?) stacks per second, and the stacks decrease by (\\d+(?:\\.\\d+)?) stacks per second when they leave the exposure\\. At (\\d+(?:\\.\\d+)?) stacks, a control effect is triggered\\. Each enemy can only be controlled once per ultimate activation\\. Gain (\\d+(?:\\.\\d+)?)% Damage Reduction during the ability\\.?$",
+      "ko": "범위 안에서 초당 $1중첩씩 쌓이고 벗어나면 초당 $2중첩씩 감소합니다. $3중첩에서 제어 효과가 발동하며 궁극기 한 번에 적마다 한 번만 적용됩니다. 사용 중 받는 피해가 $4% 감소합니다.",
+      "ja": "範囲内では毎秒$1スタック蓄積し、範囲外では毎秒$2スタック減少する。$3スタックで行動妨害が発動する。アルティメットごとに各敵に一度だけ有効。発動中は被ダメージが$4%減少する。"
+    },
+    {
+      "regex": "^Basic damage (\\d+(?:\\.\\d+)?)/s; distance falloff: falloff begins at (\\d+(?:\\.\\d+)?)m, decreasing to (\\d+(?:\\.\\d+)?)% at (\\d+(?:\\.\\d+)?)m; angle falloff: falloff begins at (\\d+(?:\\.\\d+)?)° from the center of view, decreasing to (\\d+(?:\\.\\d+)?)% at (\\d+(?:\\.\\d+)?)°\\.?$",
+      "ko": "기본 피해 초당 $1. 거리 감쇠는 $2m부터 시작해 $4m에서 $3%로 감소. 각도 감쇠는 시야 중심 $5°부터 시작해 $7°에서 $6%로 감소",
+      "ja": "基本ダメージは毎秒$1。距離減衰は$2mから始まり$4mで$3%に低下。角度減衰は視野の中心から$5°で始まり$7°で$6%に低下"
+    },
+    {
+      "regex": "^Veil of Lightforce & Terror Cape share charges, capped out at (\\d+(?:\\.\\d+)?) with each taking (\\d+(?:\\.\\d+)?)s to recharge\\. After using either, both abilities enter a (\\d+(?:\\.\\d+)?)s cooldown\\.?$",
+      "ko": "빛의 장막과 공포의 망토는 최대 $1회 충전을 공유하며 한 번 충전에 $2초가 걸립니다. 둘 중 하나를 사용하면 두 스킬 모두 $3초의 재사용 대기시간이 적용됩니다.",
+      "ja": "ライトフォース・ヴェールとテラー・ケープは最大$1回のチャージを共有し、再チャージには各$2秒かかる。どちらかを使うと両方に$3秒のクールダウンが発生する。"
+    },
+    {
+      "regex": "^Falloff begins at (\\d+(?:\\.\\d+)?)°, drop to (\\d+(?:\\.\\d+)?)% of maximum damage at (\\d+(?:\\.\\d+)?)°\\.?$",
+      "ko": "$1°부터 감쇠해 $3°에서 최대 피해의 $2%로 감소",
+      "ja": "$1°から減衰し、$3°で最大ダメージの$2%まで低下"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?) m/s, decaying to (\\d+(?:\\.\\d+)?) over (\\d+(?:\\.\\d+)?)s\\.?$",
+      "ko": "$1m/s ($3초에 걸쳐 $2까지 감소)",
+      "ja": "$1m/s（$3秒かけて$2まで減少）"
+    },
+    {
+      "regex": "^Allies revived will be blessed with Bonus Health equal to (\\d+(?:\\.\\d+)?)% of their Maximum Health with a (\\d+(?:\\.\\d+)?)s duration\\. Bonus Health falloff begins at (\\d+(?:\\.\\d+)?)s, decreasing to (\\d+(?:\\.\\d+)?) in (\\d+(?:\\.\\d+)?)s\\.?$",
+      "ko": "부활한 아군에게 최대 체력의 $1%에 해당하는 추가 체력을 $2초 동안 부여합니다. $3초 후부터 $5초에 걸쳐 $4까지 감소합니다.",
+      "ja": "復活した味方に最大体力の$1%分のボーナス体力を$2秒間付与する。$3秒後から$5秒かけて$4まで減少する。"
+    },
+    {
       "regex": "^Damage (?:falls off|decreases) to (\\d+(?:\\.\\d+)?)% (?:beyond|at) (\\d+(?:\\.\\d+)?)m$",
       "ko": "$2m 거리에서 데미지 $1%로 감쇠",
       "ja": "$2m地点でダメージ$1%に減衰"
@@ -7581,7 +7596,7 @@
       "ja": "$1（最大$2）"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)%\\s*for each stack\\.\\s*Up to (\\d+)\\s*stacks\\.?$",
+      "regex": "^(\\d+(?:\\.\\d+)?)%\\s*for each stack\\.\\s*Up to (\\d+(?:\\.\\d+)?)\\s*stacks\\.?$",
       "ko": "스택당 $1% (최대 $2스택)",
       "ja": "スタックごとに$1%（最大$2スタック）"
     },
@@ -7601,7 +7616,7 @@
       "ja": "1発あたり$1"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)/shot,\\s*(\\d+)\\s*shots total$",
+      "regex": "^(\\d+(?:\\.\\d+)?)/shot,\\s*(\\d+(?:\\.\\d+)?)\\s*shots total$",
       "ko": "발당 $1 (총 $2발)",
       "ja": "1発あたり$1（計$2発）"
     },
@@ -7616,12 +7631,12 @@
       "ja": "1ヒットあたり$1（毎秒1回）"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)/hit,\\s*(\\d+)\\s*times per second$",
+      "regex": "^(\\d+(?:\\.\\d+)?)/hit,\\s*(\\d+(?:\\.\\d+)?)\\s*times per second$",
       "ko": "타격당 $1 (초당 $2회)",
       "ja": "1ヒットあたり$1（毎秒$2回）"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)\\s*(?:damage\\s*)?per hit,\\s*(\\d+)\\s*hits per second$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*(?:damage\\s*)?per hit,\\s*(\\d+(?:\\.\\d+)?)\\s*hits per second$",
       "ko": "타격당 $1 (초당 $2회)",
       "ja": "1ヒットあたり$1（毎秒$2ヒット）"
     },
@@ -7666,12 +7681,12 @@
       "ja": "1スタックあたり$1"
     },
     {
-      "regex": "^(\\d+)\\s*stacks?$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*stacks?$",
       "ko": "$1스택",
       "ja": "$1スタック"
     },
     {
-      "regex": "^(\\d+)\\s*charges?,\\s*(\\d+(?:\\.\\d+)?)s\\s*each$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*charges?,\\s*(\\d+(?:\\.\\d+)?)s\\s*each$",
       "ko": "$1회 충전 (각 $2초)",
       "ja": "$1チャージ（各$2秒）"
     },
@@ -7696,7 +7711,7 @@
       "ja": "$2秒間、1発あたり$1"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)s,\\s*up to (\\d+(?:\\.\\d+)?)s at (\\d+)\\s*HP$",
+      "regex": "^(\\d+(?:\\.\\d+)?)s,\\s*up to (\\d+(?:\\.\\d+)?)s at (\\d+(?:\\.\\d+)?)\\s*HP$",
       "ko": "$1초 (체력 $3에서 최대 $2초)",
       "ja": "$1秒（HP $3で最大$2秒）"
     },
@@ -7736,7 +7751,7 @@
       "ja": "半径$1m・長さ$2mの円柱状フィールド"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)m\\s*radius,\\s*(\\d+(?:\\.\\d+)?)m\\s*tall,\\s*(\\d+)°\\s*cone spell field$",
+      "regex": "^(\\d+(?:\\.\\d+)?)m\\s*radius,\\s*(\\d+(?:\\.\\d+)?)m\\s*tall,\\s*(\\d+(?:\\.\\d+)?)°\\s*cone spell field$",
       "ko": "반경 $1m, 높이 $2m, 각도 $3° 원뿔형 장판",
       "ja": "半径$1m・高さ$2m・角度$3°の扇形フィールド"
     },
@@ -7771,11 +7786,6 @@
       "ja": "$1%（$2秒かけて0%へ減衰）"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)\\s*m/s,\\s*decaying to 0 over (\\d+(?:\\.\\d+)?)s$",
-      "ko": "$1 m/s ($2초에 걸쳐 0으로 감소)",
-      "ja": "$1 m/s（$2秒かけて0へ減衰）"
-    },
-    {
       "regex": "^Self:\\s*(\\d+(?:\\.\\d+)?);\\s*allies:\\s*(\\d+(?:\\.\\d+)?)$",
       "ko": "자신: $1 | 아군: $2",
       "ja": "自身: $1 | 味方: $2"
@@ -7806,12 +7816,12 @@
       "ja": "秒間 $1発"
     },
     {
-      "regex": "^Falloff begins at (\\d+m), decreasing to (\\d+%) at (\\d+m)$",
+      "regex": "^Falloff begins at (\\d+(?:\\.\\d+)?m), decreasing to (\\d+(?:\\.\\d+)?%) at (\\d+(?:\\.\\d+)?m)$",
       "ko": "$1부터 감쇠 시작, $3에서 $2로 감소",
       "ja": "$1から減衰開始、$3で$2に低下"
     },
     {
-      "regex": "^Falloff begins at (\\d+m), decreasing to (\\d+) at (\\d+m)$",
+      "regex": "^Falloff begins at (\\d+(?:\\.\\d+)?m), decreasing to (\\d+(?:\\.\\d+)?) at (\\d+(?:\\.\\d+)?m)$",
       "ko": "$1부터 감쇠 시작, $3에서 $2로 감소",
       "ja": "$1から減衰開始、$3で$2に低下"
     },
@@ -7826,12 +7836,12 @@
       "ja": "半径 $1"
     },
     {
-      "regex": "^(\\d+)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s) to recharge$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s) to recharge$",
       "ko": "$1회 충전 (충전당 $2 소요)",
       "ja": "$1回チャージ (1チャージ $2)"
     },
     {
-      "regex": "^(\\d+)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s)$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s)$",
       "ko": "$1회 충전 (충전당 $2 소요)",
       "ja": "$1回チャージ (1チャージ $2)"
     },
@@ -7911,22 +7921,22 @@
       "ja": "球状半径 $1"
     },
     {
-      "regex": "^(\\d+)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s) to recharge\\.?$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s) to recharge\\.?$",
       "ko": "$1회 충전 (충전당 $2)",
       "ja": "$1回チャージ (1回あたり$2)"
     },
     {
-      "regex": "^(\\d+)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s)\\.?$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*charges?, with each charge taking (\\d+(?:\\.\\d+)?s)\\.?$",
       "ko": "$1회 충전 (충전당 $2)",
       "ja": "$1回チャージ (1回あたり$2)"
     },
     {
-      "regex": "^(\\d+s)\\s*when not thrown,\\s*(\\d+s)\\s*when thrown$",
+      "regex": "^(\\d+(?:\\.\\d+)?s)\\s*when not thrown,\\s*(\\d+(?:\\.\\d+)?s)\\s*when thrown$",
       "ko": "미투척 시 $1, 투척 시 $2",
       "ja": "未投擲時 $1、投擲時 $2"
     },
     {
-      "regex": "^The challenge lasts (\\d+s)\\. The buff lasts (\\d+s) after you complete it\\.$",
+      "regex": "^The challenge lasts (\\d+(?:\\.\\d+)?s)\\. The buff lasts (\\d+(?:\\.\\d+)?s) after you complete it\\.$",
       "ko": "챌린지 지속 시간 $1, 완료 시 버프 $2 지속",
       "ja": "チャレンジ時間 $1、完了後バフ $2 持続"
     },
@@ -7936,7 +7946,7 @@
       "ja": "1ヒットあたり$1"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)\\s*per hit,\\s*(\\d+)\\s*hits?$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*per hit,\\s*(\\d+(?:\\.\\d+)?)\\s*hits?$",
       "ko": "타격당 $1 (총 $2타)",
       "ja": "1ヒットあたり$1（計$2回）"
     },
@@ -7996,7 +8006,7 @@
       "ja": "$1 + 最大体力の $2"
     },
     {
-      "regex": "^Hero Hulk and Monster Hulk gain (\\d+) Max Health$",
+      "regex": "^Hero Hulk and Monster Hulk gain (\\d+(?:\\.\\d+)?) Max Health$",
       "ko": "히어로 헐크 및 몬스터 헐크 최대 체력 +$1",
       "ja": "Hero HulkとMonster Hulkの最大体力+$1"
     },
@@ -8026,22 +8036,22 @@
       "ja": "毎秒 $1回ヒット"
     },
     {
-      "regex": "^Consume (\\d+) Life Orbs?$",
+      "regex": "^Consume (\\d+(?:\\.\\d+)?) Life Orbs?$",
       "ko": "Life Orb $1개 소모",
       "ja": "Life Orb $1個消費"
     },
     {
-      "regex": "^\\+(\\d+)\\s*Max Health$",
+      "regex": "^\\+(\\d+(?:\\.\\d+)?)\\s*Max Health$",
       "ko": "최대 체력 +$1",
       "ja": "最大体力 +$1"
     },
     {
-      "regex": "^Gain (\\d+) Fury on hit$",
+      "regex": "^Gain (\\d+(?:\\.\\d+)?) Fury on hit$",
       "ko": "적중 시 Fury $1 획득",
       "ja": "命中時Fury $1 獲得"
     },
     {
-      "regex": "^(\\d+)\\s*cards? per unleash$",
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*cards? per unleash$",
       "ko": "시전당 카드 $1장",
       "ja": "発動ごとにカード $1枚"
     },
@@ -8071,7 +8081,7 @@
       "ja": "1回目: $1 | 2回目: $2 | 3回目: $3"
     },
     {
-      "regex": "^Cone shape spell field,\\s*angle range:\\s*(\\d+°),\\s*length:\\s*(\\d+(?:\\.\\d+)?m)$",
+      "regex": "^Cone shape spell field,\\s*angle range:\\s*(\\d+(?:\\.\\d+)?°),\\s*length:\\s*(\\d+(?:\\.\\d+)?m)$",
       "ko": "부채꼴 장판 (각도: $1, 사거리: $2)",
       "ja": "扇状フィールド（角度: $1、射程: $2）"
     },
@@ -8146,37 +8156,32 @@
       "ja": "1撃あたり$1秒"
     },
     {
-      "regex": "^(\\d+(?:\\.\\d+)?)\\s*health per round.*$",
-      "ko": "발당 $1 치유",
-      "ja": "1発あたり$1回復"
-    },
-    {
-      "regex": "^(\\d+),\\s*up to (\\d+)$",
+      "regex": "^(\\d+(?:\\.\\d+)?),\\s*up to (\\d+(?:\\.\\d+)?)$",
       "ko": "$1, 최대 $2",
       "ja": "$1、最大$2"
     },
     {
-      "regex": "^(\\d+)% for each stack\\.\\s*Up to (\\d+) stacks\\.$",
+      "regex": "^(\\d+(?:\\.\\d+)?)% for each stack\\.\\s*Up to (\\d+(?:\\.\\d+)?) stacks\\.$",
       "ko": "스택당 $1%. 최대 $2스택.",
       "ja": "スタックごとに$1%。最大$2スタック。"
     },
     {
-      "regex": "^(\\d+)%\\s*Maximum Health$",
+      "regex": "^(\\d+(?:\\.\\d+)?)%\\s*Maximum Health$",
       "ko": "최대 체력의 $1%",
       "ja": "最大HPの$1%"
     },
     {
-      "regex": "^(\\d+)%\\s*Health$",
+      "regex": "^(\\d+(?:\\.\\d+)?)%\\s*Health$",
       "ko": "체력 $1%",
       "ja": "HP $1%"
     },
     {
-      "regex": "^Reduce movement speed by (\\d+)% for (\\d+(?:\\.\\d+)?)s$",
+      "regex": "^Reduce movement speed by (\\d+(?:\\.\\d+)?)% for (\\d+(?:\\.\\d+)?)s$",
       "ko": "$2초 동안 이동 속도 $1% 감소",
       "ja": "$2秒間、移動速度が$1%低下"
     },
     {
-      "regex": "^Increase movement speed by (\\d+)% for (\\d+(?:\\.\\d+)?)s$",
+      "regex": "^Increase movement speed by (\\d+(?:\\.\\d+)?)% for (\\d+(?:\\.\\d+)?)s$",
       "ko": "$2초 동안 이동 속도 $1% 증가",
       "ja": "$2秒間、移動速度が$1%上昇"
     },
@@ -8354,6 +8359,68 @@
       "regex": "^Ultron is Unstoppable during his ultimate\\. Each hit deals (\\d+(?:\\.\\d+)?) additional damage to Bonus Health\\.?$",
       "ko": "울트론은 궁극기 사용 중 저지 불가 상태가 됩니다. 공격이 적중할 때마다 추가 체력에 $1의 추가 피해를 줍니다.",
       "ja": "ウルトロンはアルティメット発動中、妨害無効になります。攻撃が命中するたびに、ボーナス体力に$1の追加ダメージを与えます。"
+    }
+  ],
+  "label_patterns": [
+    {
+      "regex": "^Crosshair Spread Radius\\(at (\\d+(?:\\.\\d+)?)m\\)\\.?$",
+      "ko": "조준선 탄퍼짐 반경 ($1m 기준)",
+      "ja": "照準拡散半径（$1m 地点）"
+    },
+    {
+      "regex": "^Crosshair Spread Radius \\(at (\\d+(?:\\.\\d+)?)m\\)\\.?$",
+      "ko": "조준선 탄퍼짐 반경 ($1m 기준)",
+      "ja": "照準拡散半径（$1m 地点）"
+    },
+    {
+      "regex": "^Shooting Damage after Demonic Energy exceeds (\\d+(?:\\.\\d+)?)%\\.?$",
+      "ko": "악마 에너지 $1% 초과 시 사격 데미지",
+      "ja": "悪魔エネルギー$1%超過時の射撃ダメージ"
+    },
+    {
+      "regex": "^Shooting Interval after Demonic Energy exceeds (\\d+(?:\\.\\d+)?)%\\.?$",
+      "ko": "악마 에너지 $1% 초과 시 사격 간격",
+      "ja": "悪魔エネルギー$1%超過時の射撃間隔"
+    },
+    {
+      "regex": "^Sphere Radius after Demonic Energy exceeds (\\d+(?:\\.\\d+)?)%\\.?$",
+      "ko": "악마 에너지 $1% 초과 시 구체 반경",
+      "ja": "悪魔エネルギー$1%超過時の球体半径"
+    },
+    {
+      "regex": "^First (\\d+(?:\\.\\d+)?) Rounds Damage\\.?$",
+      "ko": "첫 $1발 데미지",
+      "ja": "最初の$1 発のダメージ"
+    },
+    {
+      "regex": "^Damage \\((\\d+(?:\\.\\d+)?)–(\\d+(?:\\.\\d+)?) Crystals\\)\\.?$",
+      "ko": "피해량 (혈정 $1~$2개)",
+      "ja": "ダメージ（結晶$1～$2個）"
+    },
+    {
+      "regex": "^Damage \\((\\d+(?:\\.\\d+)?)\\+ Crystals\\)\\.?$",
+      "ko": "피해량 (혈정 $1개 이상)",
+      "ja": "ダメージ（結晶$1個以上）"
+    },
+    {
+      "regex": "^Special Effect\\s*(\\d+)$",
+      "ko": "특수 효과 $1",
+      "ja": "特殊効果 $1"
+    },
+    {
+      "regex": "^Special Mechanic\\s*(\\d+)$",
+      "ko": "특수 메커니즘 $1",
+      "ja": "特殊メカニズム $1"
+    },
+    {
+      "regex": "^(\\d+)(?:st|nd|rd|th) Claw Strike Damage$",
+      "ko": "$1타 발톱 공격 데미지",
+      "ja": "$1段目の爪攻撃ダメージ"
+    },
+    {
+      "regex": "^(\\d+)(?:st|nd|rd|th) & (\\d+)(?:st|nd|rd|th) Spell Field Damage$",
+      "ko": "$1·$2차 장판 데미지",
+      "ja": "$1・$2段目のフィールドダメージ"
     }
   ]
 }

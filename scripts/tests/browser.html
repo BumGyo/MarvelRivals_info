@@ -1,0 +1,134 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Marvel Rivals UI regression</title>
+<style>iframe{position:absolute;left:-2400px;border:0}pre{white-space:pre-wrap}</style>
+<pre id="results">Running…</pre>
+<iframe width="390" height="760" src="../../index.html#hero=%"></iframe>
+<script>
+'use strict';
+const report = document.querySelector('pre');
+const frame = document.querySelector('iframe');
+const w = frame.contentWindow;
+const doc = () => frame.contentDocument;
+const $ = selector => doc().querySelector(selector);
+const all = selector => [...doc().querySelectorAll(selector)];
+const click = selector => $(selector).click();
+const delay = ms => new Promise(r => setTimeout(r, ms));
+const log = text => report.textContent += '\n' + text;
+function check(condition, text) { if (!condition) throw Error(text); }
+async function until(test, label) {
+  for (let i=0; i<400; i++) {
+    if (test()) return;
+    await delay(25);
+  }
+  throw Error('Timeout ' + label + ' ' + $('#load-status')?.textContent);
+}
+async function close() {
+  click('#modal-close-btn');
+  await until(() => !w.location.hash && !$('.modal-overlay.open'), 'close');
+  await delay(45);
+}
+const enter = text => {
+  $('#hero-search-input').value = text;
+  $('#hero-search-input').dispatchEvent(new w.Event('input'));
+};
+async function open(name) {
+  const card = all('.hero-card').find(c => c.querySelector('.hero-name-sub').textContent === name ||
+    c.querySelector('.hero-name-primary').textContent === name);
+  check(card, 'missing card ' + name);
+  card.querySelector('.open-hero').click();
+  await until(() => $('#hero-modal.open'), name);
+  return card;
+}
+async function run() {
+  check(['localhost','127.0.0.1','[::1]'].includes(location.hostname), 'Use a local test server');
+  await until(() => $('.hero-card'), 'bootstrap');
+  const count = all('.hero-card').length;
+  check(count >= 55 && !w.location.hash, 'invalid initial hash');
+  const original = w.localStorage.getItem('mr_db_lang');
+  const previous = w.localStorage.getItem('mr_db_favorites');
+  try {
+    click('#lang-btn-ko');
+    const first = $('.hero-card');
+    const saved = first.querySelector('.favorite-btn');
+    if (saved.getAttribute('aria-pressed') !== 'true') saved.click();
+    click('#favorites');
+    check($('.hero-card') === first && saved.textContent === '★', 'favorites');
+    click('#favorites');
+    click('#changed');
+    check(all('.hero-card').length > 0 && all('.hero-card').length === all('.patch-badge').length, 'patch filter');
+    click('.open-hero');
+    await until(() => $('#hero-modal.open'), 'patch details');
+    check(!$('#patch-details').hidden && $('.patch-row'), 'changed hero patch details');
+    await close();
+    click('#changed');
+    enter('ironman');
+    check($('.hero-name-sub').textContent === 'IRON MAN', 'rank');
+    enter('ㅅㅍㅇㄷㅁ');
+    check($('.hero-name-sub').textContent === 'SPIDER-MAN', 'initial consonants');
+    enter('karmic revival');
+    await until(() => $('.hero-name-sub')?.textContent === 'ADAM WARLOCK', 'ability search');
+    enter('');
+    check(first === $('.hero-card'), 'DOM reuse');
+    log('PASS bootstrap, malformed link, favorites, filters, ranked search and DOM reuse');
+    const issues = [];
+    for (const width of [320,375,390,430,768,1024]) {
+      frame.width = width;
+      for (const lang of ['ko','ja','en']) {
+        click('#lang-btn-' + lang);
+        const overflow = el => el.scrollWidth > el.clientWidth + 1;
+        const n = all('.hero-card').filter(overflow).length;
+        if (n || overflow(doc().documentElement)) issues.push([width,lang,'cards',n]);
+        await open('HULK');
+        if (overflow($('#modal-base-stats')) || overflow($('.modal-header'))) issues.push([width,lang,'Hulk']);
+        check($('.hero-form-btn.active').dataset.formIdx === '1', 'Hulk default form');
+        click('.hero-form-btn');
+        check(doc().activeElement === $('.hero-form-btn.active'), 'form focus');
+        await close();
+      }
+    }
+    check(!issues.length, JSON.stringify(issues));
+    log('PASS 18 layouts × roster and Hulk stats');
+    frame.width = 390;
+    click('#lang-btn-ko');
+    const card = await open('BLADE');
+    const length = w.history.length;
+    const skill = all('.skill-select-item')[1];
+    skill.focus();
+    skill.click();
+    check(doc().activeElement === skill && w.location.hash.includes('skill='), 'skill focus and link');
+    click('#tab-btn-teamups');
+    click('[data-loadout="2"]');
+    check(w.location.hash.includes('loadout=2') && all('.teamup-card').length === 2, 'teamups');
+    const link = w.location.hash;
+    click('#tab-btn-skills');
+    const last = all('.skill-select-item').at(-1);
+    last.focus();
+    const tab = new w.KeyboardEvent('keydown',{key:'Tab',bubbles:true,cancelable:true});
+    last.dispatchEvent(tab);
+    check(tab.defaultPrevented && doc().activeElement === $('#modal-close-btn'), 'focus trap');
+    await close();
+    check(w.history.length === length && doc().activeElement === card.querySelector('.open-hero'), 'history/focus restore');
+    w.location.hash = link;
+    await until(() => $('.loadout-btn.active')?.dataset.loadout === '2' && $('#hero-modal.open'), 'teamup deep link');
+    await close();
+    await open('DEADPOOL (DUELIST)');
+    click('#skill-upgrade-star-btn');
+    const upgraded = w.location.hash;
+    check(upgraded.includes('upgrade=1') && doc().activeElement === $('#skill-upgrade-star-btn'), 'upgrade focus');
+    await close();
+    w.location.hash = upgraded;
+    await until(() => $('#hero-modal.open') && $('#skill-upgrade-star-btn.active'), 'upgrade deep link');
+    await close();
+    log('PASS keyboard, history, team-up and upgrade deep links');
+    report.dataset.result = 'passed';
+    log('ALL PASSED');
+  } finally {
+    for (const [key, value] of [['mr_db_lang',original],['mr_db_favorites',previous]]) {
+      if (value === null) w.localStorage.removeItem(key);
+      else w.localStorage.setItem(key,value);
+    }
+  }
+}
+run().catch(error => { report.dataset.result = 'failed'; log(error.stack || error); });
+</script>

@@ -34,6 +34,7 @@ def build_unified():
         "stat_labels": clean_labels,
         "stat_values": stats.get("values", {}),
         "stat_patterns": stats.get("patterns", []),
+        "label_patterns": stats.get("label_patterns", []),
     }
 
     with open(OUT_PATH, "w", encoding="utf-8") as f:

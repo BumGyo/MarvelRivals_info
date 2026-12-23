@@ -25,123 +25,66 @@ BASE_URL = "https://www.marvelrivals.com/heroes/index.html?heroId=0"
 HERO_NAMES = {
     "DRACULA": {"ko": "드라큘라", "ja": "ドラキュラ"},
     "NIGHTCRAWLER": {"ko": "나이트크롤러", "ja": "ナイトクローラー"},
-    "Nightcrawler": {"ko": "나이트크롤러", "ja": "ナイトクローラー"},
-    "The Hood": {"ko": "더 후드", "ja": "ザ・フッド"},
     "THE HOOD": {"ko": "더 후드", "ja": "ザ・フッド"},
-    "Jubilation Lee": {"ko": "쥬빌리", "ja": "ジュビリー"},
-    "Jubilee": {"ko": "쥬빌리", "ja": "ジュビリー"},
+    "JUBILATION LEE": {"ko": "쥬빌리", "ja": "ジュビリー"},
     "JUBILEE": {"ko": "쥬빌리", "ja": "ジュビリー"},
-    "Cyclops": {"ko": "사이클롭스", "ja": "サイクロップス"},
     "CYCLOPS": {"ko": "사이클롭스", "ja": "サイクロップス"},
     "DEVIL DINOSAUR": {"ko": "데빌 다이노소어", "ja": "デビル・ダイナソー"},
-    "Devil Dinosaur": {"ko": "데빌 다이노소어", "ja": "デビル・ダイナソー"},
     "BLACK CAT": {"ko": "블랙 캣", "ja": "ブラックキャット"},
-    "Black Cat": {"ko": "블랙 캣", "ja": "ブラックキャット"},
     "IRON MAN": {"ko": "아이언맨", "ja": "アイアンマン"},
-    "Iron Man": {"ko": "아이언맨", "ja": "아이언맨"},
     "HULK": {"ko": "헐크", "ja": "ハルク"},
-    "Hulk": {"ko": "헐크", "ja": "ハルク"},
     "SPIDER-MAN": {"ko": "스파이더맨", "ja": "スパイダーマン"},
-    "Spider-Man": {"ko": "스파이더맨", "ja": "スパイダーマン"},
     "THE PUNISHER": {"ko": "더 퍼니셔", "ja": "パニッシャー"},
-    "The Punisher": {"ko": "더 퍼니셔", "ja": "パニッシャー"},
     "PUNISHER": {"ko": "더 퍼니셔", "ja": "パニッシャー"},
     "THOR": {"ko": "토르", "ja": "ソー"},
-    "Thor": {"ko": "토르", "ja": "ソー"},
     "STORM": {"ko": "스톰", "ja": "ストーム"},
-    "Storm": {"ko": "스톰", "ja": "ストーム"},
     "MAGNETO": {"ko": "매그니토", "ja": "マグニートー"},
-    "Magneto": {"ko": "매그니토", "ja": "マグニートー"},
     "SCARLET WITCH": {"ko": "스칼렛 위치", "ja": "スカーレット・ウィッチ"},
-    "Scarlet Witch": {"ko": "스칼렛 위치", "ja": "スカーレット・ウィッチ"},
     "LOKI": {"ko": "로키", "ja": "ロキ"},
-    "Loki": {"ko": "로키", "ja": "ロキ"},
     "DOCTOR STRANGE": {"ko": "닥터 스트레인지", "ja": "ドクター・ストレンジ"},
-    "Doctor Strange": {"ko": "닥터 스트레인지", "ja": "ドクター・ストレンジ"},
     "VENOM": {"ko": "베놈", "ja": "ヴェノム"},
-    "Venom": {"ko": "베놈", "ja": "ヴェノム"},
     "GROOT": {"ko": "그루트", "ja": "グルート"},
-    "Groot": {"ko": "그루트", "ja": "グルート"},
     "ROCKET RACCOON": {"ko": "로켓 라쿤", "ja": "ロケット・ラクーン"},
-    "Rocket Raccoon": {"ko": "로켓 라쿤", "ja": "ロケット・ラクーン"},
     "STAR-LORD": {"ko": "스타로드", "ja": "スター・ロード"},
-    "Star-Lord": {"ko": "스타로드", "ja": "スター・ロード"},
-    "Peni Parker": {"ko": "페니 파커", "ja": "ペニ・パーカー"},
     "PENI PARKER": {"ko": "페니 파커", "ja": "ペニ・パーカー"},
     "MANTIS": {"ko": "맨티스", "ja": "マンティス"},
-    "Mantis": {"ko": "맨티스", "ja": "マンティス"},
     "LUNA SNOW": {"ko": "루나 스노우", "ja": "ルナ・スノー"},
-    "Luna Snow": {"ko": "루나 스노우", "ja": "ルナ・スノー"},
     "MAGIK": {"ko": "매직", "ja": "マジック"},
-    "Magik": {"ko": "매직", "ja": "マジック"},
     "NAMOR": {"ko": "네이머", "ja": "ネイモア"},
-    "Namor": {"ko": "네이머", "ja": "ネイモア"},
     "BLACK PANTHER": {"ko": "블랙 팬서", "ja": "ブラックパンサー"},
-    "Black Panther": {"ko": "블랙 팬서", "ja": "ブラックパンサー"},
     "HELA": {"ko": "헬라", "ja": "ヘラ"},
-    "Hela": {"ko": "헬라", "ja": "ヘラ"},
     "JEFF THE LAND SHARK": {"ko": "제프 더 랜드 샤크", "ja": "ジェフ・ザ・ランド・シャーク"},
-    "Jeff the Land Shark": {"ko": "제프 더 랜드 샤크", "ja": "ジェフ・ザ・ランド・シャーク"},
     "ADAM WARLOCK": {"ko": "아담 워록", "ja": "アダム・ウォーロック"},
-    "Adam Warlock": {"ko": "아담 워록", "ja": "アダム・ウォーロック"},
     "CAPTAIN AMERICA": {"ko": "캡틴 아메리카", "ja": "キャプテン・アメリカ"},
-    "Captain America": {"ko": "캡틴 아메리카", "ja": "キャプテン・アメリカ"},
     "WINTER SOLDIER": {"ko": "윈터 솔져", "ja": "ウィンター・ソルジャー"},
-    "Winter Soldier": {"ko": "윈터 솔져", "ja": "ウィンター・ソルジャー"},
     "HAWKEYE": {"ko": "호크아이", "ja": "ホークアイ"},
-    "Hawkeye": {"ko": "호크아이", "ja": "ホークアイ"},
     "CLOAK & DAGGER": {"ko": "클록 & 대거", "ja": "クローク＆ダガー"},
-    "Cloak & Dagger": {"ko": "클록 & 대거", "ja": "クローク＆ダガー"},
     "IRON FIST": {"ko": "아이언 피스트", "ja": "アイアン・フィスト"},
-    "Iron Fist": {"ko": "아이언 피스트", "ja": "アイアン・フィスト"},
     "MISTER FANTASTIC": {"ko": "미스터 판타스틱", "ja": "ミスター・ファンタスティック"},
-    "Mister Fantastic": {"ko": "미스터 판타스틱", "ja": "ミスター・ファンタスティック"},
     "INVISIBLE WOMAN": {"ko": "인비저블 우먼", "ja": "インビジブル・ウーマン"},
-    "Invisible Woman": {"ko": "인비저블 우먼", "ja": "インビジブル・ウーマン"},
     "HUMAN TORCH": {"ko": "휴먼 토치", "ja": "ヒューマン・トーチ"},
-    "Human Torch": {"ko": "휴먼 토치", "ja": "ヒューマン・トーチ"},
     "THE THING": {"ko": "더 씽", "ja": "ザ・シング"},
-    "The Thing": {"ko": "더 씽", "ja": "ザ・シング"},
     "MOON KNIGHT": {"ko": "문나이트", "ja": "ムーンナイト"},
-    "Moon Knight": {"ko": "문나이트", "ja": "ムーンナイト"},
     "PSYLOCKE": {"ko": "사일록", "ja": "サイロック"},
-    "Psylocke": {"ko": "사일록", "ja": "サイロック"},
     "WOLVERINE": {"ko": "울버린", "ja": "ウルヴァリン"},
-    "Wolverine": {"ko": "울버린", "ja": "ウルヴァリン"},
     "SQUIRREL GIRL": {"ko": "스쿼럴 걸", "ja": "スクイレル・ガール"},
-    "Squirrel Girl": {"ko": "스쿼럴 걸", "ja": "スクイレル・ガール"},
     "BLADE": {"ko": "블레이드", "ja": "ブレイド"},
-    "Blade": {"ko": "블레이드", "ja": "ブレイド"},
     "PHOENIX": {"ko": "피닉스", "ja": "フェニックス"},
-    "Phoenix": {"ko": "피닉스", "ja": "フェニックス"},
-    "Jean Grey": {"ko": "피닉스", "ja": "フェニックス"},
+    "JEAN GREY": {"ko": "피닉스", "ja": "フェニックス"},
     "EMMA FROST": {"ko": "엠마 프로스트", "ja": "エマ・フロスト"},
-    "Emma Frost": {"ko": "엠마 프로스트", "ja": "エマ・フロスト"},
     "ROGUE": {"ko": "로그", "ja": "ローグ"},
-    "Rogue": {"ko": "로그", "ja": "ローグ"},
     "GAMBIT": {"ko": "갬빗", "ja": "ガンビット"},
-    "Gambit": {"ko": "갬빗", "ja": "ガンビット"},
     "ULTRON": {"ko": "울트론", "ja": "ウルトロン"},
-    "Ultron": {"ko": "울트론", "ja": "ウルトロン"},
     "BLACK WIDOW": {"ko": "블랙 위도우", "ja": "ブラック・ウィドウ"},
-    "Black Widow": {"ko": "블랙 위도우", "ja": "ブラック・ウィドウ"},
     "DEADPOOL": {"ko": "데드풀", "ja": "デッドプール"},
-    "Deadpool": {"ko": "데드풀", "ja": "デッドプール"},
     "ANGELA": {"ko": "안젤라", "ja": "アンジェラ"},
-    "Angela": {"ko": "안젤라", "ja": "アンジェラ"},
-    "White Fox": {"ko": "화이트 폭스", "ja": "ホワイト・フォックス"},
     "WHITE FOX": {"ko": "화이트 폭스", "ja": "ホワイト・フォックス"},
-    "Elsa Bloodstone": {"ko": "엘사 블러드스톤", "ja": "エルサ・ブラッドストーン"},
     "ELSA BLOODSTONE": {"ko": "엘사 블러드스톤", "ja": "エルサ・ブラッドストーン"},
-    "Daredevil": {"ko": "데어데블", "ja": "デアデビル"},
     "DAREDEVIL": {"ko": "데어데블", "ja": "デアデビル"},
-    "Gorr the God Butcher": {"ko": "고르", "ja": "ゴア"},
     "GORR THE GOD BUTCHER": {"ko": "고르", "ja": "ゴア"},
-    "Gorr": {"ko": "고르", "ja": "ゴア"},
-    "GORR": {"ko": "고르", "ja": "ゴア"}
+    "GORR": {"ko": "고르", "ja": "ゴア"},
 }
-# Fix typo if any
-HERO_NAMES["Iron Man"] = {"ko": "아이언맨", "ja": "アイアンマン"}
+HERO_KEYS = sorted(HERO_NAMES, key=lambda name: (-len(name), name))
 
 ROLE_TRANSLATIONS = {
     "VANGUARD": {"en": "Vanguard", "ko": "뱅가드 (돌격)", "ja": "ヴァンガード (タンク)"},
@@ -248,11 +191,8 @@ def resolve_hero_names(raw_name):
     norm = unescape(raw_name).replace("\xa0", " ").strip()
     if norm.upper() in ["CLOAK&DAGGER", "CLOAK & DAGGER"]:
         return "CLOAK & DAGGER", HERO_NAMES["CLOAK & DAGGER"]
-    if norm in HERO_NAMES:
-        return norm, HERO_NAMES[norm]
-    for k, v in HERO_NAMES.items():
-        if k.lower() == norm.lower():
-            return norm, v
+    if norm.upper() in HERO_NAMES:
+        return norm.upper(), HERO_NAMES[norm.upper()]
     return norm, {"ko": norm, "ja": norm}
 
 
@@ -312,22 +252,18 @@ def extract_partner_name(desc, self_name=""):
     )
     if m:
         cand = m.group(1).strip()
-        for h_key in HERO_NAMES:
-            if h_key.lower() == cand.lower():
-                return h_key
-        return cand
+        return cand.upper() if cand.upper() in HERO_NAMES else cand
 
     # Fallback: scan Enhanced Effect text for any known hero name (longest first, excluding self)
     self_upper = (self_name or "").upper()
-    sorted_candidates = sorted(set(HERO_NAMES.keys()), key=len, reverse=True)
-    for h_key in sorted_candidates:
+    for h_key in HERO_KEYS:
         if h_key.upper() == self_upper:
             continue
         if self_upper == "PHOENIX" and h_key.upper() == "JEAN GREY":
             continue
         pattern = r"(?<![A-Za-z])" + re.escape(h_key) + r"(?![A-Za-z])"
         if re.search(pattern, enh_part, re.IGNORECASE):
-            return "Phoenix" if h_key.lower() == "jean grey" else h_key
+            return "PHOENIX" if h_key == "JEAN GREY" else h_key
     return ""
 
 
@@ -559,8 +495,7 @@ def parse_hero_page(hero):
                         v = sub_tds[1].get_text().strip()
                         if k and k != "占位空格":
                             row_stats[k] = normalize_stat_value(k, v)
-            if row_stats:
-                type0_rows.append({"name": name_txt, "avatar": img_src, "stats": row_stats})
+            type0_rows.append({"index": len(type0_rows), "name": name_txt, "avatar": img_src, "stats": row_stats})
             continue
 
         # Skip deprecated pre-Season-9 legacy team-up rows (hidden by official NetEase frontend)
@@ -643,7 +578,7 @@ def parse_hero_page(hero):
             base_stats = dict(r_stats)
             break
     if not base_stats and type0_rows:
-        base_stats = dict(type0_rows[0]["stats"])
+        base_stats = next((dict(r["stats"]) for r in type0_rows if r["stats"].get("Health")), {})
 
     if "Movement Mode" not in base_stats:
         base_stats["Movement Mode"] = "Flight" if h_title in ("IRON MAN", "STORM", "HUMAN TORCH", "ULTRON") else "Ground"
@@ -727,7 +662,7 @@ def parse_static_hero(hero, html):
             label = smart_label_case(raw_label)
             val = s.get("value", "")
             unit = s.get("unit", "")
-            if val and unit and not str(val).endswith(str(unit)):
+            if val not in (None, "") and unit and not str(val).endswith(str(unit)):
                 val = f"{val}{unit}"
             entries.append([label, normalize_stat_value(label, val)])
         return trim_trailing_headers(entries)
@@ -753,7 +688,7 @@ def parse_static_hero(hero, html):
         s_type = 1 if skill.get("type") == "normal" else 2
         skills.append({
             "type": s_type,
-            "form_index": skill.get("variantIndex", 0),
+            "form_index": int(skill.get("variantIndex") or 0),
             "key": norm_key,
             "key_trans": KEY_TRANSLATIONS.get(norm_key, {"ko": norm_key, "ja": norm_key}),
             "name": s_name,
@@ -792,14 +727,13 @@ def parse_static_hero(hero, html):
 
     variants = data.get("variants", [])
     raw_forms = []
-    for v in variants:
-        v_stats = build_base_stats_dict(v.get("stats", []))
-        if v_stats:
-            raw_forms.append({
-                "name": unescape(v.get("name", "")).strip(),
-                "avatar": v.get("icon") or v.get("avatar") or "",
-                "stats": v_stats,
-            })
+    for index, v in enumerate(variants):
+        raw_forms.append({
+            "index": int(v.get("variantIndex", index)),
+            "name": unescape(v.get("name", "")).strip(),
+            "avatar": v.get("icon") or v.get("avatar") or "",
+            "stats": build_base_stats_dict(v.get("stats", [])),
+        })
 
     base_stats = {}
     h_title = hero["title"].upper()
@@ -809,7 +743,7 @@ def parse_static_hero(hero, html):
             base_stats = dict(rf["stats"])
             break
     if not base_stats and raw_forms:
-        base_stats = dict(raw_forms[0]["stats"])
+        base_stats = next((dict(r["stats"]) for r in raw_forms if r["stats"].get("Health")), {})
     base_stats.setdefault("Movement Mode", "Flight" if name.upper() in ("IRON MAN", "STORM", "HUMAN TORCH", "ULTRON") else "Ground")
 
     return {
@@ -871,9 +805,12 @@ def main():
         missing = previous_ids - current_ids
         if missing:
             raise RuntimeError(f"[ABORT] Previously published hero IDs missing: {sorted(missing)}. Preserving current heroes.json.")
-    with open(heroes_file, "w", encoding="utf-8") as f:
+    # Keep the published snapshot intact until post-processing succeeds.
+    raw_path = os.path.join(data_dir, "heroes.raw.json")
+    with open(raw_path + ".tmp", "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
-    print(f"\n[DONE] Saved {len(results)} heroes into {heroes_file}")
+    os.replace(raw_path + ".tmp", raw_path)
+    print(f"\n[DONE] Saved {len(results)} heroes into {raw_path}")
 
 
 if __name__ == "__main__":

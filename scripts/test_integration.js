@@ -44,7 +44,8 @@ const requiredIds = [
   'heroes-count', 'hero-grid', 'hero-modal', 'modal-container', 'modal-hero-avatar', 'modal-hero-name',
   'modal-hero-subname', 'modal-base-stats', 'modal-close-btn', 'tab-btn-skills', 'tab-btn-teamups',
   'view-skills', 'view-teamups', 'hero-forms-bar', 'skill-selector-list', 'skill-detail-display',
-  'loadout-selector', 'teamup-columns', 'dev-modal', 'dev-modal-close-btn'
+  'loadout-selector', 'teamup-columns', 'dev-modal', 'dev-modal-close-btn',
+  'share-link', 'patch-details', 'changed', 'favorites', 'load-status'
 ];
 
 const missingIds = requiredIds.filter(id => !html.includes(`id="${id}"`));
@@ -54,14 +55,66 @@ if (missingIds.length > 0) {
 }
 console.log(`✓ All ${requiredIds.length} required interactive element IDs verified in index.html.`);
 
-// 3. Verify app.js syntax
-try {
-  const appCode = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
-  new Function(appCode);
-  console.log('✓ app.js syntax is valid.');
-} catch (e) {
-  console.error('app.js syntax error:', e);
-  process.exit(1);
+// Verify the exact artifact the browser requests, including cache keys.
+const assert = require('node:assert/strict');
+const vm = require('node:vm');
+const { digest } = require('./build_site');
+const lookup = require('../js/translation-engine').stats(trans);
+const read = p => fs.readFileSync(path.join(ROOT,p),'utf8').replace(/\r\n/g, '\n');
+const roster = JSON.parse(read('data/roster.json'));
+const fields = JSON.parse(read('data/search.json'));
+assert.equal(roster.length, heroes.length);
+for (const name of ['roster','search','translations','patch','i18n']) {
+  assert.ok(html.includes('data-' + name + '="' + digest(read('data/' + name + '.json')) + '"'), name);
+}
+for (const file of ['app.js','styles.css','js/translation-engine.js','js/search.js','js/data-loader.js']) {
+  assert.ok(html.includes(file + '?v=' + digest(read(file))), 'Stale cache key ' + file);
+}
+for (const [i,hero] of heroes.entries()) {
+  const detail = read('data/heroes/' + hero.id + '.json');
+  assert.deepEqual(JSON.parse(detail), hero);
+  assert.equal(roster[i].id, hero.id);
+  assert.equal(roster[i].version, digest(detail));
+  assert.deepEqual(fields[hero.id], require('../js/search').fields(hero, lookup));
 }
 
-console.log('\n[SUCCESS] All frontend code and asset integrity checks PASSED!');
+// Execute actual startup with storage disabled. Browser layout is tested separately.
+async function bootstrap() {
+  const nodes = new Map(), requests = [];
+  function element() {
+    return {
+      classList: {toggle(){}, contains(){return false;}}, children: [], dataset: {},
+      setAttribute(){}, getAttribute(){return null;}, addEventListener(){},
+      querySelector(){return element();}, insertBefore(node){this.children.push(node);}
+    };
+  }
+  const document = {
+    readyState:'complete', documentElement:{}, addEventListener(){},
+    querySelector:element, querySelectorAll:()=>[],
+    createElement:()=>({content:{firstElementChild:element()}}),
+    getElementById(id) {
+      assert.ok(html.includes('id="' + id + '"'), id);
+      if (!nodes.has(id)) nodes.set(id,element());
+      return nodes.get(id);
+    }
+  };
+  const errors = [];
+  const context = vm.createContext({
+    document, window:{addEventListener(){}}, URLSearchParams, location:{hash:''},
+    console:{ error(...args){errors.push(args.join(' '));} },
+    fetch:async url => {
+      const name = url.split('?')[0];
+      requests.push(name);
+      return {ok:true, json:async()=>JSON.parse(read(name))};
+    }
+  });
+  for (const [,src] of html.matchAll(/<script src="([^"?]+)\?v=/g)) {
+    vm.runInContext(read(src), context, {filename:src,timeout:3000});
+  }
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.deepEqual(errors,[]);
+  assert.equal(nodes.get('hero-grid').children.length, heroes.length);
+  assert.deepEqual(requests.sort(), ['data/i18n.json','data/patch.json','data/roster.json']);
+  console.log('Startup, generated files and asset versions passed.');
+}
+bootstrap().catch(error=>{console.error(error); process.exitCode=1;});

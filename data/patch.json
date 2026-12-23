@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-23",
+  "changed": {
+    "deadpool-duelist": [
+      {
+        "section": "DUAL DESERT EAGLES - DUELIST UPGRADED",
+        "label": "Beam Attack Interval",
+        "before": "2 rounds per second",
+        "after": "2.5 rounds per second"
+      }
+    ],
+    "1a68bjjit9agr": [
+      {
+        "section": "MONSTER-PIERCER",
+        "label": "Crosshair Spread Radius (at 10m)",
+        "before": "6m",
+        "after": "0.6m"
+      }
+    ],
+    "1zvubw4gcz9v9": [
+      {
+        "section": "TELEPATHIC PULSE",
+        "label": "Damage",
+        "before": "Damage increases with energy: 0 - 70/s, 99 - 110/s, full energy - 140/s",
+        "after": "Damage increases with energy: 0 - 75/s, 99.5 - 115/s, full energy - 145/s"
+      },
+      {
+        "section": "PSYCHIC SPEAR",
+        "label": "Maximum Distance",
+        "before": "24m",
+        "after": "25m"
+      }
+    ],
+    "0k4tfqxvuk48o": [
+      {
+        "section": "PIERCING ARROW",
+        "label": "Minimum Charge Time",
+        "before": "0.7s",
+        "after": null
+      },
+      {
+        "section": "PIERCING ARROW",
+        "label": "Projectile Speed",
+        "before": "140 - 210 m/s (Maximum speed is achieved after 0.9s of charging)",
+        "after": "140 - 210 m/s (Maximum speed is achieved after 0.7s of charging)"
+      },
+      {
+        "section": "PIERCING ARROW",
+        "label": "Damage",
+        "before": "28 - 70 (Maximum damage is achieved after 0.9s of charging)",
+        "after": "28 - 70 (Maximum damage is achieved after 0.7s of charging)"
+      },
+      {
+        "section": "BLAST ARROW",
+        "label": "Projectile Speed",
+        "before": "60 m/s",
+        "after": "48–60 m/s (Increases with charge time, reaching maximum speed after 0.9s at normal charge speed)"
+      },
+      {
+        "section": "BLAST ARROW",
+        "label": "Projectile Damage",
+        "before": "16",
+        "after": "8–16 per arrow (Increases with charge time, reaching maximum damage after 0.9s at normal charge speed)"
+      },
+      {
+        "section": "ARCHER'S FOCUS",
+        "label": "Bonus Damage",
+        "before": "0 - 90 (Maximum damage is achieved after 0.9s of aiming)",
+        "after": "0 - 90 (Maximum damage is achieved after 0.7s of aiming)"
+      },
+      {
+        "section": "PIERCING ARROW",
+        "label": "Full Charge Time",
+        "before": null,
+        "after": "0.7s"
+      }
+    ],
+    "26wbd16jct7y3": [
+      {
+        "section": "Hero Hulk · INCREDIBLE LEAP",
+        "label": "Minimum Charge Time",
+        "before": "0.4s",
+        "after": "Over 0.5s"
+      }
+    ],
+    "0y3irl675pm6t": [
+      {
+        "section": "FIRE CLUSTER",
+        "label": "Crosshair Spread Radius (at 10m)",
+        "before": "0.33m",
+        "after": "0.21m"
+      }
+    ],
+    "1d6lxkihe5j49": [
+      {
+        "section": "MYSTICAL MISSILE",
+        "label": "Damage Falloff",
+        "before": "Falloff begins at 0.5m, decreasing to 80% at 2.5m",
+        "after": "Falloff begins at 0.5m, decreasing to 80% at 3m"
+      }
+    ],
+    "28nlw6cpjo8pz": [
+      {
+        "section": "Team-Up 1 · CHAIN OF CYTTORAK · base",
+        "label": "Slow Rate",
+        "before": "Begins at 0%, growing to 40% at 5m",
+        "after": "Begins at 10%, growing to 40% at 5m"
+      },
+      {
+        "section": "Team-Up 2 · VOID PENTAGRAM · base",
+        "label": "Hellfire Trail Energy Refund",
+        "before": "0.5",
+        "after": "0.35"
+      }
+    ],
+    "0n19dqb03eafq": [
+      {
+        "section": "MOON BLADE",
+        "label": "Damage Falloff per Bounce",
+        "before": "-30%",
+        "after": "-20%"
+      }
+    ],
+    "0lnmr1uivtdwz": [
+      {
+        "section": "",
+        "label": "Health",
+        "before": "250",
+        "after": "150+100 Regenerative Shield"
+      }
+    ],
+    "2oorwtc594su0": [
+      {
+        "section": "SQUIRREL BLOCKADE",
+        "label": "Description",
+        "before": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. Upon hitting, create an acorn rain centered on the enemy's current position, continuously damaging and Slowing enemies within the area",
+        "after": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. An Acorn Rain then forms centered on the target, dealing continuous damage to enemies in the area and inflicting a Slow effect.",
+        "beforeText": {
+          "ko": "도토리를 발사해 다람쥐 경비대를 풀어 첫 번째로 적중한 적을 속박(Imprison)합니다. 적중 시 해당 적 위치를 중심으로 도토리 비를 내려 범위 내 적들에게 지속 피해와 감속을 부여합니다.",
+          "ja": "どんぐりを放ってリス親衛隊を呼び出し、最初に命中した敵を拘束する。命中地点を中心にどんぐりの雨を降らせ、範囲内の敵に継続ダメージと鈍足を付与する。"
+        },
+        "afterText": {
+          "ko": "도토리를 발사해 다람쥐 경비대를 소환하고 처음 적중한 적을 가둡니다. 이어서 대상 주변에 도토리 비를 내려 범위 내 적에게 지속 피해를 주고 감속시킵니다.",
+          "ja": "ドングリを放ってリス警備隊を呼び出し、最初に命中した敵を閉じ込める。続いてその敵を中心にドングリの雨を降らせ、範囲内の敵に継続ダメージを与えて減速させる。"
+        }
+      },
+      {
+        "section": "TAIL BOUNCE",
+        "label": "Description",
+        "before": "Rocket upwards with a bounce of her tail, gaining 25 Bonus Health upon activation",
+        "after": "Rocket upwards with a bounce of her tail, gaining one-time Bonus Health.",
+        "beforeText": {
+          "ko": "꼬리의 반동으로 공중으로 높이 솟구쳐 오르며, 발동 시 25의 추가 체력을 획득합니다.",
+          "ja": "尻尾の反動で上空へ勢いよく跳び上がり、発動時に25の追加HPを獲得する。"
+        },
+        "afterText": {
+          "ko": "꼬리의 반동으로 높이 뛰어오르며 추가 체력을 한 번 얻습니다.",
+          "ja": "尻尾の反動で高く跳び上がり、ボーナス体力を一度だけ得る。"
+        }
+      },
+      {
+        "section": "MAMMAL BOND",
+        "label": "Description",
+        "before": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Upon activation, gain a 100% Attack Speed Boost for 5s. During this time, Burst Acorn projectile speed increases to 120 m/s, damage per acorn is 65% of normal, and projectiles are unaffected by gravity. This boost persists until its duration ends, even after using the refreshed ability",
+        "after": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Grants a brief Attack Speed Boost upon casting. During this state, projectile speed is increased, Burst Acorns damage is slightly reduced, and acorn gravity is removed.",
+        "beforeText": {
+          "ko": "폭발 도토리를 즉시 재장전하고 잠시 동안 스킬 1회를 쿨다운 없이 사용할 수 있습니다. 발동 시 5초간 공격 속도가 100% 증가하며, 이 동안 투사체 속도가 120 m/s로 빨라지고 무중력 직선 탄도가 되는 대신 발당 데미지는 기존의 65%로 조정됩니다. 강화 효과는 초기화 스킬 사용 후에도 지속 시간이 끝날 때까지 유지됩니다.",
+          "ja": "爆発どんぐりを即時リロードし、短時間内にアビリティを1回クールダウンなしで使用できる。発動時に5秒間攻撃速度が100%上昇し、弾速が120 m/sに増加して重力の影響を受けなくなる（1発あたりのダメージは通常の65%）。この強化はスキル使用後も持続終了まで維持される。"
+        },
+        "afterText": {
+          "ko": "폭발 도토리를 재장전하고, 짧은 시간 안에 한 번 재사용 대기시간 없이 스킬을 사용할 수 있습니다. 발동 시 잠시 공격 속도가 증가합니다. 이 상태에서는 폭발 도토리의 비행 속도가 빨라지고 피해량이 소폭 감소하며 중력의 영향을 받지 않습니다.",
+          "ja": "炸裂ドングリをリロードし、短時間に一度だけクールダウンなしでアビリティを使用できる。発動時に攻撃速度が一時的に上昇する。この間、炸裂ドングリの弾速が上がり、ダメージがわずかに低下し、重力の影響を受けなくなる。"
+        }
+      },
+      {
+        "section": "SQUIRREL BLOCKADE · Acorn Rain",
+        "label": "Spell Field Range",
+        "before": null,
+        "after": "5m radius cylindrical spell field"
+      },
+      {
+        "section": "SQUIRREL BLOCKADE · Acorn Rain",
+        "label": "Duration",
+        "before": null,
+        "after": "2s"
+      },
+      {
+        "section": "SQUIRREL BLOCKADE · Acorn Rain",
+        "label": "Spell Field Damage",
+        "before": null,
+        "after": "30/sec"
+      },
+      {
+        "section": "SQUIRREL BLOCKADE · Acorn Rain",
+        "label": "Slow Rate",
+        "before": null,
+        "after": "20%"
+      },
+      {
+        "section": "TAIL BOUNCE",
+        "label": "Bonus Health",
+        "before": null,
+        "after": "25"
+      },
+      {
+        "section": "TAIL BOUNCE",
+        "label": "Max Bonus Health",
+        "before": null,
+        "after": "50"
+      },
+      {
+        "section": "TAIL BOUNCE",
+        "label": "Bonus Health Falloff",
+        "before": null,
+        "after": "Falloff begins at 5s and decreases by 10/s"
+      },
+      {
+        "section": "MAMMAL BOND · Attack Speed Boost",
+        "label": "Duration",
+        "before": null,
+        "after": "5s"
+      },
+      {
+        "section": "MAMMAL BOND · Attack Speed Boost",
+        "label": "Attack Speed Boost",
+        "before": null,
+        "after": "100%"
+      },
+      {
+        "section": "MAMMAL BOND · Attack Speed Boost",
+        "label": "Burst Acorn Fire Rate",
+        "before": null,
+        "after": "2.99 acorns per second"
+      },
+      {
+        "section": "MAMMAL BOND · Attack Speed Boost",
+        "label": "Burst Acorn Projectile Speed",
+        "before": null,
+        "after": "120 m/s"
+      },
+      {
+        "section": "MAMMAL BOND · Attack Speed Boost",
+        "label": "Burst Acorn Spell Field Damage",
+        "before": null,
+        "after": "61.75 (65% of normal)"
+      },
+      {
+        "section": "MAMMAL BOND · Attack Speed Boost",
+        "label": "Special Effect",
+        "before": null,
+        "after": "During this state, Burst Acorns travel in a straight line (unaffected by gravity) and cannot bounce. This boost persists until its duration ends, even after using the refreshed ability"
+      }
+    ]
+  }
+}

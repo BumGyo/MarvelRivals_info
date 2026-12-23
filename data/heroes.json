@@ -884,7 +884,7 @@
             },
             "name": "STEALTHY CATWALK",
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/skills/duelist-07_b303a28c.png",
-            "description": "Hold {Jump} to crawl up vertical surfaces",
+            "description": "Hold Jump to crawl up vertical surfaces",
             "stats": [],
             "description_trans": {
               "ko": "점프 키를 길게 눌러 수직 벽면을 기어오릅니다.",
@@ -1049,7 +1049,7 @@
             },
             "name": "STEALTHY CATWALK",
             "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/03kacngf2fr99/skills/duelist-16_bbabf2f9.png",
-            "description": "Hold {Jump} to crawl up vertical surfaces",
+            "description": "Hold Jump to crawl up vertical surfaces",
             "stats": [],
             "description_trans": {
               "ko": "점프 키를 길게 눌러 수직 벽면을 기어오릅니다.",
@@ -2206,8 +2206,8 @@
           ["Special Effect", "Allies within its path gain a 20% boost to Ultimate Energy charge efficiency"]
         ],
         "description_trans": {
-          "ko": "방패를 높이 들고 전방으로 길을 뚫으며 돌진합니다.",
-          "ja": "シールドを掲げて前方を切り開き突進する。"
+          "ko": "방패를 높이 들고 전진하며 자신과 경로상의 아군에게 지속적으로 추가 체력과 이동 속도 증가 효과를 부여합니다. 아군은 궁극기 충전 속도도 증가합니다. 효과가 지속되는 동안 살아 있는 전설과 선봉 돌진을 사용하면 적을 공중에 띄울 수 있습니다.",
+          "ja": "盾を高く掲げて道を切り開き、自分と進路上の味方に継続的にボーナス体力と移動速度上昇を付与する。味方のアルティメットのチャージも加速する。効果中にリビング・レジェンドとリーディング・ダッシュを使うと敵を打ち上げられる。"
         }
       },
       {
@@ -2420,7 +2420,7 @@
         "description": "Veil of Lightforce and Terror Cape are warped by hellfire energy, changing into Veil of Light and Veil of Darkness while retaining their original effects. Both veils knock back enemies hit along their path. After traveling a set distance, the veils halt in place. Enemy damage passing through the Veil of Light is weakened, while enemy healing passing through the Veil of Darkness suffers Healing Reduction.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
-          "en": "The Hood",
+          "en": "THE HOOD",
           "ko": "더 후드",
           "ja": "ザ・フッド"
         },
@@ -2436,8 +2436,8 @@
           ["Veil Range", "6m wide, 4.5m tall"]
         ],
         "description_trans": {
-          "ko": "빛의 장막(Veil of Lightforce)과 공포의 망토(Terror Cape)가 지옥불 에너지로 뒤틀려 고유 효과를 유지한 채 '빛의 장막'과 '어둠의 장막'으로 변경됩니다. 일정 거리를 이동한 장막은 제자리에 고정 정지하며, 빛의 장막을 통과하는 적의 공격 피해는 약화되고, 어둠의 장막을 통과하는 적의 치유량은 감소(치유 감소)합니다.",
-          "ja": "光の帳と恐怖のケープが地獄の炎で変異し、元の効果を保ちつつ『光の帳』と『闇の帳』へ変化する。一定距離を進むと停止し、光の帳を通過する敵の攻撃力は弱体化され、闇の帳を通過する敵の回復量は激減(回復阻害)する。"
+          "ko": "지옥불 에너지가 빛의 장막과 공포의 망토를 기존 효과가 유지되는 빛과 어둠의 장막으로 바꿉니다. 두 장막은 경로상의 적을 밀쳐내고 일정 거리를 이동한 뒤 멈춥니다. 빛의 장막을 통과하는 적의 공격은 피해량이, 어둠의 장막을 통과하는 적의 치유는 치유량이 감소합니다.",
+          "ja": "地獄の炎でライトフォース・ヴェールとテラー・ケープが元の効果を保ったまま光と闇のヴェールに変化する。両方のヴェールは進路上の敵を押し戻し、一定距離で停止する。光のヴェールを通る敵の攻撃はダメージが、闇のヴェールを通る敵の回復は回復量が減少する。"
         }
       },
       {
@@ -2449,7 +2449,7 @@
         "description": "When teaming up with The Hood, the width of both the Veil of Light and Veil of Darkness expands. Additionally, allies passing through the veils are empowered by hellfire energy, gaining Damage Boost for a duration.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
-          "en": "The Hood",
+          "en": "THE HOOD",
           "ko": "더 후드",
           "ja": "ザ・フッド"
         },
@@ -2917,7 +2917,7 @@
         ],
         "description_trans": {
           "ko": "지형에 부딪힌 후 주변 적을 유도 추적하는 회절 광선을 발사합니다. 시전 시 사이클롭스가 추가 체력을 얻습니다.",
-          "ja": "地形反射後に周囲の敵を自動追尾する回折光線を放つ。発動時にサイクロプスが追加空力を獲得する。"
+          "ja": "地形反射後に周囲の敵を自動追尾する回折光線を放つ。発動時にサイクロプスがボーナス体力を獲得する。"
         }
       },
       {
@@ -3197,8 +3197,8 @@
           ["Special Effect", "Enable Righteous Cross within 5 seconds after using this ability. Gain 30 Fury"]
         ],
         "description_trans": {
-          "ko": "와이어 갈고리를 발사합니다.",
-          "ja": "ワイヤー付きフックを射出する。"
+          "ko": "갈고리 와이어를 발사해 데어데블과 대상을 서로 끌어당깁니다. 동작이 끝나면 분노를 얻고 잠시 교차 심문을 사용할 수 있습니다.",
+          "ja": "ワイヤーフックを放ち、デアデビルと標的を互いに引き寄せる。動作が完了するとフューリーを獲得し、一時的にクロス・インテロゲーションが使用可能になる。"
         }
       },
       {
@@ -4113,8 +4113,8 @@
             ["Cooldown", "60s"]
           ],
           "description_trans": {
-            "ko": "멍하니 서 있지 마 돌머리야! 과제는 계속된다고. 속도 증가, 지속 치유, 공격력 증가 버프를 무료로 퍼준다! 내 지시대로 적들을 패면 슈퍼 스피드, 슈퍼 힐, 쿨다운 전체 초기화가 터진다!",
-            "ja": "突っ立ってんじゃねえ石頭！チャレンジは続行中だ。スピード、持続回復、攻撃力アップを大盤振る舞い！指示通りに敵を殴れば超加速と超回復、全クールダウンリセット発動だぜ！"
+            "ko": "멍하니 서 있지 마, 과제는 계속된다고! 추가 요금은 없어. 도전만 해도 이동 속도 증가, 지속 치유, 공격력 증가를 공짜로 줄게! 지시한 스킬로 적을 충분히 맞히면 슈퍼 스피드, 슈퍼 힐, 공격력 증가에 재사용 대기시간까지 전부 초기화! 힐링 팩터는 제외야. 반칙은 안 되지!",
+            "ja": "突っ立ってないで、チャレンジ続行だ！ 追加料金はなし。挑戦するだけで移動速度アップ、継続回復、ダメージアップをプレゼント！ 指定のアビリティを敵に十分当てれば、超加速、超回復、ダメージアップに加えてクールダウンも全部リセットだ！ ヒーリングファクターだけは対象外だぜ！"
           }
         },
         "description_trans": {
@@ -4999,7 +4999,7 @@
         ],
         "description_trans": {
           "ko": "연속으로 물어뜯어 입힌 피해를 추가 체력으로 전환합니다. 출혈 중인 적에게 추가 피해를 입힙니다.",
-          "ja": "怒涛の連続噛みつきを放ち、与ダメージを追加空力に変換する。出血中の敵には特効ダメージを与える。"
+          "ja": "怒涛の連続噛みつきを放ち、与ダメージをボーナス体力に変換する。出血中の敵には特効ダメージを与える。"
         }
       },
       {
@@ -5034,7 +5034,7 @@
         ],
         "description_trans": {
           "ko": "패시브: 적에게 출혈을 부여할 때마다 추가 체력을 획득합니다.",
-          "ja": "パッシブ: 敵に出血を付与するたびに追加空力を獲得する。"
+          "ja": "パッシブ: 敵に出血を付与するたびにボーナス体力を獲得する。"
         }
       }
     ],
@@ -5833,7 +5833,7 @@
         ],
         "description_trans": {
           "ko": "살아있는 탄환을 발사하여 착탄 시 분열 유도되며 적에게 유령 인장을 남깁니다. 표식 적중 시 이동 속도가 증가하며 보호막과 추가 체력에 추가 피해를 입힙니다.",
-          "ja": "生ける弾丸を放ち、着弾時に分裂して敵を追尾し印を刻む。印の敵への攻撃で加速し、シールドや追加空力に特効ダメージを与える。"
+          "ja": "生ける弾丸を放ち、着弾時に分裂して敵を追尾し印を刻む。印の敵への攻撃で加速し、シールドやボーナス体力に特効ダメージを与える。"
         }
       },
       {
@@ -5908,7 +5908,7 @@
         ],
         "description_trans": {
           "ko": "전방으로 돌진하여 추가 체력을 얻고 적을 띄운 뒤, 후방 반동 사격으로 적을 감속시키며 다음 사격을 강화합니다.",
-          "ja": "前方へ突進して追加空力を獲得し敵を打ち上げ、反動射撃で敵を減速させつつ次の射撃を強化する。"
+          "ja": "前方へ突進してボーナス体力を獲得し敵を打ち上げ、反動射撃で敵を減速させつつ次の射撃を強化する。"
         }
       },
       {
@@ -6281,7 +6281,7 @@
         "description": "Deals damage to the summoned Soul Crystal, which can be converted into Bonus Healthfor yourself.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "Mantis",
+          "en": "MANTIS",
           "ko": "맨티스",
           "ja": "マンティス"
         },
@@ -6307,7 +6307,7 @@
         "description": "When Emma Frost teams up with Mantis, shattering the Soul Crystalgrants a one-time Bonus Healthand reduces the cooldown of Mind Control.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/25xs3w66dq13a-1zvubw4gcz9v9/avatar_b1256625.png",
         "partner_name": {
-          "en": "Mantis",
+          "en": "MANTIS",
           "ko": "맨티스",
           "ja": "マンティス"
         },
@@ -6476,7 +6476,7 @@
         "description": "Twirl your firework-energy enhanced bo staff. The radiating firework sparks provide healing to nearby allies. Concurrently, the staff deals damage to close-range enemies, and the rapid spinning blocks incoming damage from most projectiles.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-solo/avatar_6861c0a0.png",
         "partner_name": {
-          "en": "Jubilee",
+          "en": "JUBILEE",
           "ko": "쥬빌리",
           "ja": "ジュビリー"
         },
@@ -6508,7 +6508,7 @@
         "description": "When teaming up with Jubilee, both Bayou Bashand Big Easy Impactgain an additional Continuous Healingaura.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-solo/avatar_6861c0a0.png",
         "partner_name": {
-          "en": "Jubilee",
+          "en": "JUBILEE",
           "ko": "쥬빌리",
           "ja": "ジュビリー"
         },
@@ -6659,8 +6659,8 @@
               ["Special Effect", "Within the duration, consume one stack of Sleight of Hand to use Bridge Boost and Purifying Pick-Up."]
             ],
             "description_trans": {
-              "ko": "손재주 스택을 소모하여 하트 카드를 뽑아 치유하고 힐링 하트 덱으로 전환합니다.",
-              "ja": "スタックを消費してハートのカードを具現化し、回復を行ってヒーリングハート・デッキへ切り替える。"
+              "ko": "손재주 스택을 소모해 하트 카드를 뽑아 치유하고 힐링 하트 덱으로 전환합니다.",
+              "ja": "手品スタックを消費してハートのカードを引き当て、回復を行いつつHealing Heartsデッキへと切り替える。"
             }
           },
           {
@@ -6679,8 +6679,8 @@
               ["Special Effect", "Within the duration, consume one stack of Sleight of Hand to use Explosive Trick and Bidding Barrage"]
             ],
             "description_trans": {
-              "ko": "손재주 스택을 소모하여 스페이드 카드를 뽑아 공격력을 높이고 브레이킹 스페이드 덱으로 전환합니다.",
-              "ja": "スタックを消費してスペードのカードを具現化し、攻撃力上昇を得てブレイキングスペード・デッキへ切り替える。"
+              "ko": "손재주 스택을 소모해 스페이드 카드를 뽑아 공격력을 높이고 브레이킹 스페이드 덱으로 전환합니다.",
+              "ja": "手品スタックを消費してスペードのカードを引き当て、攻撃力を高めつつBreaking Spadesデッキへと切り替える。"
             }
           }
         ]
@@ -7218,7 +7218,7 @@
         ],
         "description_trans": {
           "ko": "목표 위치에 단단한 아이언우드 벽(Ironwood Wall)을 생성합니다. 벽이 각성하면 그루트와 주변 아군이 입힌 피해에 비례해 그루트가 추가 체력을 얻으며, 벽 근처에서 저지 불가 상태가 됩니다.",
-          "ja": "目標地点に硬質なアイアンウッドの壁を展開する。覚醒時、グルートや味方の与ダメージに応じてグルートが追加空力を獲得し、壁の近くで阻止不能状態となる。"
+          "ja": "目標地点に硬質なアイアンウッドの壁を展開する。覚醒時、グルートや味方の与ダメージに応じてグルートがボーナス体力を獲得し、壁の近くで阻止不能状態となる。"
         }
       },
       {
@@ -7286,8 +7286,8 @@
           ["Wild Wall Health", "200"]
         ],
         "description_trans": {
-          "ko": "범위 내 아군에게 지속 치유와 추가 체력을 제공하는 야생의 벽(Wild Wall)을 소환합니다.",
-          "ja": "範囲内の味方に持続回復と追加体力を提供するワイルド・ウォールを召喚する。"
+          "ko": "범위 안의 아군을 지속적으로 치유하고 추가 체력을 부여하는 야생의 벽을 소환합니다. 야생의 벽에는 가시나무 벽과 같은 방식으로 플로라 콜로서스 패시브가 적용됩니다.",
+          "ja": "範囲内の味方を継続的に回復し、ボーナス体力を付与するワイルドウォールを召喚する。ソーンラッシュウォールと同様に、パッシブ「フローラ・コロッサス」の効果も受ける。"
         }
       },
       {
@@ -7809,7 +7809,7 @@
         ],
         "description_trans": {
           "ko": "나스트론드 까마귀로 변신하여 전방으로 비행합니다. 재입력 시 변신을 해제하며 추가 체력을 획득합니다.",
-          "ja": "カラスに変身して前方へ滑空飛行する。再発動で変身を解除し、終了時に追加空力を獲得する。"
+          "ja": "カラスに変身して前方へ滑空飛行する。再発動で変身を解除し、終了時にボーナス体力を獲得する。"
         }
       },
       {
@@ -8656,7 +8656,7 @@
         "description": "Passively detect enemies in the immediate vicinity and launch tracking Sparks to chip away their health.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-solo/avatar_6861c0a0.png",
         "partner_name": {
-          "en": "Jubilee",
+          "en": "JUBILEE",
           "ko": "쥬빌리",
           "ja": "ジュビリー"
         },
@@ -8686,7 +8686,7 @@
         "description": "When teaming up with Jubilee, successfully landing a Firework Spark on an enemy grants Human Torch Bonus Health.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-solo/avatar_6861c0a0.png",
         "partner_name": {
-          "en": "Jubilee",
+          "en": "JUBILEE",
           "ko": "쥬빌리",
           "ja": "ジュビリー"
         },
@@ -9219,7 +9219,7 @@
         ],
         "description_trans": {
           "ko": "가부좌를 틀고 기를 운기조식하여 지속적으로 추가 체력을 회복합니다.",
-          "ja": "胡座を組んで気を巡らせ、持続的に追加空力を回復する。"
+          "ja": "胡座を組んで気を巡らせ、持続的にボーナス体力を回復する。"
         }
       },
       {
@@ -9270,7 +9270,7 @@
         ],
         "description_trans": {
           "ko": "적 처치 및 처치 지원 시 적의 기를 흡수하여 추가 체력을 획득합니다.",
-          "ja": "敵撃破およびキルアシスト時に敵の気を吸収し、追加空力を獲得する。"
+          "ja": "敵撃破およびキルアシスト時に敵の気を吸収し、ボーナス体力を獲得する。"
         }
       }
     ],
@@ -9284,7 +9284,7 @@
         "description": "Unleash a powerful uppercut to Launch Up enemies; can be followed up with a sweeping kick after release.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "The Thing",
+          "en": "THE THING",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9312,7 +9312,7 @@
         "description": "When teaming up The Thing, the uppercut can still be chained directly into a sweeping leg kick, and the damage dealt is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "The Thing",
+          "en": "THE THING",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -10225,7 +10225,7 @@
         "description": "When Attack Speed is enhanced, Energy Plasmoids transform into a hitscan attack that grants self-healing on hit and is capable of dealing critical hits.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
-          "en": "The Hood",
+          "en": "THE HOOD",
           "ko": "더 후드",
           "ja": "ザ・フッド"
         },
@@ -10254,7 +10254,7 @@
         "description": "When teaming up with The Hood, the Void Magic Mark is never cleared, allowing her to indefinitely sustain the hitscan attack form.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
-          "en": "The Hood",
+          "en": "THE HOOD",
           "ko": "더 후드",
           "ja": "ザ・フッド"
         },
@@ -10588,8 +10588,8 @@
           ["Field Range", "6.5m radius"]
         ],
         "description_trans": {
-          "ko": "쓰러진 영웅(아군 또는 적군)을 대상으로 지정하여 일정 시간 동안 대상의 형태로 변신하는 새 능력을 얻습니다 (궁극기는 시전 불가).",
-          "ja": "倒れたヒーロー(味方または敵)を対象に指定し、一定時間その姿に変身する新アビリティを獲得する(アルティメットアビリティは使用不可)。"
+          "ko": "룬석이 정신 에너지를 증폭해 재생 영역의 반경을 넓힙니다.",
+          "ja": "ルーンストーンが精神エネルギーを増幅し、再生領域の半径を拡大する。"
         }
       },
       {
@@ -10614,8 +10614,8 @@
           ["One-time Damage", "45"]
         ],
         "description_trans": {
-          "ko": "헬라와 함께 플레이 시, 로키의 변신 지속 시간이 약간 늘어납니다. 또한 변신 상태나 궁극기 상태에서 치명적인 피해를 입으면 쓰러지지 않고 약간의 체력을 지닌 원래의 로키로 되돌아와 처치를 방지합니다.",
-          "ja": "ヘラとチームアップ時、ロキの変身持続時間がわずかに延長される。さらに変身中またはアルティメット発動中に致命傷を受けた場合でも、わずかな体力を残してロキに戻りキルを防ぐ。"
+          "ko": "맨티스와 팀업하면 재생 영역을 펼칠 때 정신 에너지 충격파를 방출해 범위 내 적에게 피해를 주고 살짝 띄웁니다.",
+          "ja": "マンティスと連携すると、再生領域の展開時に精神エネルギーの衝撃波を放ち、範囲内の敵にダメージを与えてわずかに打ち上げる。"
         }
       }
     ]
@@ -10818,7 +10818,7 @@
         "description": "Unleash a spirit fox forward that damages enemies without applying Charm while healing any allies in its path. Activating the ability instantly cleanses all negative status effects on Luna Snow.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "White Fox",
+          "en": "WHITE FOX",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -10836,8 +10836,8 @@
           ["Damage Radius", "3m"]
         ],
         "description_trans": {
-          "ko": "전방으로 영혼 여우를 발사하여 적들을 매혹(Charm)하고 경로 상의 아군을 치유합니다. 스킬 발동 시 루나 스노우에게 걸린 모든 해로운 효과가 즉시 정화(Cleanse)됩니다.",
-          "ja": "前方へスピリットフォックスを放ち、敵を魅了(Charm)しつつ経路上の味方を回復する。アビリティ発動時、ルナ・スノーにかかっているすべてのデバフが即座に解除される。"
+          "ko": "영혼 여우를 전방으로 보내 경로상의 적에게 매혹을 부여하지 않고 피해를 주며 아군을 치유합니다. 발동 즉시 루나 스노우의 모든 해로운 효과를 제거합니다.",
+          "ja": "前方に霊狐を放ち、進路上の敵に魅了を付与せずにダメージを与え、味方を回復する。発動時にルナ・スノーのすべての弱体効果を即座に解除する。"
         }
       },
       {
@@ -10849,7 +10849,7 @@
         "description": "When teaming up with White Fox, the spirit fox automatically returns after reaching its maximum distance, and the self-cleanse is retained.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "White Fox",
+          "en": "WHITE FOX",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -11015,7 +11015,7 @@
         "description": "Casting Stepping Discs within an Hellish Magic Circle refunds energy, and each use of Stepping Discs summons a Limbo Demon.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
-          "en": "The Hood",
+          "en": "THE HOOD",
           "ko": "더 후드",
           "ja": "ザ・フッド"
         },
@@ -11048,7 +11048,7 @@
         "description": "When teaming up with The Hood, the summoned Limbo Demons have heavily increased Health and a wider attack range.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
-          "en": "The Hood",
+          "en": "THE HOOD",
           "ko": "더 후드",
           "ja": "ザ・フッド"
         },
@@ -11248,7 +11248,7 @@
             ],
             "description_trans": {
               "ko": "적에게 입힌 피해의 일부를 자신의 추가 체력으로 흡수 전환합니다.",
-              "ja": "敵に与えたダメージの一部を自身の追加空力へと変換・吸収する。"
+              "ja": "敵に与えたダメージの一部を自身のボーナス体力へと変換・吸収する。"
             }
           }
         ]
@@ -12558,7 +12558,7 @@
         "description": "Deploy an Ankh Trap. Upon triggering, an Ankh materializes at the location, while summoning a single Talon of Khonshu to Launch enemies toward the trap's center.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0n19dqb03eafq-1a68bjjit9agr/avatar_ab8bf532.png",
         "partner_name": {
-          "en": "Elsa Bloodstone",
+          "en": "ELSA BLOODSTONE",
           "ko": "엘사 블러드스톤",
           "ja": "エルサ・ブラッドストーン"
         },
@@ -12589,7 +12589,7 @@
         "description": "When teaming up with Elsa Bloodstone, triggering the trap summons multiple Talons of Khonshu to bombard the area.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0n19dqb03eafq-1a68bjjit9agr/avatar_ab8bf532.png",
         "partner_name": {
-          "en": "Elsa Bloodstone",
+          "en": "ELSA BLOODSTONE",
           "ko": "엘사 블러드스톤",
           "ja": "エルサ・ブラッドストーン"
         },
@@ -13679,7 +13679,7 @@
         "description": "Fire a telekinetic shockwave forward. If it lands, the Phoenix Force rushes the enemy and delivers a powerful punch. If there are other targets nearby, the Phoenix Force rapidly blinks between them to strike them as well, inflicting Sparks on each victim while healing Phoenix.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3jcs8kuv4wzpi-0arjd4dso01gy/avatar_e27d0aeb.png",
         "partner_name": {
-          "en": "Rogue",
+          "en": "ROGUE",
           "ko": "로그",
           "ja": "ローグ"
         },
@@ -13711,7 +13711,7 @@
         "description": "When Phoenix teams up with Rogue, the Phoenix Force applies one additional Spark per strike, restores more Health to Phoenix, and can strike more times.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3jcs8kuv4wzpi-0arjd4dso01gy/avatar_e27d0aeb.png",
         "partner_name": {
-          "en": "Rogue",
+          "en": "ROGUE",
           "ko": "로그",
           "ja": "ローグ"
         },
@@ -14450,7 +14450,7 @@
         ],
         "description_trans": {
           "ko": "적을 차올려 비행 상태에 돌입한 뒤 급강하하여 적들을 격추시킵니다. 이후 두 차례의 기본 공격이 관통 원거리 펀치로 강화되며 추가 체력을 부여합니다.",
-          "ja": "敵を蹴り上げて飛行状態に入り、急降下で撃墜する。次の2回のパンチが貫通遠距離攻撃へ変化し追加空力を得る。"
+          "ja": "敵を蹴り上げて飛行状態に入り、急降下で撃墜する。次の2回のパンチが貫通遠距離攻撃へ変化しボーナス体力を得る。"
         }
       },
       {
@@ -14866,7 +14866,7 @@
         "description": "Infuse firework energy into the Dark Seal forcefield, turning it into a Plasmoid Seal, allowing for a secondary blast. After expanding the Plasmoid Seal, pressing the E key again while it persists will detonate the fireworks, dealing damage and inflicting Vulnerability.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-solo/avatar_6861c0a0.png",
         "partner_name": {
-          "en": "Jubilee",
+          "en": "JUBILEE",
           "ko": "쥬빌리",
           "ja": "ジュビリー"
         },
@@ -14896,7 +14896,7 @@
         "description": "When teaming up with Jubilee, Scarlet Witch receives constant healing from the firework energy while using Mystic Projection.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1e3akq165rqt0-solo/avatar_6861c0a0.png",
         "partner_name": {
-          "en": "Jubilee",
+          "en": "JUBILEE",
           "ko": "쥬빌리",
           "ja": "ジュビリー"
         },
@@ -15206,7 +15206,7 @@
         "description": "Peni Parker whips up a Sticky Spider-Bomb for Spider-Man! Prime it, then toss it before the timer's up for a blast that damages nearby enemies and attaches a Spider-Tracer to them. If not thrown in time, it explodes on Spider-Man, recharging all Web-Cluster shots.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3967ycx3ftnjf-3d57v7spb7z92/avatar_57064f7a.png",
         "partner_name": {
-          "en": "Peni Parker",
+          "en": "PENI PARKER",
           "ko": "페니 파커",
           "ja": "ペニ・パーカー"
         },
@@ -15235,7 +15235,7 @@
         "description": "When teaming up with Peni Parker, Spider-Tracers applied by Web-Cluster are upgraded. Detonating these upgraded marks generates <Buff>Bonus Health for Spider-Man.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3967ycx3ftnjf-3d57v7spb7z92/avatar_57064f7a.png",
         "partner_name": {
-          "en": "Peni Parker",
+          "en": "PENI PARKER",
           "ko": "페니 파커",
           "ja": "ペニ・パーカー"
         },
@@ -15664,7 +15664,7 @@
         "tier": "base",
         "name": "FLORA MUNITIONS",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3ab3nnuhj0l01-1w5x2xvuh39tq/base_04646113.png",
-        "description": "Gain a new ability to toss Twisted Thorn Seeds forward. Upon landing, they rapidly Sprout and take root, generating Thorn Snares around the area. Enemies stepping on a snare take damage and suffer a Root effect.\nEnhanced Effect: When teaming up with Groot, the number of Thorn Snares deployed increases, and the damage dealt when an enemy steps on them is boosted.",
+        "description": "Gain a new ability to toss Twisted Thorn Seeds forward. Upon landing, they rapidly Sprout and take root, generating Thorn Snares around the area. Enemies stepping on a snare take damage and suffer a Root effect.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3ab3nnuhj0l01-1w5x2xvuh39tq/avatar_b89d0ee0.png",
         "partner_name": {
           "en": "GROOT",
@@ -16157,7 +16157,7 @@
         ],
         "description_trans": {
           "ko": "완전한 악마 상태(Full Demon State)에 돌입합니다. 적과 방벽을 관통하는 고화력 탄환을 최대 6발 발사하며, 마지막 발이 가장 강력합니다. 적 적중 시 자신과 주변 아군에게 추가 체력을 부여합니다.",
-          "ja": "完全な悪魔形態(Full Demon State)に突入する。敵とバリアを貫通する強力な弾丸を最大6発発射し、最終弾が最も強力な威力を発揮する。敵に命中時、自身と周囲の味方に追加空力を付与する。"
+          "ja": "完全な悪魔形態(Full Demon State)に突入する。敵とバリアを貫通する強力な弾丸を最大6発発射し、最終弾が最も強力な威力を発揮する。敵に命中時、自身と周囲の味方にボーナス体力を付与する。"
         }
       },
       {
@@ -16551,7 +16551,7 @@
         "description": "Shoot piercing bullets that carry a Damage Boost effect.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/004fazux9pvyb-0ecye05qgza4p/avatar_f5cc9a49.png",
         "partner_name": {
-          "en": "Daredevil",
+          "en": "DAREDEVIL",
           "ko": "데어데블",
           "ja": "デアデビル"
         },
@@ -16578,7 +16578,7 @@
         "description": "When teaming up with Daredevil, the bullets break enemy summoned walls and shields more quickly.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/004fazux9pvyb-0ecye05qgza4p/avatar_f5cc9a49.png",
         "partner_name": {
-          "en": "Daredevil",
+          "en": "DAREDEVIL",
           "ko": "데어데블",
           "ja": "デアデビル"
         },
@@ -16887,7 +16887,7 @@
         "description": "Generate a layer of Psionic Armor upon activation, granting Bonus Health scaling off currently missing Health.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2zwnmbtspadzd-3g61jk7soo18x/avatar_f5e01047.png",
         "partner_name": {
-          "en": "Invisible Woman",
+          "en": "INVISIBLE WOMAN",
           "ko": "인비저블 우먼",
           "ja": "インビジブル・ウーマン"
         },
@@ -16917,7 +16917,7 @@
         "description": "When teaming up Invisible Woman, the Psionic Armor is fortified. While active, every time The Thing takes a set amount of damage, the armor pulses out a wave of area healing for allies. Furthermore, the conversion ratio for missing Health into Bonus Health is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2zwnmbtspadzd-3g61jk7soo18x/avatar_f5e01047.png",
         "partner_name": {
-          "en": "Invisible Woman",
+          "en": "INVISIBLE WOMAN",
           "ko": "인비저블 우먼",
           "ja": "インビジブル・ウーマン"
         },
@@ -17384,8 +17384,8 @@
           ["Special Effect", "Imperative: Patch can deploy up to 2 drones, allowing support for two allies at once"]
         ],
         "description_trans": {
-          "ko": "최대 2대의 거대 드론을 아군에게 호위시켜 반경 내 아군을 지속 치유하며 호위 대상에게 더 큰 치유를 제공합니다.",
-          "ja": "最大2機の巨大ドローンを味方に追従させ、範囲内の味方を持続回復し護衛対象にさらに強力な回復を与える。"
+          "ko": "최대 2대의 대형 드론이 아군 2명을 따라다니며 범위 내 아군을 지속적으로 치유합니다. 지정한 아군은 더 많은 치유를 받습니다.",
+          "ja": "最大2機の大型ドローンを味方2人に追従させ、範囲内の味方を継続的に回復する。指定した味方への回復量は増加する。"
         }
       }
     ],
@@ -17458,7 +17458,7 @@
         "description": "Apply Imperative: Patch to all allies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3967ycx3ftnjf-3d57v7spb7z92/avatar_57064f7a.png",
         "partner_name": {
-          "en": "Peni Parker",
+          "en": "PENI PARKER",
           "ko": "페니 파커",
           "ja": "ペニ・パーカー"
         },
@@ -17487,7 +17487,7 @@
         "description": "When teaming up with Peni Parker, Imperative: Firewall applies to all Drones, allowing the ability effects to be triggered multiple times simultaneously.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3967ycx3ftnjf-3d57v7spb7z92/avatar_57064f7a.png",
         "partner_name": {
-          "en": "Peni Parker",
+          "en": "PENI PARKER",
           "ko": "페니 파커",
           "ja": "ペニ・パーカー"
         },
@@ -17824,7 +17824,7 @@
         "tier": "base",
         "name": "LUCKY LOAN",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0jhzg2kej6tzh-03kacngf2fr99/base_fe8a54fc.png",
-        "description": "White Fox receives an Orb of Life from Black Cat. Upon use, it recovers Spirit Tail energy and converts life energy into Nine-Tailed Aura that shoots out in all directions. This automatically tracks nearby allies and enemies, granting Speed and Healing to allies while damaging and Slowing enemies.\nnhanced Effect: When teaming up with Black Cat, using the Orb triggers a state where Spirit Tail Energy is no longer consumed for a duration, allowing free use of Spectral Surge and Fox Form Awakening.",
+        "description": "White Fox receives an Orb of Life from Black Cat. Upon use, it recovers Spirit Tail energy and converts life energy into Nine-Tailed Aura that shoots out in all directions. This automatically tracks nearby allies and enemies, granting Speed and Healing to allies while damaging and Slowing enemies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0jhzg2kej6tzh-03kacngf2fr99/avatar_ed535033.png",
         "partner_name": {
           "en": "BLACK CAT",
@@ -17856,7 +17856,7 @@
         "tier": "enhanced",
         "name": "LUCKY LOAN",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0jhzg2kej6tzh-03kacngf2fr99/base_fe8a54fc.png",
-        "description": "Base Effect: White Fox receives an Orb of Life from Black Cat. Upon use, it recovers Spirit Tail energy and converts life energy into Nine-Tailed Aura that shoots out in all directions. This automatically tracks nearby allies and enemies, granting Speed and Healing to allies while damaging and Slowing enemies.\nnhanced Effect: When teaming up with Black Cat, using the Orb triggers a state where Spirit Tail Energy is no longer consumed for a duration, allowing free use of Spectral Surge and Fox Form Awakening.",
+        "description": "When teaming up with Black Cat, using the Orb triggers a state where Spirit Tail Energy is no longer consumed for a duration, allowing free use of Spectral Surge and Fox Form Awakening.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0jhzg2kej6tzh-03kacngf2fr99/avatar_ed535033.png",
         "partner_name": {
           "en": "BLACK CAT",
@@ -18345,7 +18345,7 @@
         ],
         "description_trans": {
           "ko": "기계 팔 스킬을 시전하는 동안 로터슈테른이 자동으로 재장전되며 윈터 솔져에게 추가 체력을 부여합니다.",
-          "ja": "機械の腕のアビリティ発動中に銃が自動リロードされ、ウィンター・ソルジャーに追加空力を付与する。"
+          "ja": "機械の腕のアビリティ発動中に銃が自動リロードされ、ウィンター・ソルジャーにボーナス体力を付与する。"
         }
       }
     ],
@@ -18413,7 +18413,7 @@
         "description": "Securing or participating in a KO grants a stack of Culling Instinct. Each stack reduces the cooldowns of Winter Soldier's other abilities. All stacks are lost upon defeat.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0n19dqb03eafq-1a68bjjit9agr/avatar_ab8bf532.png",
         "partner_name": {
-          "en": "Elsa Bloodstone",
+          "en": "ELSA BLOODSTONE",
           "ko": "엘사 블러드스톤",
           "ja": "エルサ・ブラッドストーン"
         },
@@ -18442,7 +18442,7 @@
         "description": "When teaming up with Elsa Bloodstone, the Bonus Health generated by Ceaseless Charge is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0n19dqb03eafq-1a68bjjit9agr/avatar_ab8bf532.png",
         "partner_name": {
-          "en": "Elsa Bloodstone",
+          "en": "ELSA BLOODSTONE",
           "ko": "엘사 블러드스톤",
           "ja": "エルサ・ブラッドストーン"
         },
@@ -18616,7 +18616,7 @@
         ],
         "description_trans": {
           "ko": "힐링 팩터가 발동하여 모든 약화 효과를 해제하고 대량의 추가 체력을 얻으며 부활합니다. 적 처치 관여 시 쿨다운이 감소합니다.",
-          "ja": "ヒーリングファクターが発動して全デバフを解除し、大量の追加空力を得て回復する。キル関与でクールダウンが短縮する。"
+          "ja": "ヒーリングファクターが発動して全デバフを解除し、大量のボーナス体力を得て回復する。キル関与でクールダウンが短縮する。"
         }
       },
       {
@@ -18640,7 +18640,7 @@
         ],
         "description_trans": {
           "ko": "공격하거나 피해를 입을 때 분노가 차오르며, 발톱 공격력과 힐링 팩터의 추가 체력이 대폭 증가합니다.",
-          "ja": "攻撃または被弾時に怒りが蓄積し、爪撃の威力とヒーリングファクターによる追加空力が上昇する。"
+          "ja": "攻撃または被弾時に怒りが蓄積し、爪撃の威力とヒーリングファクターによるボーナス体力が上昇する。"
         }
       }
     ],
@@ -18654,7 +18654,7 @@
         "description": "Activation extends the attack range of Savage Claw and Berserk Claw Strike. Vicious Rampage is replaced with Kinetic Claws, granting a brief forward lunge that unleashes a flurry of slashes around.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/09hxm7p0c7nmn-0fiivwpc3axbz/avatar_c034c114.png",
         "partner_name": {
-          "en": "Cyclops",
+          "en": "CYCLOPS",
           "ko": "사이클롭스",
           "ja": "サイクロップス"
         },
@@ -18685,7 +18685,7 @@
         "description": "When teaming up with Cyclops, Blast Slash is permanently active.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/09hxm7p0c7nmn-0fiivwpc3axbz/avatar_c034c114.png",
         "partner_name": {
-          "en": "Cyclops",
+          "en": "CYCLOPS",
           "ko": "사이클롭스",
           "ja": "サイクロップス"
         },
