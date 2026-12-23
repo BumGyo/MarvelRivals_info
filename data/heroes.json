@@ -3925,7 +3925,7 @@
           "description": "Keep blasting till you trigger a BOOM. My thoughts literally explode onto the battlefield. Talk about mind-blowing firepower!",
           "stats": [
             ["Beam Damage", "46 damage per round"],
-            ["Beam Attack Interval", "2 rounds per second"],
+            ["Beam Attack Interval", "2.5 rounds per second"],
             ["Ammo", "40"],
             ["Projectile Attack Interval", "After every 5 beam bullets fired, the next shot fires 1 additional projectile"],
             ["Projectile Speed", "60 m/s"],
@@ -5804,7 +5804,7 @@
           ["Casting", "Shotgun projectiles that hit instantly"],
           ["Damage", "12+0.8% of enemy's maximum health"],
           ["Bullets Fired Each Cast", "5"],
-          ["Crosshair Spread Radius (at 10m)", "6m"],
+          ["Crosshair Spread Radius (at 10m)", "0.6m"],
           ["Critical Hit", "No"]
         ],
         "description_trans": {
@@ -6113,7 +6113,7 @@
         "stats": [
           ["Casting", "Channeled"],
           ["Ammo", "70"],
-          ["Damage", "Damage increases with energy: 0 - 70/s, 99 - 110/s, full energy - 140/s"],
+          ["Damage", "Damage increases with energy: 0 - 75/s, 99.5 - 115/s, full energy - 145/s"],
           ["Attack Range", "20m"],
           ["Ammo Consumption", "10/s"],
           ["Special Effect", "Energy gain: Hero hit: 12/s; Sentience hit: 18/s; Common summons hit: 6/s; Shield hit: 6/s. Falloff begins 4s after not hitting an enemy, at a rate of 30/s"]
@@ -6239,7 +6239,7 @@
         "stats": [
           ["Casting", "Single-cast delayed projectile"],
           ["Projectile Speed", "80m/s"],
-          ["Maximum Distance", "24m"],
+          ["Maximum Distance", "25m"],
           ["Sentience Health", "Target's 25% Current Health"],
           ["Damage", "Deal 5 damage per direct hit. When the sentience shatters, it deals damage to the target, which is equal to 60 + 10% of the target's maximum health"],
           ["Special Effect", "When the distance between the target and its sentience is more than 15m, their linkage can be broken"]
@@ -7413,9 +7413,9 @@
         "stats": [
           ["Casting", "Charged projectile with an arced trajectory"],
           ["Slow Rate While Charging", "-20%"],
-          ["Minimum Charge Time", "0.7s"],
-          ["Projectile Speed", "140 - 210 m/s (Maximum speed is achieved after 0.9s of charging)"],
-          ["Damage", "28 - 70 (Maximum damage is achieved after 0.9s of charging)"],
+          ["Full Charge Time", "0.7s"],
+          ["Projectile Speed", "140 - 210 m/s (Maximum speed is achieved after 0.7s of charging)"],
+          ["Damage", "28 - 70 (Maximum damage is achieved after 0.7s of charging)"],
           ["Ammo", "Infinite"],
           ["Critical Hit", "Yes"]
         ],
@@ -7436,8 +7436,8 @@
         "stats": [
           ["Casting", "Arced projectile that generates a spell field upon impact"],
           ["Slow Rate While Charging", "-20%"],
-          ["Projectile Speed", "60 m/s"],
-          ["Projectile Damage", "16"],
+          ["Projectile Speed", "48–60 m/s (Increases with charge time, reaching maximum speed after 0.9s at normal charge speed)"],
+          ["Projectile Damage", "8–16 per arrow (Increases with charge time, reaching maximum damage after 0.9s at normal charge speed)"],
           ["Range", "3m spherical radius"],
           ["Spell Field Damage", "34"],
           ["Blast Arrows per Cast", "3"],
@@ -7563,7 +7563,7 @@
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0k4tfqxvuk48o/skills/duelist-08_25d3d9c9.png",
         "description": "Aim at an enemy to improve focus, enhancing the damage inflicted by Piercing Arrow",
         "stats": [
-          ["Bonus Damage", "0 - 90 (Maximum damage is achieved after 0.9s of aiming)"],
+          ["Bonus Damage", "0 - 90 (Maximum damage is achieved after 0.7s of aiming)"],
           ["Triggering Distance", "40m"],
           ["Critical Hit", "Yes"],
           ["Special Mechanic", "Apply bonus damage to the base damage of Piercing Arrow"]
@@ -8345,7 +8345,7 @@
             "description": "HOLD Space to perform a charged leap that allows Hero Hulk to Knock a flying enemy to the ground",
             "stats": [
               ["Casting", "Charged Dash"],
-              ["Minimum Charge Time", "0.4s"],
+              ["Minimum Charge Time", "Over 0.5s"],
               ["Maximum Charge Time", "1.7s"],
               ["Speed at Minimum Charge Time", "19m/s"],
               ["Speed at Maximum Charge Time", "25m/s"],
@@ -8524,7 +8524,7 @@
           ["Projectile Speed", "150m/s"],
           ["Shot Damage", "5.5 per round"],
           ["Damage Falloff", "Falloff begins at 10m, decreasing to 60% at 20m."],
-          ["Crosshair Spread Radius (at 10m)", "0.33m"],
+          ["Crosshair Spread Radius (at 10m)", "0.21m"],
           ["Critical Hit", "Yes"]
         ],
         "description_trans": {
@@ -9284,7 +9284,7 @@
         "description": "Unleash a powerful uppercut to Launch Up enemies; can be followed up with a sweeping kick after release.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "THE THING",
+          "en": "The Thing",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9312,7 +9312,7 @@
         "description": "When teaming up The Thing, the uppercut can still be chained directly into a sweeping leg kick, and the damage dealt is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/109bxrqivqg25-3g61jk7soo18x/avatar_6a7a0b62.png",
         "partner_name": {
-          "en": "THE THING",
+          "en": "The Thing",
           "ko": "더 씽",
           "ja": "ザ・シング"
         },
@@ -9339,7 +9339,7 @@
         "description": "Hitting an enemy with Yat Jee Chung Kuen provides a burst of healing to nearby allies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "White Fox",
+          "en": "WHITE FOX",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -9366,7 +9366,7 @@
         "description": "When teaming up White Fox, the lock-on distance for Yat Jee Chung Kuen is significantly increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3qm0npe20wgl7-0jhzg2kej6tzh/avatar_fabbcb47.png",
         "partner_name": {
-          "en": "White Fox",
+          "en": "WHITE FOX",
           "ko": "화이트 폭스",
           "ja": "ホワイト・フォックス"
         },
@@ -10372,7 +10372,7 @@
           ["Casting", "Single-cast projectile with delayed impact that also generates a spell field"],
           ["Damage", "The projectile deals no damage, while the spell field inflicts 25 damage per cast"],
           ["Range", "3m spherical radius"],
-          ["Damage Falloff", "Falloff begins at 0.5m, decreasing to 80% at 2.5m"],
+          ["Damage Falloff", "Falloff begins at 0.5m, decreasing to 80% at 3m"],
           ["Projectile Speed", "120 m/s"],
           ["Area of Effect Healing", "40 per hit"],
           ["Fire Rate", "1.75 rounds per second"],
@@ -10972,7 +10972,7 @@
         },
         "stats": [
           ["Cooldown", "20s"],
-          ["Slow Rate", "Begins at 0%, growing to 40% at 5m"],
+          ["Slow Rate", "Begins at 10%, growing to 40% at 5m"],
           ["Chain Damage Over Time", "10/s, up to 4s"]
         ],
         "description_trans": {
@@ -11028,7 +11028,7 @@
           ["Cooldown", "20s"],
           ["Duration", "5s"],
           ["Magic Circle Range", "8m radius"],
-          ["Hellfire Trail Energy Refund", "0.5"],
+          ["Hellfire Trail Energy Refund", "0.35"],
           ["Limbo Demo Health", "100"],
           ["Limbo Demo Duration", "4s"],
           ["Limbo Demo Attack Range", "6.5m"],
@@ -12355,7 +12355,7 @@
           ["Damage Falloff", "Falloff begins at 30m, decreasing to 50% at 50m"],
           ["Maximum Bounce Distance", "7m"],
           ["Maximum Number of Bounces", "3"],
-          ["Damage Falloff per Bounce", "-30%"],
+          ["Damage Falloff per Bounce", "-20%"],
           ["Bonus Health", "25, up to a max of 75 Bonus Health"],
           ["Critical Hit", "Yes"],
           ["Cooldown", "6s"],
@@ -13679,7 +13679,7 @@
         "description": "Fire a telekinetic shockwave forward. If it lands, the Phoenix Force rushes the enemy and delivers a powerful punch. If there are other targets nearby, the Phoenix Force rapidly blinks between them to strike them as well, inflicting Sparks on each victim while healing Phoenix.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3jcs8kuv4wzpi-0arjd4dso01gy/avatar_e27d0aeb.png",
         "partner_name": {
-          "en": "ROGUE",
+          "en": "Rogue",
           "ko": "로그",
           "ja": "ローグ"
         },
@@ -13711,7 +13711,7 @@
         "description": "When Phoenix teams up with Rogue, the Phoenix Force applies one additional Spark per strike, restores more Health to Phoenix, and can strike more times.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/3jcs8kuv4wzpi-0arjd4dso01gy/avatar_e27d0aeb.png",
         "partner_name": {
-          "en": "ROGUE",
+          "en": "Rogue",
           "ko": "로그",
           "ja": "ローグ"
         },
@@ -14935,7 +14935,7 @@
     "avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0lnmr1uivtdwz/card-image_3c6c38df.png",
     "full_img": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/0lnmr1uivtdwz/avatar_eba96ed9.png",
     "base_stats": {
-      "Health": "250",
+      "Health": "150+100 Regenerative Shield",
       "Movement Speed": "6 m/s",
       "Movement Mode": "Ground"
     },
@@ -15311,18 +15311,23 @@
         },
         "name": "SQUIRREL BLOCKADE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/2oorwtc594su0/skills/duelist-05_f4d4195c.png",
-        "description": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. Upon hitting, create an acorn rain centered on the enemy's current position, continuously damaging and Slowing enemies within the area",
+        "description": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. An Acorn Rain then forms centered on the target, dealing continuous damage to enemies in the area and inflicting a Slow effect.",
         "stats": [
           ["Casting", "Charged projectile with an arced trajectory"],
           ["Maximum Charge Time", "1.5s"],
           ["Projectile Speed", "60 - 90 m/s (Maximum speed is achieved after 0.7s of charging)"],
           ["Damage", "25"],
           ["Imprison Duration", "0.8s"],
-          ["Cooldown", "8s"]
+          ["Cooldown", "8s"],
+          ["Acorn Rain", ""],
+          ["Spell Field Range", "5m radius cylindrical spell field"],
+          ["Duration", "2s"],
+          ["Spell Field Damage", "30/sec"],
+          ["Slow Rate", "20%"]
         ],
         "description_trans": {
-          "ko": "도토리를 발사해 다람쥐 경비대를 풀어 첫 번째로 적중한 적을 속박(Imprison)합니다. 적중 시 해당 적 위치를 중심으로 도토리 비를 내려 범위 내 적들에게 지속 피해와 감속을 부여합니다.",
-          "ja": "どんぐりを放ってリス親衛隊を呼び出し、最初に命中した敵を拘束する。命中地点を中心にどんぐりの雨を降らせ、範囲内の敵に継続ダメージと鈍足を付与する。"
+          "ko": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. An Acorn Rain then forms centered on the target, dealing continuous damage to enemies in the area and inflicting a Slow effect.",
+          "ja": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. An Acorn Rain then forms centered on the target, dealing continuous damage to enemies in the area and inflicting a Slow effect."
         }
       },
       {
@@ -15356,14 +15361,17 @@
         },
         "name": "TAIL BOUNCE",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/2oorwtc594su0/skills/duelist-03_9b3c7763.png",
-        "description": "Rocket upwards with a bounce of her tail, gaining 25 Bonus Health upon activation",
+        "description": "Rocket upwards with a bounce of her tail, gaining one-time Bonus Health.",
         "stats": [
           ["Jump Height", "9m"],
+          ["Bonus Health", "25"],
+          ["Max Bonus Health", "50"],
+          ["Bonus Health Falloff", "Falloff begins at 5s and decreases by 10/s"],
           ["Cooldown", "8s"]
         ],
         "description_trans": {
-          "ko": "꼬리의 반동으로 공중으로 높이 솟구쳐 오르며, 발동 시 25의 추가 체력을 획득합니다.",
-          "ja": "尻尾の反動で上空へ勢いよく跳び上がり、発動時に25の追加HPを獲得する。"
+          "ko": "Rocket upwards with a bounce of her tail, gaining one-time Bonus Health.",
+          "ja": "Rocket upwards with a bounce of her tail, gaining one-time Bonus Health."
         }
       },
       {
@@ -15374,14 +15382,21 @@
         },
         "name": "MAMMAL BOND",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/heroes/2oorwtc594su0/skills/duelist-04_7f870e2d.png",
-        "description": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Upon activation, gain a 100% Attack Speed Boost for 5s. During this time, Burst Acorn projectile speed increases to 120 m/s, damage per acorn is 65% of normal, and projectiles are unaffected by gravity. This boost persists until its duration ends, even after using the refreshed ability",
+        "description": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Grants a brief Attack Speed Boost upon casting. During this state, projectile speed is increased, Burst Acorns damage is slightly reduced, and acorn gravity is removed.",
         "stats": [
           ["Maximum Duration", "5s"],
-          ["Cooldown", "12s"]
+          ["Cooldown", "12s"],
+          ["Attack Speed Boost", ""],
+          ["Duration", "5s"],
+          ["Attack Speed Boost", "100%"],
+          ["Burst Acorn Fire Rate", "2.99 acorns per second"],
+          ["Burst Acorn Projectile Speed", "120 m/s"],
+          ["Burst Acorn Spell Field Damage", "61.75 (65% of normal)"],
+          ["Special Effect", "During this state, Burst Acorns travel in a straight line (unaffected by gravity) and cannot bounce. This boost persists until its duration ends, even after using the refreshed ability"]
         ],
         "description_trans": {
-          "ko": "폭발 도토리를 즉시 재장전하고 잠시 동안 스킬 1회를 쿨다운 없이 사용할 수 있습니다. 발동 시 5초간 공격 속도가 100% 증가하며, 이 동안 투사체 속도가 120 m/s로 빨라지고 무중력 직선 탄도가 되는 대신 발당 데미지는 기존의 65%로 조정됩니다. 강화 효과는 초기화 스킬 사용 후에도 지속 시간이 끝날 때까지 유지됩니다.",
-          "ja": "爆発どんぐりを即時リロードし、短時間内にアビリティを1回クールダウンなしで使用できる。発動時に5秒間攻撃速度が100%上昇し、弾速が120 m/sに増加して重力の影響を受けなくなる（1発あたりのダメージは通常の65%）。この強化はスキル使用後も持続終了まで維持される。"
+          "ko": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Grants a brief Attack Speed Boost upon casting. During this state, projectile speed is increased, Burst Acorns damage is slightly reduced, and acorn gravity is removed.",
+          "ja": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Grants a brief Attack Speed Boost upon casting. During this state, projectile speed is increased, Burst Acorns damage is slightly reduced, and acorn gravity is removed."
         }
       }
     ],
@@ -16872,7 +16887,7 @@
         "description": "Generate a layer of Psionic Armor upon activation, granting Bonus Health scaling off currently missing Health.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2zwnmbtspadzd-3g61jk7soo18x/avatar_f5e01047.png",
         "partner_name": {
-          "en": "INVISIBLE WOMAN",
+          "en": "Invisible Woman",
           "ko": "인비저블 우먼",
           "ja": "インビジブル・ウーマン"
         },
@@ -16902,7 +16917,7 @@
         "description": "When teaming up Invisible Woman, the Psionic Armor is fortified. While active, every time The Thing takes a set amount of damage, the armor pulses out a wave of area healing for allies. Furthermore, the conversion ratio for missing Health into Bonus Health is increased.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2zwnmbtspadzd-3g61jk7soo18x/avatar_f5e01047.png",
         "partner_name": {
-          "en": "INVISIBLE WOMAN",
+          "en": "Invisible Woman",
           "ko": "인비저블 우먼",
           "ja": "インビジブル・ウーマン"
         },
