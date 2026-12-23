@@ -306,7 +306,7 @@ def extract_partner_name(desc, self_name=""):
         enh_part = clean_desc.split("Enhanced Effect:", 1)[1]
 
     m = re.search(
-        r"teaming up with ([A-Za-z\s&.\x27-]+?)(?:,|\.|\s+and|\s+grants|\s+heavily|\s+Armor|\s+releasing|\s+is|\s+or|\s+can|\s+to|\s+both|\s+attacks)",
+        r"teaming up with ([A-Za-z\s&.\x27-]+?)(?:,|\.|\s+(?:and|grants|heavily|Armor|releasing|is|or|can|to|both|attacks)\b)",
         enh_part,
         re.IGNORECASE,
     )

@@ -1214,8 +1214,8 @@
               ["Spell Field Damage Over Time", "20/s"]
             ],
             "description_trans": {
-              "ko": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within",
-              "ja": "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within"
+              "ko": "최면장을 펼칩니다. 범위 안의 모든 적은 이동기를 사용할 수 없으며 강제로 지상으로 끌려 내려옵니다.",
+              "ja": "催眠フィールドを展開する。範囲内のすべての敵の移動アビリティを封じ、強制的に地上に降ろす。"
             }
           },
           {
@@ -1712,8 +1712,8 @@
           ["Damage-to-bonus Health Conversion", "50%, up to 75"]
         ],
         "description_trans": {
-          "ko": "레드 룸 소총(Red Room Rifle)으로 적을 맞추면 집중(Focus)이 축적됩니다. 3중첩 시 집중 상태에 돌입하여 다음 탄환이 사냥꾼의 시선(Hunter's Sight) 효과를 얻어 공격력 증가 및 관통 효과를 지닙니다.",
-          "ja": "レッドルーム・ライフルで攻撃を命中させると集中(Focus)が蓄積する。3スタックで集中状態に入り、次の弾丸がハンターズサイト効果を獲得してダメージ上昇と貫通性能を得る。"
+          "ko": "레드 룸 소총으로 적을 맞히면 집중이 쌓입니다. 3중첩 시 집중 상태에 들어가 다음 탄환에 사냥꾼의 시선 효과가 적용됩니다. 이 탄환은 피해량이 증가하고 적을 관통하며, 가한 피해에 비례해 추가 체력을 얻습니다.",
+          "ja": "レッドルーム・ライフルを命中させると集中がたまる。3スタックで集中状態になり、次の弾丸にハンターズサイトの効果が付く。この弾丸はダメージが増加して敵を貫通し、与えたダメージに応じてボーナス体力を得る。"
         }
       },
       {
@@ -1943,8 +1943,8 @@
           ["Second Hit Damage Range", "6.5m"]
         ],
         "description_trans": {
-          "ko": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying Slow. If wielding your sword, deliver a cleaving strike that inflicts Healing Reduction",
-          "ja": "Dash forward. If wielding your gun, shoot at enemies upon impact, applying Slow. If wielding your sword, deliver a cleaving strike that inflicts Healing Reduction"
+          "ko": "전방으로 돌진합니다. 총을 들고 있으면 충돌한 적을 사격해 감속시키고, 검을 들고 있으면 크게 베어 적이 받는 치유량을 감소시킵니다.",
+          "ja": "前方にダッシュする。銃を装備中は衝突した敵を撃って減速させ、刀を装備中は敵を薙ぎ払って被回復量を減少させる。"
         }
       },
       {
@@ -2159,8 +2159,8 @@
           ["Cooldown", "12s"]
         ],
         "description_trans": {
-          "ko": "Slam down from the sky onto the targeted area",
-          "ja": "Slam down from the sky onto the targeted area"
+          "ko": "공중에서 목표 지점으로 내리찍습니다.",
+          "ja": "上空から狙った地点に向かって急降下し、地面を叩く。"
         }
       },
       {
@@ -3041,8 +3041,8 @@
           ["Concussive Beam Attack Speed Boost", "8%"]
         ],
         "description_trans": {
-          "ko": "저장된 키네틱 에너지를 해방하여 일정 시간 강화 상태에 진입합니다. 강화 상태 동안 사이클롭스의 이동 속도와 점프 높이가 대폭 증가합니다.",
-          "ja": "蓄積されたキネティックエネルギーを解放し、一定時間強化状態へ移行する。強化中、サイクロップスの移動速度とジャンプ力が大幅に上昇する。"
+          "ko": "저장한 운동 에너지를 방출해 일정 시간 강화 상태에 돌입합니다. 이때 사이클롭스의 이동 속도와 점프 높이가 증가하고, 옵틱 블래스트와 충격 광선의 공격 속도가 빨라집니다.",
+          "ja": "蓄積した運動エネルギーを解放し、一定時間強化状態になる。この間、サイクロップスの移動速度とジャンプの高さが上がり、オプティック・ブラストと衝撃ビームの攻撃速度が上昇する。"
         }
       },
       {
@@ -3068,8 +3068,8 @@
           ["Concussive Beam Attack Frequency Boost", "15%"]
         ],
         "description_trans": {
-          "ko": "갬빗과 함께 플레이 시, 강화 상태 동안 옵틱 블래스트와 충격 광선의 공격 속도(발사 속도)가 증가합니다.",
-          "ja": "ガンビットとチームアップ時、強化状態中のオプティック・ブラストおよび衝撃ビームの攻撃速度が上昇する。"
+          "ko": "갬빗과 팀업하면 강화 상태에서 옵틱 블래스트와 충격 광선의 공격 속도가 더 빨라집니다.",
+          "ja": "ガンビットとチームアップすると、強化状態中のオプティック・ブラストと衝撃ビームの攻撃速度がさらに上昇する。"
         }
       }
     ]
@@ -3228,8 +3228,8 @@
           ["Bonus Health Gained", "50"]
         ],
         "description_trans": {
-          "ko": "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, and temporarily enables Cross Interrogation",
-          "ja": "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, and temporarily enables Cross Interrogation"
+          "ko": "분노를 소모해 악마의 사슬이나 악마의 투척을 사용합니다. 악마의 사슬은 가한 피해를 추가 체력으로 전환하고, 잠시 동안 교차 심문을 사용할 수 있게 합니다.",
+          "ja": "フューリーを消費してデビルズチェーンかデビルズスローを放つ。デビルズチェーンは与えたダメージをボーナス体力に変換し、一時的にクロス・インテロゲーションを使用可能にする。"
         }
       },
       {
@@ -4195,8 +4195,8 @@
           ["Special Effect", "Refresh the cooldown if it hits an enemy."]
         ],
         "description_trans": {
-          "ko": "Hippity-hoppity, Deadpool's on your property! Watch me squeeze in a second jump midair! Hop on heads or kick off walls with Bunny Hop to refresh the cooldown, and if I land on someone? A headache for them. Whee!",
-          "ja": "Hippity-hoppity, Deadpool's on your property! Watch me squeeze in a second jump midair! Hop on heads or kick off walls with Bunny Hop to refresh the cooldown, and if I land on someone? A headache for them. Whee!"
+          "ko": "깡충깡충, 데드풀님이 나가신다! 공중에서 한 번 더 뛸 수 있지! 토끼뜀으로 누군가의 머리를 밟거나 벽을 차면 재사용 대기시간이 초기화돼. 누군가의 머리 위에 착지하면? 그쪽은 두통 당첨이지! 야호!",
+          "ja": "ピョンピョン、デッドプール様のお通りだ！ 空中でもう一度ジャンプできるぜ！ バニーホップで誰かの頭を踏むか壁を蹴れば、クールダウンがリセットされるんだ。誰かの頭に着地したら？ そいつは頭痛に悩まされるってわけ！ ヒャッホー！"
         }
       },
       {
@@ -4916,8 +4916,8 @@
           ["Spell Field Radius", "1.2m"]
         ],
         "description_trans": {
-          "ko": "Unleash a devastating beam of energy that inflicts a Bleed.",
-          "ja": "Unleash a devastating beam of energy that inflicts a Bleed."
+          "ko": "강력한 에너지 광선을 발사해 적에게 출혈을 일으킵니다.",
+          "ja": "強力なエネルギービームを放ち、敵に出血を付与する。"
         }
       },
       {
@@ -5481,7 +5481,7 @@
           ["Maximum Distance", "8m without Crystals; 10m with Crystals"]
         ],
         "description_trans": {
-          "ko": "전방을 벱니다. 혈정이 하나 이상 있으면 사거리가 늘어나며, 혈정이 많을수록 피해가 증가합니다.",
+          "ko": "전방을 벱니다. 혈정이 1개 이상 있으면 사거리가 늘어나며, 혈정이 많을수록 피해가 증가합니다.",
           "ja": "前方を斬る。血の結晶が1個以上あると射程が延び、結晶が多いほどダメージが増加する。"
         }
       },
@@ -5934,8 +5934,8 @@
           ["Maximum Dash Speed", "60m/s"]
         ],
         "description_trans": {
-          "ko": "Launch a trap containing the monster Diablo. Once deployed, it becomes Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free",
-          "ja": "Launch a trap containing the monster Diablo. Once deployed, it becomes Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free"
+          "ko": "괴수 디아블로가 든 덫을 발사합니다. 설치된 덫은 무적 상태가 됩니다. 적이 덫을 건드리면 디아블로가 적을 속박하고 피해를 줍니다. 다시 사용하면 붙잡힌 적에게 돌진합니다. 적은 디아블로를 처치해 속박에서 벗어날 수 있습니다.",
+          "ja": "怪獣ディアブロが潜む罠を放つ。設置された罠は無敵になる。敵が罠を作動させると、ディアブロが敵を拘束してダメージを与える。再発動すると捕らえた敵に向かってダッシュする。敵はディアブロを倒すと拘束から逃れられる。"
         }
       },
       {
@@ -8960,9 +8960,9 @@
         "description": "Generate a Flame Shield for a targeted ally that blocks incoming damage while providing a Continuous Healing aura to everyone nearby. Projectiles from teammates shot through the Flame Shield receive a Damage Boost. Enemies that pass though the shield are Slowed",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0y3irl675pm6t-3g61jk7soo18x/avatar_652c8152.png",
         "partner_name": {
-          "en": "Human",
-          "ko": "Human",
-          "ja": "Human"
+          "en": "HUMAN TORCH",
+          "ko": "휴먼 토치",
+          "ja": "ヒューマン・トーチ"
         },
         "key": "Right Click",
         "key_trans": {
@@ -8988,9 +8988,9 @@
         "description": "When teaming up with Human Torch, the Flame Shield boasts a larger radius and heavily increased shield value.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0y3irl675pm6t-3g61jk7soo18x/avatar_652c8152.png",
         "partner_name": {
-          "en": "Human",
-          "ko": "Human",
-          "ja": "Human"
+          "en": "HUMAN TORCH",
+          "ko": "휴먼 토치",
+          "ja": "ヒューマン・トーチ"
         },
         "key": "Right Click",
         "key_trans": {
@@ -9299,8 +9299,8 @@
           ["Damage", "45"]
         ],
         "description_trans": {
-          "ko": "강력한 어퍼컷을 날려 적들을 공중으로 띄워 올립니다(Launch Up).",
-          "ja": "強力なアッパーカットを放ち、敵を上空へ打ち上げる(Launch Up)。"
+          "ko": "강력한 어퍼컷으로 적을 공중에 띄웁니다. 이후 다리를 휘둘러 후속 공격을 할 수 있습니다.",
+          "ja": "強力なアッパーカットで敵を打ち上げる。その後、足払いで追撃できる。"
         }
       },
       {
@@ -9326,8 +9326,8 @@
           ["Damage", "50"]
         ],
         "description_trans": {
-          "ko": "더 씽과 함께 플레이 시, 어퍼컷을 날린 후 곧바로 전방 하단 후리기(leg sweep) 후속 공격으로 직접 연계할 수 있습니다.",
-          "ja": "ザ・シングとチームアップ時、アッパーカットから直後に足払い薙ぎ払いの追撃へと直接コンボ連携できるようになる。"
+          "ko": "더 씽과 팀업하면 어퍼컷 직후 다리 후리기로 연계할 수 있으며, 가하는 피해가 증가합니다.",
+          "ja": "ザ・シングとチームアップすると、アッパーカットからすぐに足払いにつなげることができ、与えるダメージが増加する。"
         }
       },
       {
@@ -9909,8 +9909,8 @@
           ["Cooldown", "3 charges, with each charge taking 6s to recharge"]
         ],
         "description_trans": {
-          "ko": "Spit a bubble that heals the ally who collects it, granting them Healing Boost and Movement Boost",
-          "ja": "Spit a bubble that heals the ally who collects it, granting them Healing Boost and Movement Boost"
+          "ko": "방울을 뱉습니다. 방울을 획득한 아군의 체력을 회복시키고 받는 치유량과 이동 속도를 높입니다.",
+          "ja": "泡を吐き出す。泡を拾った味方の体力を回復し、被回復量と移動速度を上昇させる。"
         }
       },
       {
@@ -12545,8 +12545,8 @@
           ["Healing Range", "8m radius"]
         ],
         "description_trans": {
-          "ko": "클록 & 대거와 함께 플레이 시, 위상 상태 지속 시간이 늘어나고 돌진 거리가 증가하며, 빛 에너지 치유 파동의 범위가 넓어지고 치유량이 대폭 강화됩니다.",
-          "ja": "クローク＆ダガーとチームアップ時、フェーズ持続時間が延長されダッシュ距離が延伸、さらに回復波動の半径と回復量が大幅に強化される。"
+          "ko": "클록 & 대거와 팀업하면 돌진 거리가 늘어나고 빛 에너지 치유 파동의 반경과 치유량이 증가합니다.",
+          "ja": "クローク＆ダガーとチームアップすると、ダッシュ距離が延び、光エネルギーの回復波の半径と回復量が増加する。"
         }
       },
       {
@@ -13088,8 +13088,8 @@
           ["Slam Down Range", "3m radius"]
         ],
         "description_trans": {
-          "ko": "로그가 나이트크롤러에게 크로노비움의 힘을 부여합니다. 사용 시 잠시 사라지며 사라진 지점에서 에너지가 퍼져 적에게 피해를 주고 아군을 치유합니다. 잠시 후 원래 위치 위에 나타나 세 자루의 검으로 내려찍어 추가 피해를 주고 범위 안의 적을 둔화시킵니다.",
-          "ja": "ローグがナイトクローラーにクロノビウムの力を与える。発動時に一瞬姿を消し、その地点からエネルギーが広がって敵にダメージを与え、味方を回復する。少し後に元の位置の上空に現れ、3本の剣で叩きつけて追加ダメージを与え、範囲内の敵を減速させる。"
+          "ko": "로그가 나이트크롤러에게 크로노비움의 힘을 부여합니다. 사용 시 잠시 사라지며 사라진 지점에서 에너지가 퍼져 적에게 피해를 주고 아군을 치유합니다. 잠시 후 원래 위치 위에 나타나 세 자루의 검으로 내려찍어 범위 안의 적에게 추가 피해를 줍니다.",
+          "ja": "ローグがナイトクローラーにクロノビウムの力を与える。発動時に一瞬姿を消し、その地点からエネルギーが広がって敵にダメージを与え、味方を回復する。少し後に元の位置の上空に現れ、3本の剣を叩きつけて範囲内の敵に追加ダメージを与える。"
         }
       },
       {
@@ -13245,8 +13245,8 @@
           ["Special Effect 2", "While trapped in the Cyber-Web, Peni Parker receives 25 healing per second. Any excess healing is converted into Bonus Health, up to a maximum of 150 Health, and grants a 25% Movement Boost"]
         ],
         "description_trans": {
-          "ko": "Cast webbing that applies a Web-Tracer and Slows enemies. Hitting an enemy with a Web-Tracer again Immobilizes them. Hitting the environment creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health",
-          "ja": "Cast webbing that applies a Web-Tracer and Slows enemies. Hitting an enemy with a Web-Tracer again Immobilizes them. Hitting the environment creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health"
+          "ko": "거미줄을 발사해 적에게 웹 트레이서를 부착하고 감속시킵니다. 웹 트레이서가 부착된 적에게 다시 적중하면 적을 속박합니다. 지형에 맞으면 사이버 거미줄을 생성합니다. 거미줄 안에서 페니는 지속적으로 체력을 회복하고 이동 속도가 증가합니다. 초과 치유량은 추가 체력으로 전환됩니다.",
+          "ja": "ウェブを放ち、敵にウェブ・トレーサーを付けて減速させる。トレーサーが付いた敵に再び命中すると、その敵を移動不能にする。地形に当たるとサイバーウェブを生成する。ウェブ内ではペニーの体力が継続的に回復し、移動速度が上昇する。超過回復量はボーナス体力に変換される。"
         }
       },
       {
@@ -13295,8 +13295,8 @@
           ["Special Effect", "Two Spider-Drones are generated every 3s, slows hit enemies by 8% for 2s, each hit stacks the effect and resets the slow period, stacking up to 40%"]
         ],
         "description_trans": {
-          "ko": "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits",
-          "ja": "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits"
+          "ko": "목표 지점에 생체 거미집을 설치해 주기적으로 스파이더 드론을 내보내고 사이버 거미줄을 생성합니다. 거미줄 안에서 페니는 지속적으로 체력을 회복하고 이동 속도가 증가합니다. 초과 치유량은 추가 체력으로 전환됩니다. 스파이더 드론이 적에게 적중할 때마다 감속 효과가 중첩되고 지속 시간이 갱신됩니다.",
+          "ja": "指定地点にバイオニック・スパイダーネストを設置し、定期的にスパイダードローンを放出してサイバーウェブを生成する。ウェブ内ではペニーの体力が継続的に回復し、移動速度が上昇する。超過回復量はボーナス体力に変換される。ドローンが敵に命中するたびに減速効果が重複し、持続時間が更新される。"
         }
       },
       {
@@ -13520,8 +13520,8 @@
           ["Self Bonus Health After the Explosion", "5/s for 4 s"]
         ],
         "description_trans": {
-          "ko": "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and briefly grants Phoenix Bonus Health. Sparks from explosions will not stack within a brief period",
-          "ja": "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and briefly grants Phoenix Bonus Health. Sparks from explosions will not stack within a brief period"
+          "ko": "전방으로 화염 투사체를 발사해 적중한 적에게 불꽃을 1개 부여합니다. 치명타 시에는 2개를 부여합니다. 불꽃이 3개 쌓이면 폭발이 일어나 주변 적에게 불꽃을 1개 부여하고 피닉스는 잠시 추가 체력을 얻습니다. 폭발로 부여된 불꽃은 짧은 시간 동안 중첩되지 않습니다.",
+          "ja": "前方に火炎弾を放ち、命中した敵に火花を1個付与する。クリティカルヒット時は2個付与する。火花が3個たまると爆発が起こり、周囲の敵に火花を1個付与し、フェニックスは一時的にボーナス体力を得る。爆発で付与された火花は短時間重複しない。"
         }
       },
       {
@@ -13640,8 +13640,8 @@
           ["Stun Duration", "0.3s"]
         ],
         "description_trans": {
-          "ko": "사이오닉 기폭(Psionic Detonation)이 피닉스 네더파이어로 교체되어 목표 지점에 염동력 표식을 남깁니다. 적중 시 적을 잠시 기절(Stun)시키는 1차 소폭발을 일으킨 후 치유 감소 효과를 부여하는 2차 대폭발 2회를 연쇄 발생시킵니다. 모든 폭발은 적에게 불꽃(Sparks)을 남깁니다.",
-          "ja": "サイオニック・デトネーションがフェニックス・ネザーファイアに変更され、目標地点に念動標印を付与する。命中時に敵を短時間スタンさせる小爆発を起こし、続いて回復阻害を与える2回の大爆発が連鎖する。全爆発が敵にスパークを付与する。"
+          "ko": "사이오닉 기폭의 재사용 대기시간이 줄어들고, 스킬이 피닉스 네더파이어로 교체됩니다. 목표 지점에 염동력 표식을 남기고 적중 시 작은 폭발로 적을 잠시 기절시킨 뒤 더 큰 폭발을 두 번 일으킵니다. 폭발할 때마다 적에게 불꽃을 부여합니다.",
+          "ja": "サイオニック・デトネーションのクールダウンが短縮され、フェニックス・ネザーファイアに置き換わる。指定地点に念動マークを付け、命中時に小爆発で敵を短時間スタンさせた後、さらに大きな爆発を2回起こす。爆発のたびに敵に火花を付与する。"
         }
       },
       {
@@ -13726,8 +13726,8 @@
           ["Self Healing Amount", "65"]
         ],
         "description_trans": {
-          "ko": "로그와 함께 플레이 시, 염동력 충격파의 폭이 넓어지고 피닉스 포스의 대상 탐지 반경이 확장됩니다.",
-          "ja": "ローグとチームアップ時、念動衝撃波の横幅が拡大し、フェニックスフォースのターゲット探知範囲が広がる。"
+          "ko": "로그와 팀업하면 피닉스 포스가 타격할 때마다 불꽃을 하나 더 부여하고 피닉스의 체력을 더 많이 회복시킵니다. 타격 횟수도 증가합니다.",
+          "ja": "ローグとチームアップすると、フェニックスフォースが攻撃するたびに火花を追加で1個付与し、フェニックスの体力をより多く回復する。攻撃回数も増加する。"
         }
       }
     ]
@@ -14737,8 +14737,8 @@
           ["Slow Rate", "30%"]
         ],
         "description_trans": {
-          "ko": "Land a hit on a target or the scene, or press again to generate a Force Field. The initial explosion Stuns enemies within range, while continuing to apply a Slow effect for the remaining duration. Continuously inflicts Chaos Marks on enemies within range",
-          "ja": "Land a hit on a target or the scene, or press again to generate a Force Field. The initial explosion Stuns enemies within range, while continuing to apply a Slow effect for the remaining duration. Continuously inflicts Chaos Marks on enemies within range"
+          "ko": "대상이나 지형에 적중하거나 스킬을 다시 사용하면 역장이 생성됩니다. 처음 폭발할 때 범위 내 적을 기절시키고, 남은 시간 동안 적을 감속시킵니다. 역장 안의 적에게 지속적으로 혼돈 표식을 부여합니다.",
+          "ja": "標的や地形に命中するか、再発動すると力場を生成する。最初の爆発で範囲内の敵をスタンさせ、その後は力場が消えるまで敵を減速させる。範囲内の敵にカオスマークを継続的に付与する。"
         }
       },
       {
@@ -14883,8 +14883,8 @@
           ["Explosion Range", "6m spherical radius"]
         ],
         "description_trans": {
-          "ko": "어둠의 인장(Dark Seal) 역장에 폭죽 에너지를 주입하여 플라스모이드 인장으로 변환시켜 2차 폭발을 일으킬 수 있게 합니다. 플라스모이드 인장을 전개한 후 지속 시간 동안 스킬 키를 다시 누르면 폭죽이 기폭되어 피해를 입히고 취약(Vulnerability)을 부여합니다.",
-          "ja": "ダークシールの力場に花火エネルギーを注入してプラズモイド・シールへと変異させ、2次起爆を可能にする。力場展開中に再度スキルキーを押すと花火が炸裂し、ダメージと脆弱(Vulnerability)を付与する。"
+          "ko": "어둠의 인장 역장에 폭죽 에너지를 주입해 추가 폭발이 가능한 플라스모이드 인장으로 바꿉니다. 인장을 펼친 뒤 효과가 지속되는 동안 E 키를 다시 누르면 폭죽이 터져 적에게 피해를 주고 취약 효과를 부여합니다.",
+          "ja": "ダークシールの力場に花火のエネルギーを注ぎ、再爆発が可能なプラズモイド・シールに変える。展開中にもう一度Eキーを押すと花火が爆発し、敵にダメージを与えて脆弱を付与する。"
         }
       },
       {
@@ -15326,8 +15326,8 @@
           ["Slow Rate", "20%"]
         ],
         "description_trans": {
-          "ko": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. An Acorn Rain then forms centered on the target, dealing continuous damage to enemies in the area and inflicting a Slow effect.",
-          "ja": "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. An Acorn Rain then forms centered on the target, dealing continuous damage to enemies in the area and inflicting a Slow effect."
+          "ko": "도토리를 발사해 다람쥐 경비대를 소환하고 처음 적중한 적을 가둡니다. 이어서 대상 주변에 도토리 비를 내려 범위 내 적에게 지속 피해를 주고 감속시킵니다.",
+          "ja": "ドングリを放ってリス警備隊を呼び出し、最初に命中した敵を閉じ込める。続いてその敵を中心にドングリの雨を降らせ、範囲内の敵に継続ダメージを与えて減速させる。"
         }
       },
       {
@@ -15370,8 +15370,8 @@
           ["Cooldown", "8s"]
         ],
         "description_trans": {
-          "ko": "Rocket upwards with a bounce of her tail, gaining one-time Bonus Health.",
-          "ja": "Rocket upwards with a bounce of her tail, gaining one-time Bonus Health."
+          "ko": "꼬리의 반동으로 높이 뛰어오르며 추가 체력을 한 번 얻습니다.",
+          "ja": "尻尾の反動で高く跳び上がり、ボーナス体力を一度だけ得る。"
         }
       },
       {
@@ -15395,8 +15395,8 @@
           ["Special Effect", "During this state, Burst Acorns travel in a straight line (unaffected by gravity) and cannot bounce. This boost persists until its duration ends, even after using the refreshed ability"]
         ],
         "description_trans": {
-          "ko": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Grants a brief Attack Speed Boost upon casting. During this state, projectile speed is increased, Burst Acorns damage is slightly reduced, and acorn gravity is removed.",
-          "ja": "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Grants a brief Attack Speed Boost upon casting. During this state, projectile speed is increased, Burst Acorns damage is slightly reduced, and acorn gravity is removed."
+          "ko": "폭발 도토리를 재장전하고, 짧은 시간 안에 한 번 재사용 대기시간 없이 스킬을 사용할 수 있습니다. 발동 시 잠시 공격 속도가 증가합니다. 이 상태에서는 폭발 도토리의 비행 속도가 빨라지고 피해량이 소폭 감소하며 중력의 영향을 받지 않습니다.",
+          "ja": "炸裂ドングリをリロードし、短時間に一度だけクールダウンなしでアビリティを使用できる。発動時に攻撃速度が一時的に上昇する。この間、炸裂ドングリの弾速が上がり、ダメージがわずかに低下し、重力の影響を受けなくなる。"
         }
       }
     ],
@@ -16201,8 +16201,8 @@
           ["Damage", "60.00"]
         ],
         "description_trans": {
-          "ko": "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage",
-          "ja": "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage"
+          "ko": "착지 지점에 장막을 펼치는 암흑 마법 구체를 던집니다. 장막을 통과한 저주받은 쌍권총의 탄환은 악마 에너지를 더 많이 생성하고, 반악마 상태에서 발사한 악마의 소총 탄환은 생명력 흡수율이 증가합니다. 장막을 통과한 적 투사체의 피해량과 치유량은 감소하며, 장막을 통과하는 적은 피해를 받습니다.",
+          "ja": "着弾地点に帳を張る闇の魔球を投げる。帳を通過した呪いの二丁拳銃の弾はより多くの悪魔エネルギーを生成し、半悪魔形態で放つ悪魔のライフルの弾はライフスティールが強化される。帳を通過した敵の投射物はダメージと回復量が低下し、帳を通り抜けた敵はダメージを受ける。"
         }
       },
       {
@@ -16310,8 +16310,8 @@
           ["Explosion Range", "8m spherical radius"]
         ],
         "description_trans": {
-          "ko": "Enhances Abyssal Veil into a Lunar Barrier that blocks projectiles. Upon breaking, it detonates, damaging enemies. Enemies passing through take damage.",
-          "ja": "Enhances Abyssal Veil into a Lunar Barrier that blocks projectiles. Upon breaking, it detonates, damaging enemies. Enemies passing through take damage."
+          "ko": "심연의 장막을 투사체를 막는 달의 방벽으로 강화합니다. 방벽은 파괴될 때 폭발해 적에게 피해를 줍니다. 방벽을 통과하는 적도 피해를 받습니다.",
+          "ja": "深淵の帳を、投射物を防ぐ月の障壁に強化する。障壁は破壊されると爆発し、敵にダメージを与える。障壁を通り抜けた敵もダメージを受ける。"
         }
       },
       {
@@ -16339,8 +16339,8 @@
           ["Damage Falloff per Bounce", "50%"]
         ],
         "description_trans": {
-          "ko": "When teaming up with Moon Knight, the Lunar Barrier has greater shield value, and The Hood's attacks that pass through it gain a bounce effect",
-          "ja": "When teaming up with Moon Knight, the Lunar Barrier has greater shield value, and The Hood's attacks that pass through it gain a bounce effect"
+          "ko": "문나이트와 팀업하면 달의 방벽 내구도가 증가하고, 방벽을 통과한 더 후드의 공격에 도탄 효과가 추가됩니다.",
+          "ja": "ムーンナイトとチームアップすると、月の障壁の耐久値が上がり、障壁を通過したザ・フッドの攻撃が跳ね返るようになる。"
         }
       }
     ]
@@ -16827,9 +16827,9 @@
         "description": "Enter an enhanced state upon activation. For the duration, The Thing's fists are violently engulfed in flames. Every Rocky Jab deals splash damage, and every Stone Haymaker creates an explosion, dealing damage in a frontal cone.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0y3irl675pm6t-3g61jk7soo18x/avatar_652c8152.png",
         "partner_name": {
-          "en": "Human",
-          "ko": "Human",
-          "ja": "Human"
+          "en": "HUMAN TORCH",
+          "ko": "휴먼 토치",
+          "ja": "ヒューマン・トーチ"
         },
         "key": "C",
         "key_trans": {
@@ -16857,9 +16857,9 @@
         "description": "When teaming up with Human Torch, Human Torch can lift The Thing into the air and slam him down, dealing damage and Stun to enemies. The Thing then automatically enters his flaming enhanced state upon landing.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0y3irl675pm6t-3g61jk7soo18x/avatar_652c8152.png",
         "partner_name": {
-          "en": "Human",
-          "ko": "Human",
-          "ja": "Human"
+          "en": "HUMAN TORCH",
+          "ko": "휴먼 토치",
+          "ja": "ヒューマン・トーチ"
         },
         "key": "X",
         "key_trans": {

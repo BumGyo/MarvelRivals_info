@@ -4663,6 +4663,58 @@
     "Hit Effect": {
       "ko": "적중 효과",
       "ja": "命中時の効果"
+    },
+    "Lock-on Damage Over Time": {
+      "ko": "조준 고정 중 지속 피해",
+      "ja": "ロックオン中の継続ダメージ"
+    },
+    "Concussive Beam Attack Speed Boost": {
+      "ko": "충격 광선 공격 속도 증가",
+      "ja": "衝撃ビームの攻撃速度上昇"
+    },
+    "Activated Healing Factor Duration": {
+      "ko": "힐링 팩터 발동 지속 시간",
+      "ja": "ヒーリングファクターの発動持続時間"
+    },
+    "Enhanced Frenzied Feast Cooldown": {
+      "ko": "강화된 광란의 포식 재사용 대기시간",
+      "ja": "強化版フレンジー・フィーストのクールダウン"
+    },
+    "Enhanced Savage Predation Cooldown": {
+      "ko": "강화된 야성의 사냥 재사용 대기시간",
+      "ja": "強化版サベージ・プレデーションのクールダウン"
+    },
+    "Energy Gained per Point of Damage": {
+      "ko": "피해 1당 에너지 획득량",
+      "ja": "ダメージ1あたりのエネルギー獲得量"
+    },
+    "Full Charge Time": {
+      "ko": "최대 충전 시간",
+      "ja": "フルチャージ時間"
+    },
+    "Re-stealth Interval After Breaking Invisibility": {
+      "ko": "은신 해제 후 재은신까지 걸리는 시간",
+      "ja": "ステルス解除から再突入までの時間"
+    },
+    "Initial Explosion Stun Duration": {
+      "ko": "첫 폭발 기절 지속 시간",
+      "ja": "初撃の爆発によるスタン時間"
+    },
+    "Acorn Rain": {
+      "ko": "도토리 비",
+      "ja": "ドングリの雨"
+    },
+    "Burst Acorn Fire Rate": {
+      "ko": "폭발 도토리 발사 속도",
+      "ja": "炸裂ドングリの連射速度"
+    },
+    "Burst Acorn Projectile Speed": {
+      "ko": "폭발 도토리 비행 속도",
+      "ja": "炸裂ドングリの弾速"
+    },
+    "Burst Acorn Spell Field Damage": {
+      "ko": "폭발 도토리 범위 피해",
+      "ja": "炸裂ドングリの範囲ダメージ"
     }
   },
   "values": {
@@ -5131,8 +5183,8 @@
       "ja": "12（1射あたり短剣1本）"
     },
     "Each point of Dark Magic deals 1.3 damage": {
-      "ko": "Dark Magic 1포인트당 1.3 데미지",
-      "ja": "Dark Magic 1ポイントにつき1.3ダメージ"
+      "ko": "암흑 마법 1포인트당 피해 1.3",
+      "ja": "闇の魔力1ポイントにつき1.3ダメージ"
     },
     "Each point of energy deals 1.3 damage.": {
       "ko": "에너지 1포인트당 1.3 데미지",
@@ -5847,8 +5899,8 @@
       "ja": "連射間隔0.05秒、発射ラウンド間隔0.57秒"
     },
     "25, up to a max of 76 Bonus Health": {
-      "ko": "25 (최대 76 Bonus Health)",
-      "ja": "25（最大76 Bonus Health）"
+      "ko": "추가 체력 25 (최대 76)",
+      "ja": "ボーナス体力25（最大76）"
     },
     "Delayed Spherical Spell Field": {
       "ko": "시간차 폭발 구형 장판",
@@ -6527,8 +6579,8 @@
       "ja": "エネルギーに応じてダメージ増加: 0で毎秒70、99で毎秒110、最大エネルギーで毎秒140"
     },
     "Energy gain: Hero hit: 12/s; Sentience hit: 18/s; Common summons hit: 5/s; Shield hit: 6/s. Falloff begins 4s after not hitting an enemy, at a rate of 30/s": {
-      "ko": "에너지 획득: 영웅 적중 초당 12, Sentience 적중 초당 18, 일반 소환수 적중 초당 5, 쉴드 적중 초당 6. 적 미적중 4초 후 초당 30씩 감쇠",
-      "ja": "エネルギー獲得: ヒーロー命中 毎秒12、Sentience命中 毎秒18、通常召喚物命中 毎秒5、シールド命中 毎秒6。敵非命中4秒後、毎秒30ずつ減衰"
+      "ko": "에너지 획득량: 영웅 적중 시 초당 12, 지각체 적중 시 초당 18, 일반 소환물 적중 시 초당 5, 보호막 적중 시 초당 6. 적을 맞히지 않고 4초가 지나면 초당 30씩 감소",
+      "ja": "エネルギー獲得量：ヒーローに命中すると毎秒12、知覚体は毎秒18、通常の召喚物は毎秒5、シールドは毎秒6。敵に命中しないまま4秒経過すると毎秒30ずつ減少"
     },
     "First & second hit: 50; third hit: 70; fourth hit: 80": {
       "ko": "1~2타: 50 | 3타: 70 | 4타: 80",
@@ -7477,6 +7529,14 @@
     "Base duration: 8s; each Spirit Tail extends the duration by 2s, up to a maximum of 12s": {
       "ko": "기본 지속 8초 | 영혼 꼬리당 2초 연장 (최대 12초)",
       "ja": "基本持続8秒 | 霊狐の尾1本ごとに2秒延長（最大12秒）"
+    },
+    "The trap is visible immediately upon cast, and becomes Invulnerable after deployment until triggered": {
+      "ko": "덫은 발사 직후부터 보이며, 설치된 후에는 발동할 때까지 무적 상태가 됩니다.",
+      "ja": "罠は発射直後から見え、設置されてから作動するまでは無敵になります。"
+    },
+    "During this state, Burst Acorns travel in a straight line (unaffected by gravity) and cannot bounce. This boost persists until its duration ends, even after using the refreshed ability": {
+      "ko": "강화 중에는 폭발 도토리가 중력의 영향을 받지 않고 직선으로 날아가며 튕기지 않습니다. 재사용 대기시간이 초기화된 스킬을 사용해도 강화 효과는 지속 시간이 끝날 때까지 유지됩니다.",
+      "ja": "強化中、炸裂ドングリは重力の影響を受けずに直進し、跳ね返りません。クールダウンがリセットされたアビリティを使った後も、強化効果は持続時間が終わるまで続きます。"
     }
   },
   "patterns": [
@@ -7727,8 +7787,8 @@
     },
     {
       "regex": "^(\\d+(?:\\.\\d+)?)\\s*damage per round$",
-      "ko": "$1 발당 데미지",
-      "ja": "$1 発あたりのダメージ"
+      "ko": "발당 피해 $1",
+      "ja": "1発あたり$1ダメージ"
     },
     {
       "regex": "^(\\d+(?:\\.\\d+)?)\\s*damage per tick$",
@@ -8192,7 +8252,7 @@
     },
     {
       "regex": "^(\\d+(?:\\.\\d+)?) Blood converts into (\\d+(?:\\.\\d+)?) Blood Crystals?$",
-      "ko": "혈액 $1을 혈정 $2개로 전환",
+      "ko": "혈액 $1당 혈정 $2개로 전환",
       "ja": "血液$1を血の結晶$2個に変換"
     },
     {
@@ -8224,6 +8284,76 @@
       "regex": "^(\\d+(?:\\.\\d+)?) charges?, with each charge taking (\\d+(?:\\.\\d+)?)s to recharge\\.$",
       "ko": "$1회 충전, 1회 충전에 $2초",
       "ja": "$1回チャージ、1回の再チャージに$2秒"
+    },
+    {
+      "regex": "^Maintain a forward speed of at least (\\d+(?:\\.\\d+)?)m/s for (\\d+(?:\\.\\d+)?)s\\.?$",
+      "ko": "$2초 동안 전진 속도를 $1m/s 이상으로 유지",
+      "ja": "前進速度を$1m/s以上に$2秒間維持する"
+    },
+    {
+      "regex": "^Locked-on enemies are Revealed, remaining Revealed for (\\d+(?:\\.\\d+)?)s after losing sight\\.?$",
+      "ko": "조준이 고정된 적의 위치가 드러나며, 시야에서 벗어난 뒤에도 $1초 동안 표시됩니다.",
+      "ja": "ロックオンした敵の位置が表示され、視界から外れても$1秒間表示が続きます。"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?) with the shotgun, (\\d+(?:\\.\\d+)?) with the sword\\.?$",
+      "ko": "산탄총 $1, 검 $2",
+      "ja": "ショットガンで$1、刀で$2"
+    },
+    {
+      "regex": "^First strike: (\\d+(?:\\.\\d+)?); second strike: (\\d+(?:\\.\\d+)?) \\((\\d+(?:\\.\\d+)?) hits?, (\\d+(?:\\.\\d+)?) each\\); third strike: (\\d+(?:\\.\\d+)?)\\.?$",
+      "ko": "1타: $1 | 2타: $2 ($3회 적중, 회당 $4) | 3타: $5",
+      "ja": "1撃目: $1 | 2撃目: $2（$3ヒット、各$4） | 3撃目: $5"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?)s \\(reduced to (\\d+(?:\\.\\d+)?)s when stomping another character's head\\)\\.?$",
+      "ko": "$1초 (다른 캐릭터의 머리를 밟으면 $2초로 단축)",
+      "ja": "$1秒（他のキャラクターの頭を踏むと$2秒に短縮）"
+    },
+    {
+      "regex": "^Successfully blocking projectiles restores (\\d+(?:\\.\\d+)?) Sleight of Hand cards? for Gambit\\.?$",
+      "ko": "투사체를 막으면 갬빗의 손재주 카드가 $1장 회복됩니다.",
+      "ja": "投射物を防ぐと、ガンビットのスライト・オブ・ハンドのカードが$1枚回復します。"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*[-–]\\s*(\\d+(?:\\.\\d+)?)\\s*m/s \\(Increases with charge time, reaching maximum speed after (\\d+(?:\\.\\d+)?)s at normal charge speed\\)\\.?$",
+      "ko": "$1~$2m/s (충전할수록 빨라지며 기본 충전 속도 기준 $3초 후 최대 속도에 도달)",
+      "ja": "$1～$2m/s（チャージ時間に応じて加速し、通常のチャージ速度では$3秒後に最高速度に到達）"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?)\\s*[-–]\\s*(\\d+(?:\\.\\d+)?) per arrow \\(Increases with charge time, reaching maximum damage after (\\d+(?:\\.\\d+)?)s at normal charge speed\\)\\.?$",
+      "ko": "화살 한 발당 $1~$2 (충전할수록 피해량이 증가하며 기본 충전 속도 기준 $3초 후 최대 피해량에 도달)",
+      "ja": "矢1本あたり$1～$2（チャージ時間に応じてダメージが増加し、通常のチャージ速度では$3秒後に最大ダメージに到達）"
+    },
+    {
+      "regex": "^Over (\\d+(?:\\.\\d+)?)s\\.?$",
+      "ko": "$1초 초과",
+      "ja": "$1秒超"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?) ammo per shot\\.?$",
+      "ko": "발사당 탄약 $1 소모",
+      "ja": "射撃ごとに弾薬を$1消費"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?) charges?, with each charge taking approximately (\\d+(?:\\.\\d+)?)s to recharge\\.?$",
+      "ko": "$1회 충전, 한 번 충전하는 데 약 $2초",
+      "ja": "$1回チャージ、1回の再チャージに約$2秒"
+    },
+    {
+      "regex": "^When the projectile is recalled, it will move (\\d+(?:\\.\\d+)?)m toward the crosshair before returning to Psylocke\\.?$",
+      "ko": "회수 시 투사체가 조준점 방향으로 $1m 이동한 뒤 사일록에게 돌아옵니다.",
+      "ja": "回収時、投射物は照準に向かって$1m移動してからサイロックのもとに戻ります。"
+    },
+    {
+      "regex": "^(\\d+(?:\\.\\d+)?) \\((\\d+(?:\\.\\d+)?)% of normal\\)\\.?$",
+      "ko": "$1 (기본 피해량의 $2%)",
+      "ja": "$1（通常ダメージの$2%）"
+    },
+    {
+      "regex": "^Ultron is Unstoppable during his ultimate\\. Each hit deals (\\d+(?:\\.\\d+)?) additional damage to Bonus Health\\.?$",
+      "ko": "울트론은 궁극기 사용 중 저지 불가 상태가 됩니다. 공격이 적중할 때마다 추가 체력에 $1의 추가 피해를 줍니다.",
+      "ja": "ウルトロンはアルティメット発動中、妨害無効になります。攻撃が命中するたびに、ボーナス体力に$1の追加ダメージを与えます。"
     }
   ]
 }

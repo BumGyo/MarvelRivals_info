@@ -3492,7 +3492,7 @@
     "ja": "完全なる九尾の狐の姿を現顕させ、周囲の味方を継続回復する。"
   },
   "Slash forward. Holding at least 1 Blood Crystal extends range, and each crystal increases damage.": {
-    "ko": "전방을 벱니다. 혈정이 하나 이상 있으면 사거리가 늘어나며, 혈정이 많을수록 피해가 증가합니다.",
+    "ko": "전방을 벱니다. 혈정이 1개 이상 있으면 사거리가 늘어나며, 혈정이 많을수록 피해가 증가합니다.",
     "ja": "前方を斬る。血の結晶が1個以上あると射程が延び、結晶が多いほどダメージが増加する。"
   },
   "Fire a torrent of blood that pulls struck foes toward you and applies Corrosion, dealing damage over time.": {
@@ -3518,5 +3518,69 @@
   "Turn nearby allies into Thralls while gaining a Speed Boost and enhanced Lifesteal. A portion of Thralls' damage and healing heals you. If you survive until the ability ends, any defeated Thralls revive beside you with partial Health.": {
     "ko": "주변 아군을 권속으로 만들고 자신의 이동 속도와 생명력 흡수율을 높입니다. 권속이 주는 피해와 치유량의 일부만큼 자신의 체력을 회복합니다. 효과가 끝날 때까지 생존하면 쓰러진 권속이 체력을 일부 회복한 채 곁에서 부활합니다.",
     "ja": "周囲の味方を眷属にし、自身の移動速度とライフスティールを強化する。眷属の与ダメージと回復量の一部で自身の体力を回復する。効果終了まで生き残ると、倒れた眷属が体力の一部を回復して自分のそばで復活する。"
+  },
+  "Create a hypnosis field. Disables movement abilities and Grounds all enemies caught within": {
+    "ko": "최면장을 펼칩니다. 범위 안의 모든 적은 이동기를 사용할 수 없으며 강제로 지상으로 끌려 내려옵니다.",
+    "ja": "催眠フィールドを展開する。範囲内のすべての敵の移動アビリティを封じ、強制的に地上に降ろす。"
+  },
+  "Dash forward. If wielding your gun, shoot at enemies upon impact, applying Slow. If wielding your sword, deliver a cleaving strike that inflicts Healing Reduction": {
+    "ko": "전방으로 돌진합니다. 총을 들고 있으면 충돌한 적을 사격해 감속시키고, 검을 들고 있으면 크게 베어 적이 받는 치유량을 감소시킵니다.",
+    "ja": "前方にダッシュする。銃を装備中は衝突した敵を撃って減速させ、刀を装備中は敵を薙ぎ払って被回復量を減少させる。"
+  },
+  "Slam down from the sky onto the targeted area": {
+    "ko": "공중에서 목표 지점으로 내리찍습니다.",
+    "ja": "上空から狙った地点に向かって急降下し、地面を叩く。"
+  },
+  "Expend Fury to unleash Devil's Chain or Devil's Throw. Devil's Chain converts damage into Bonus Health, and temporarily enables Cross Interrogation": {
+    "ko": "분노를 소모해 악마의 사슬이나 악마의 투척을 사용합니다. 악마의 사슬은 가한 피해를 추가 체력으로 전환하고, 잠시 동안 교차 심문을 사용할 수 있게 합니다.",
+    "ja": "フューリーを消費してデビルズチェーンかデビルズスローを放つ。デビルズチェーンは与えたダメージをボーナス体力に変換し、一時的にクロス・インテロゲーションを使用可能にする。"
+  },
+  "Hippity-hoppity, Deadpool's on your property! Watch me squeeze in a second jump midair! Hop on heads or kick off walls with Bunny Hop to refresh the cooldown, and if I land on someone? A headache for them. Whee!": {
+    "ko": "깡충깡충, 데드풀님이 나가신다! 공중에서 한 번 더 뛸 수 있지! 토끼뜀으로 누군가의 머리를 밟거나 벽을 차면 재사용 대기시간이 초기화돼. 누군가의 머리 위에 착지하면? 그쪽은 두통 당첨이지! 야호!",
+    "ja": "ピョンピョン、デッドプール様のお通りだ！ 空中でもう一度ジャンプできるぜ！ バニーホップで誰かの頭を踏むか壁を蹴れば、クールダウンがリセットされるんだ。誰かの頭に着地したら？ そいつは頭痛に悩まされるってわけ！ ヒャッホー！"
+  },
+  "Unleash a devastating beam of energy that inflicts a Bleed.": {
+    "ko": "강력한 에너지 광선을 발사해 적에게 출혈을 일으킵니다.",
+    "ja": "強力なエネルギービームを放ち、敵に出血を付与する。"
+  },
+  "Launch a trap containing the monster Diablo. Once deployed, it becomes Invulnerable. When an enemy triggers it, Diablo Immobilizes and Damages them. Use to dash to the trapped enemy. Enemies can destroy Diablo to break free": {
+    "ko": "괴수 디아블로가 든 덫을 발사합니다. 설치된 덫은 무적 상태가 됩니다. 적이 덫을 건드리면 디아블로가 적을 속박하고 피해를 줍니다. 다시 사용하면 붙잡힌 적에게 돌진합니다. 적은 디아블로를 처치해 속박에서 벗어날 수 있습니다.",
+    "ja": "怪獣ディアブロが潜む罠を放つ。設置された罠は無敵になる。敵が罠を作動させると、ディアブロが敵を拘束してダメージを与える。再発動すると捕らえた敵に向かってダッシュする。敵はディアブロを倒すと拘束から逃れられる。"
+  },
+  "Spit a bubble that heals the ally who collects it, granting them Healing Boost and Movement Boost": {
+    "ko": "방울을 뱉습니다. 방울을 획득한 아군의 체력을 회복시키고 받는 치유량과 이동 속도를 높입니다.",
+    "ja": "泡を吐き出す。泡を拾った味方の体力を回復し、被回復量と移動速度を上昇させる。"
+  },
+  "Cast webbing that applies a Web-Tracer and Slows enemies. Hitting an enemy with a Web-Tracer again Immobilizes them. Hitting the environment creates a Cyber-Web. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health": {
+    "ko": "거미줄을 발사해 적에게 웹 트레이서를 부착하고 감속시킵니다. 웹 트레이서가 부착된 적에게 다시 적중하면 적을 속박합니다. 지형에 맞으면 사이버 거미줄을 생성합니다. 거미줄 안에서 페니는 지속적으로 체력을 회복하고 이동 속도가 증가합니다. 초과 치유량은 추가 체력으로 전환됩니다.",
+    "ja": "ウェブを放ち、敵にウェブ・トレーサーを付けて減速させる。トレーサーが付いた敵に再び命中すると、その敵を移動不能にする。地形に当たるとサイバーウェブを生成する。ウェブ内ではペニーの体力が継続的に回復し、移動速度が上昇する。超過回復量はボーナス体力に変換される。"
+  },
+  "Generate a Bionic Spider-Nest at a targeted area, periodically spawning Spider-Drones and creating Cyber-Webs. While in the Cyber-Web, Peni gains Healing Over Time and a Movement Boost. Excess healing converts into Bonus Health. Spider-Drones inflict a Slow effect on hit, which can stack and refresh its effect period with multiple hits": {
+    "ko": "목표 지점에 생체 거미집을 설치해 주기적으로 스파이더 드론을 내보내고 사이버 거미줄을 생성합니다. 거미줄 안에서 페니는 지속적으로 체력을 회복하고 이동 속도가 증가합니다. 초과 치유량은 추가 체력으로 전환됩니다. 스파이더 드론이 적에게 적중할 때마다 감속 효과가 중첩되고 지속 시간이 갱신됩니다.",
+    "ja": "指定地点にバイオニック・スパイダーネストを設置し、定期的にスパイダードローンを放出してサイバーウェブを生成する。ウェブ内ではペニーの体力が継続的に回復し、移動速度が上昇する。超過回復量はボーナス体力に変換される。ドローンが敵に命中するたびに減速効果が重複し、持続時間が更新される。"
+  },
+  "Launch a fiery projectile forward, applying 1 Spark to enemies hit. Critical hits apply 2 Sparks. At 3 Sparks, Phoenix triggers a fiery explosion that applies 1 Spark to enemies around and briefly grants Phoenix Bonus Health. Sparks from explosions will not stack within a brief period": {
+    "ko": "전방으로 화염 투사체를 발사해 적중한 적에게 불꽃을 1개 부여합니다. 치명타 시에는 2개를 부여합니다. 불꽃이 3개 쌓이면 폭발이 일어나 주변 적에게 불꽃을 1개 부여하고 피닉스는 잠시 추가 체력을 얻습니다. 폭발로 부여된 불꽃은 짧은 시간 동안 중첩되지 않습니다.",
+    "ja": "前方に火炎弾を放ち、命中した敵に火花を1個付与する。クリティカルヒット時は2個付与する。火花が3個たまると爆発が起こり、周囲の敵に火花を1個付与し、フェニックスは一時的にボーナス体力を得る。爆発で付与された火花は短時間重複しない。"
+  },
+  "Land a hit on a target or the scene, or press again to generate a Force Field. The initial explosion Stuns enemies within range, while continuing to apply a Slow effect for the remaining duration. Continuously inflicts Chaos Marks on enemies within range": {
+    "ko": "대상이나 지형에 적중하거나 스킬을 다시 사용하면 역장이 생성됩니다. 처음 폭발할 때 범위 내 적을 기절시키고, 남은 시간 동안 적을 감속시킵니다. 역장 안의 적에게 지속적으로 혼돈 표식을 부여합니다.",
+    "ja": "標的や地形に命中するか、再発動すると力場を生成する。最初の爆発で範囲内の敵をスタンさせ、その後は力場が消えるまで敵を減速させる。範囲内の敵にカオスマークを継続的に付与する。"
+  },
+  "Launch an acorn to unleash Squirrel Guards, Imprisoning the first hit enemy. An Acorn Rain then forms centered on the target, dealing continuous damage to enemies in the area and inflicting a Slow effect.": {
+    "ko": "도토리를 발사해 다람쥐 경비대를 소환하고 처음 적중한 적을 가둡니다. 이어서 대상 주변에 도토리 비를 내려 범위 내 적에게 지속 피해를 주고 감속시킵니다.",
+    "ja": "ドングリを放ってリス警備隊を呼び出し、最初に命中した敵を閉じ込める。続いてその敵を中心にドングリの雨を降らせ、範囲内の敵に継続ダメージを与えて減速させる。"
+  },
+  "Rocket upwards with a bounce of her tail, gaining one-time Bonus Health.": {
+    "ko": "꼬리의 반동으로 높이 뛰어오르며 추가 체력을 한 번 얻습니다.",
+    "ja": "尻尾の反動で高く跳び上がり、ボーナス体力を一度だけ得る。"
+  },
+  "Reload Burst Acorns and can use an ability without cooldown once in a short duration. Grants a brief Attack Speed Boost upon casting. During this state, projectile speed is increased, Burst Acorns damage is slightly reduced, and acorn gravity is removed.": {
+    "ko": "폭발 도토리를 재장전하고, 짧은 시간 안에 한 번 재사용 대기시간 없이 스킬을 사용할 수 있습니다. 발동 시 잠시 공격 속도가 증가합니다. 이 상태에서는 폭발 도토리의 비행 속도가 빨라지고 피해량이 소폭 감소하며 중력의 영향을 받지 않습니다.",
+    "ja": "炸裂ドングリをリロードし、短時間に一度だけクールダウンなしでアビリティを使用できる。発動時に攻撃速度が一時的に上昇する。この間、炸裂ドングリの弾速が上がり、ダメージがわずかに低下し、重力の影響を受けなくなる。"
+  },
+  "Throw a dark magic sphere that generates a Veil upon landing. Accursed Pistols shots passing through it generate more Demonic Energy and bullets from Leaded Transformation gain increased Lifesteal. Enemy projectiles passing through suffer reduced damage and healing output. Enemies who pass through the Veil take damage": {
+    "ko": "착지 지점에 장막을 펼치는 암흑 마법 구체를 던집니다. 장막을 통과한 저주받은 쌍권총의 탄환은 악마 에너지를 더 많이 생성하고, 반악마 상태에서 발사한 악마의 소총 탄환은 생명력 흡수율이 증가합니다. 장막을 통과한 적 투사체의 피해량과 치유량은 감소하며, 장막을 통과하는 적은 피해를 받습니다.",
+    "ja": "着弾地点に帳を張る闇の魔球を投げる。帳を通過した呪いの二丁拳銃の弾はより多くの悪魔エネルギーを生成し、半悪魔形態で放つ悪魔のライフルの弾はライフスティールが強化される。帳を通過した敵の投射物はダメージと回復量が低下し、帳を通り抜けた敵はダメージを受ける。"
   }
 }
