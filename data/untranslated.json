@@ -1,1 +1,184 @@
-[]
+[
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / base",
+    "field": "description",
+    "lang": "ko",
+    "original": "Casting Stepping Discs within a Hellish Magic Circle refunds 0.35 energy and summons a Limbo Demon."
+  },
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / base",
+    "field": "label",
+    "lang": "ko",
+    "original": "Stepping Discs Energy Refund"
+  },
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / base",
+    "field": "description",
+    "lang": "ja",
+    "original": "Casting Stepping Discs within a Hellish Magic Circle refunds 0.35 energy and summons a Limbo Demon."
+  },
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / base",
+    "field": "label",
+    "lang": "ja",
+    "original": "Stepping Discs Energy Refund"
+  },
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / enhanced",
+    "field": "description",
+    "lang": "ko",
+    "original": "When teamed up with The Hood, Stepping Discs refunds 0.5 energy instead. Summoned Limbo Demons gain more Health and a wider attack range."
+  },
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / enhanced",
+    "field": "label",
+    "lang": "ko",
+    "original": "Stepping Discs Energy Refund"
+  },
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / enhanced",
+    "field": "description",
+    "lang": "ja",
+    "original": "When teamed up with The Hood, Stepping Discs refunds 0.5 energy instead. Summoned Limbo Demons gain more Health and a wider attack range."
+  },
+  {
+    "hero": "MAGIK",
+    "location": "Team-Up 2 / VOID PENTAGRAM / enhanced",
+    "field": "label",
+    "lang": "ja",
+    "original": "Stepping Discs Energy Refund"
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / base",
+    "field": "description",
+    "lang": "ko",
+    "original": "Enter the Phased state and dash forward, simultaneously emitting a Light Energy Healing Wave that heals Moon Knight and nearby allies."
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / base",
+    "field": "description",
+    "lang": "ja",
+    "original": "Enter the Phased state and dash forward, simultaneously emitting a Light Energy Healing Wave that heals Moon Knight and nearby allies."
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / enhanced",
+    "field": "description",
+    "lang": "ko",
+    "original": "When teamed up with Cloak & Dagger, Moon Knight dashes farther and heals himself over time after the dash ends. The Light Energy Healing Wave also has a larger radius and heals more."
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / enhanced",
+    "field": "label",
+    "lang": "ko",
+    "original": "Self-healing Over Time"
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / enhanced / Self-healing Over Time",
+    "field": "value",
+    "lang": "ko",
+    "original": "20 Health/s for 3s"
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / enhanced",
+    "field": "description",
+    "lang": "ja",
+    "original": "When teamed up with Cloak & Dagger, Moon Knight dashes farther and heals himself over time after the dash ends. The Light Energy Healing Wave also has a larger radius and heals more."
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / enhanced",
+    "field": "label",
+    "lang": "ja",
+    "original": "Self-healing Over Time"
+  },
+  {
+    "hero": "MOON KNIGHT",
+    "location": "Team-Up 1 / LUMINOUS MOON / enhanced / Self-healing Over Time",
+    "field": "value",
+    "lang": "ja",
+    "original": "20 Health/s for 3s"
+  },
+  {
+    "hero": "PENI PARKER",
+    "location": "Team-Up 1 / VIBRANIUM MECH / base",
+    "field": "description",
+    "lang": "ko",
+    "original": "Activate to deploy a Vibranium Shield in front of Peni Parker and increase the attack speed and damage of Cyber-Web Cluster for up to 5s."
+  },
+  {
+    "hero": "PENI PARKER",
+    "location": "Team-Up 1 / VIBRANIUM MECH / base",
+    "field": "description",
+    "lang": "ja",
+    "original": "Activate to deploy a Vibranium Shield in front of Peni Parker and increase the attack speed and damage of Cyber-Web Cluster for up to 5s."
+  },
+  {
+    "hero": "PENI PARKER",
+    "location": "Team-Up 1 / VIBRANIUM MECH / enhanced",
+    "field": "description",
+    "lang": "ko",
+    "original": "When teamed up with Black Panther, shield Health increases from 300 to 400, the shield covers a larger area, and the ability lasts up to 6s."
+  },
+  {
+    "hero": "PENI PARKER",
+    "location": "Team-Up 1 / VIBRANIUM MECH / enhanced",
+    "field": "description",
+    "lang": "ja",
+    "original": "When teamed up with Black Panther, shield Health increases from 300 to 400, the shield covers a larger area, and the ability lasts up to 6s."
+  },
+  {
+    "hero": "SCARLET WITCH",
+    "location": "Team-Up 1 / SORCERERS SUPREME / base",
+    "field": "description",
+    "lang": "ko",
+    "original": "Activate to replace Chthonian Burst with Mystic Burst for up to 8s. Hold the secondary fire button to rapidly fire magic missiles at the crosshair. The effect can be ended early."
+  },
+  {
+    "hero": "SCARLET WITCH",
+    "location": "Team-Up 1 / SORCERERS SUPREME / base",
+    "field": "description",
+    "lang": "ja",
+    "original": "Activate to replace Chthonian Burst with Mystic Burst for up to 8s. Hold the secondary fire button to rapidly fire magic missiles at the crosshair. The effect can be ended early."
+  },
+  {
+    "hero": "SCARLET WITCH",
+    "location": "Team-Up 1 / SORCERERS SUPREME / enhanced",
+    "field": "description",
+    "lang": "ko",
+    "original": "When teamed up with Doctor Strange, the ability has no cooldown or time limit and can be ended manually."
+  },
+  {
+    "hero": "SCARLET WITCH",
+    "location": "Team-Up 1 / SORCERERS SUPREME / enhanced / Duration",
+    "field": "value",
+    "lang": "ko",
+    "original": "No fixed duration. Can be ended manually."
+  },
+  {
+    "hero": "SCARLET WITCH",
+    "location": "Team-Up 1 / SORCERERS SUPREME / enhanced",
+    "field": "description",
+    "lang": "ja",
+    "original": "When teamed up with Doctor Strange, the ability has no cooldown or time limit and can be ended manually."
+  },
+  {
+    "hero": "SCARLET WITCH",
+    "location": "Team-Up 1 / SORCERERS SUPREME / enhanced / Duration",
+    "field": "value",
+    "lang": "ja",
+    "original": "No fixed duration. Can be ended manually."
+  }
+]

@@ -7954,7 +7954,7 @@
           ["Undead Monstro Health", "150"],
           ["Undead Monstro Damage", "10 per round"],
           ["Damage Falloff", "Falloff begins at 20m, decreasing to 50% at 40m"],
-          ["Attack Speed", "0.33s per round"]
+          ["Attack Speed", "0.7s per round"]
         ],
         "description_trans": {
           "ko": "헬라가 처치(KO)에 기여할 때마다 쓰러진 적의 위치에 언데드 몬스트로(Undead Monstro)가 소환됩니다. 언데드 몬스트로가 존재하는 동안 어둠의 꿰뚫기(Piercing Night)를 시전하면 몬스트로가 가장 가까운 적에게 밤의 검 가시를 뱉어내도록 명령합니다.",
@@ -11012,7 +11012,7 @@
         "tier": "base",
         "name": "VOID PENTAGRAM",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/28nlw6cpjo8pz-1bw3qyyoyzg69/base_6c5b0e8a.png",
-        "description": "Casting Stepping Discs within an Hellish Magic Circle refunds energy, and each use of Stepping Discs summons a Limbo Demon.",
+        "description": "Casting Stepping Discs within a Hellish Magic Circle refunds 0.35 energy and summons a Limbo Demon.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
           "en": "THE HOOD",
@@ -11028,15 +11028,15 @@
           ["Cooldown", "20s"],
           ["Duration", "5s"],
           ["Magic Circle Range", "8m radius"],
-          ["Hellfire Trail Energy Refund", "0.35"],
+          ["Stepping Discs Energy Refund", "0.35"],
           ["Limbo Demo Health", "100"],
           ["Limbo Demo Duration", "4s"],
           ["Limbo Demo Attack Range", "6.5m"],
           ["Damage", "20/hit, 4 times per second"]
         ],
         "description_trans": {
-          "ko": "지옥 마법진 안에서 스테핑 디스크(Stepping Discs)를 사용하면 에너지를 돌려받으며, 스테핑 디스크를 사용할 때마다 림보 데몬(Limbo Demon)이 소환됩니다.",
-          "ja": "ヘルマジックサークル内でステッピング・ディスクを使用するとエネルギーが返還され、ステッピング・ディスクを使うたびにリンボ・デーモンが召喚される。"
+          "ko": "Casting Stepping Discs within a Hellish Magic Circle refunds 0.35 energy and summons a Limbo Demon.",
+          "ja": "Casting Stepping Discs within a Hellish Magic Circle refunds 0.35 energy and summons a Limbo Demon."
         }
       },
       {
@@ -11045,7 +11045,7 @@
         "tier": "enhanced",
         "name": "VOID PENTAGRAM",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/28nlw6cpjo8pz-1bw3qyyoyzg69/base_6c5b0e8a.png",
-        "description": "When teaming up with The Hood, the summoned Limbo Demons have heavily increased Health and a wider attack range.",
+        "description": "When teamed up with The Hood, Stepping Discs refunds 0.5 energy instead. Summoned Limbo Demons gain more Health and a wider attack range.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0v334i0a6c44e-1bw3qyyoyzg69/avatar_f599a1b4.png",
         "partner_name": {
           "en": "THE HOOD",
@@ -11059,11 +11059,12 @@
         },
         "stats": [
           ["Hell Frontier Demon Health Increase", "25"],
-          ["Hell Frontier Demon Attack Range Increase", "2.5m"]
+          ["Hell Frontier Demon Attack Range Increase", "2.5m"],
+          ["Stepping Discs Energy Refund", "0.5"]
         ],
         "description_trans": {
-          "ko": "더 후드와 함께 플레이 시, 소환된 림보 데몬들의 체력이 크게 증가하고 공격 사거리가 넓어집니다.",
-          "ja": "ザ・フッドとチームアップ時、召喚されたリンボ・デーモンの体力が大幅に増加し、攻撃範囲が広がる。"
+          "ko": "When teamed up with The Hood, Stepping Discs refunds 0.5 energy instead. Summoned Limbo Demons gain more Health and a wider attack range.",
+          "ja": "When teamed up with The Hood, Stepping Discs refunds 0.5 energy instead. Summoned Limbo Demons gain more Health and a wider attack range."
         }
       }
     ],
@@ -12495,7 +12496,7 @@
         "tier": "base",
         "name": "LUMINOUS MOON",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/26wq9lvvt43cn-0n19dqb03eafq/base_99966870.png",
-        "description": "Enter Phased state and dash forward. Upon concluding, emit a Light Energy Healing Wave that heals Moon Knight and nearby allies.",
+        "description": "Enter the Phased state and dash forward, simultaneously emitting a Light Energy Healing Wave that heals Moon Knight and nearby allies.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0k4tfqxvuk48o-26wq9lvvt43cn/avatar_222c466c.png",
         "partner_name": {
           "en": "CLOAK & DAGGER",
@@ -12516,8 +12517,8 @@
           ["Healing Range", "5m radius"]
         ],
         "description_trans": {
-          "ko": "위상(Phased) 상태에 진입하여 전방으로 돌진합니다. 돌진이 끝날 때 빛 에너지 치유 파동을 방출하여 문나이트와 주변 아군을 치유합니다.",
-          "ja": "フェーズ状態に入り前方へダッシュする。終了時に光エネルギーの回復波動を放ち、ムーンナイトと周囲の味方を回復する。"
+          "ko": "Enter the Phased state and dash forward, simultaneously emitting a Light Energy Healing Wave that heals Moon Knight and nearby allies.",
+          "ja": "Enter the Phased state and dash forward, simultaneously emitting a Light Energy Healing Wave that heals Moon Knight and nearby allies."
         }
       },
       {
@@ -12526,7 +12527,7 @@
         "tier": "enhanced",
         "name": "LUMINOUS MOON",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/26wq9lvvt43cn-0n19dqb03eafq/base_99966870.png",
-        "description": "When teaming up with Cloak & Dagger, the dash distance increases, and the Light Energy Healing Wave boasts a larger radius and stronger healing output.",
+        "description": "When teamed up with Cloak & Dagger, Moon Knight dashes farther and heals himself over time after the dash ends. The Light Energy Healing Wave also has a larger radius and heals more.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/0k4tfqxvuk48o-26wq9lvvt43cn/avatar_222c466c.png",
         "partner_name": {
           "en": "CLOAK & DAGGER",
@@ -12540,13 +12541,13 @@
         },
         "stats": [
           ["Dash Duration", "0.35s"],
-          ["Phased Duration", "0.35s"],
-          ["Healing Amount", "65, gains a 3s healing effect of 20 Health/s after leaving the Phased state"],
-          ["Healing Range", "8m radius"]
+          ["Healing Amount", "65"],
+          ["Healing Range", "8m radius"],
+          ["Self-healing Over Time", "20 Health/s for 3s"]
         ],
         "description_trans": {
-          "ko": "클록 & 대거와 팀업하면 돌진 거리가 늘어나고 빛 에너지 치유 파동의 반경과 치유량이 증가합니다.",
-          "ja": "クローク＆ダガーとチームアップすると、ダッシュ距離が延び、光エネルギーの回復波の半径と回復量が増加する。"
+          "ko": "When teamed up with Cloak & Dagger, Moon Knight dashes farther and heals himself over time after the dash ends. The Light Energy Healing Wave also has a larger radius and heals more.",
+          "ja": "When teamed up with Cloak & Dagger, Moon Knight dashes farther and heals himself over time after the dash ends. The Light Energy Healing Wave also has a larger radius and heals more."
         }
       },
       {
@@ -13367,7 +13368,7 @@
         "tier": "base",
         "name": "VIBRANIUM MECH",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2se8196a55ypo-3d57v7spb7z92/base_088890be.png",
-        "description": "Upon activation, briefly grants Cyber-Web Clusteran Attack Speedand DamageBoost.",
+        "description": "Activate to deploy a Vibranium Shield in front of Peni Parker and increase the attack speed and damage of Cyber-Web Cluster for up to 5s.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2se8196a55ypo-03kacngf2fr99/avatar_d4dd754d.png",
         "partner_name": {
           "en": "BLACK PANTHER",
@@ -13386,8 +13387,8 @@
           ["Attack Interval", "0.18s per shot"]
         ],
         "description_trans": {
-          "ko": "스킬 활성화 시 사이버 거미줄 군집(Cyber-Web Cluster)의 공격 속도와 피해량이 잠시 증가합니다.",
-          "ja": "発動時、サイバーウェブ・クラスターの攻撃速度とダメージが一時的に上昇する。"
+          "ko": "Activate to deploy a Vibranium Shield in front of Peni Parker and increase the attack speed and damage of Cyber-Web Cluster for up to 5s.",
+          "ja": "Activate to deploy a Vibranium Shield in front of Peni Parker and increase the attack speed and damage of Cyber-Web Cluster for up to 5s."
         }
       },
       {
@@ -13396,7 +13397,7 @@
         "tier": "enhanced",
         "name": "VIBRANIUM MECH",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2se8196a55ypo-3d57v7spb7z92/base_088890be.png",
-        "description": "When teaming up with Black Panther, activating the ability deploys a frontal Vibranium Shield, while reducing the Vibranium Energy cost of Cyber-Web Cluster.",
+        "description": "When teamed up with Black Panther, shield Health increases from 300 to 400, the shield covers a larger area, and the ability lasts up to 6s.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/2se8196a55ypo-03kacngf2fr99/avatar_d4dd754d.png",
         "partner_name": {
           "en": "BLACK PANTHER",
@@ -13409,11 +13410,12 @@
           "ja": "C"
         },
         "stats": [
-          ["Barrier Health", "400"]
+          ["Barrier Health", "400"],
+          ["Duration", "6s"]
         ],
         "description_trans": {
-          "ko": "블랙 팬서와 함께 플레이 시, 스킬 활성화 시 전방 비브라늄 실드가 전개되며 사이버 거미줄 군집의 비브라늄 에너지 소모량이 감소합니다.",
-          "ja": "ブラックパンサーとチームアップ時、発動時に前面ヴィブラニウムシールドが展開され、サイバーウェブ・クラスターのエネルギー消費量が軽減される。"
+          "ko": "When teamed up with Black Panther, shield Health increases from 300 to 400, the shield covers a larger area, and the ability lasts up to 6s.",
+          "ja": "When teamed up with Black Panther, shield Health increases from 300 to 400, the shield covers a larger area, and the ability lasts up to 6s."
         }
       },
       {
@@ -14803,7 +14805,7 @@
         "tier": "base",
         "name": "SORCERERS SUPREME",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1885sylnb9foa-20s4uxvi8x721/base_e1c3ca3e.png",
-        "description": "Chthonian Burst is replaced with Mystic Burst upon activation. Hold down the attack button to unleash a rapid, relentless salvo of magical missiles in the target direction.",
+        "description": "Activate to replace Chthonian Burst with Mystic Burst for up to 8s. Hold the secondary fire button to rapidly fire magic missiles at the crosshair. The effect can be ended early.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1885sylnb9foa-20s4uxvi8x721/avatar_c67c5b71.png",
         "partner_name": {
           "en": "DOCTOR STRANGE",
@@ -14817,14 +14819,12 @@
         },
         "stats": [
           ["Projectile Firing Interval", "0.12s/shot"],
-          ["Ability Energy", "300"],
-          ["Natural Recovery per Second", "15"],
-          ["Natural Decay per Second", "50"],
-          ["Energy Required to Activate", "15"]
+          ["Cooldown", "8s"],
+          ["Duration", "8s"]
         ],
         "description_trans": {
-          "ko": "스킬 활성화 시 크토니안 버스트가 미스틱 버스트로 교체됩니다. 공격 버튼을 길게 누르면 목표 방향으로 마법 미사일을 맹렬하고 빠르게 연속 발사합니다.",
-          "ja": "発動時にクトニアン・バーストがミスティック・バーストへと変化する。攻撃ボタンを長押しすることで、目標方向へ魔術ミサイルの猛烈な連射を浴びせる。"
+          "ko": "Activate to replace Chthonian Burst with Mystic Burst for up to 8s. Hold the secondary fire button to rapidly fire magic missiles at the crosshair. The effect can be ended early.",
+          "ja": "Activate to replace Chthonian Burst with Mystic Burst for up to 8s. Hold the secondary fire button to rapidly fire magic missiles at the crosshair. The effect can be ended early."
         }
       },
       {
@@ -14833,7 +14833,7 @@
         "tier": "enhanced",
         "name": "SORCERERS SUPREME",
         "icon": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1885sylnb9foa-20s4uxvi8x721/base_e1c3ca3e.png",
-        "description": "When teaming up with Doctor Strange, Scarlet Witch's maximum total Chaos Energy pool increases, and Chaos Control generates energy much faster when attacking.",
+        "description": "When teamed up with Doctor Strange, the ability has no cooldown or time limit and can be ended manually.",
         "partner_avatar": "https://www.marvelrivals.com/pc/gw/20261012144108/img/teamups/1885sylnb9foa-20s4uxvi8x721/avatar_c67c5b71.png",
         "partner_name": {
           "en": "DOCTOR STRANGE",
@@ -14846,15 +14846,12 @@
           "ja": "右クリック"
         },
         "stats": [
-          ["Ability Energy", "450"],
-          ["Natural Recovery per Second", "22.5"],
-          ["Natural Decay per Second", "56.5"],
-          ["Energy Required to Activate", "22.5"],
-          ["Charge per Enemy Detected by Magic Mastery", "9"]
+          ["Cooldown", "0s"],
+          ["Duration", "No fixed duration. Can be ended manually."]
         ],
         "description_trans": {
-          "ko": "닥터 스트레인지와 함께 플레이 시, 스칼렛 위치의 최대 카오스 에너지 보유량이 증가하며 혼돈 제어(Chaos Control)로 적 공격 시 에너지가 훨씬 빠르게 충전됩니다.",
-          "ja": "ドクター・ストレンジとチームアップ時、スカーレット・ウィッチの最大カオスエネルギー量が増加し、カオス・コントロールでの攻撃時にエネルギーが大幅に早く蓄積される。"
+          "ko": "When teamed up with Doctor Strange, the ability has no cooldown or time limit and can be ended manually.",
+          "ja": "When teamed up with Doctor Strange, the ability has no cooldown or time limit and can be ended manually."
         }
       },
       {
